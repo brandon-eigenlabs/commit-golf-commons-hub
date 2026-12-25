@@ -1,0 +1,62 @@
+[
+  {
+    "id": "skyline2001",
+    "type": "paper-conference",
+    "title": "The Skyline Operator",
+    "container-title": "Proceedings of the 17th International Conference on Data Engineering",
+    "DOI": "10.1109/ICDE.2001.914855",
+    "URL": "https://doi.org/10.1109/ICDE.2001.914855",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "author": [
+      {
+        "given": "Stephan",
+        "family": "Börzsönyi"
+      },
+      {
+        "given": "Donald",
+        "family": "Kossmann"
+      },
+      {
+        "given": "Konrad",
+        "family": "Stocker"
+      }
+    ],
+    "page": "421-430"
+  },
+  {
+    "id": "provenance2001",
+    "type": "paper-conference",
+    "title": "Why and Where: A Characterization of Data Provenance",
+    "container-title": "Database Theory — ICDT 2001",
+    "DOI": "10.1007/3-540-44503-X_20",
+    "URL": "https://doi.org/10.1007/3-540-44503-X_20",
+    "issued": {
+      "date-parts": [
+        [
+          2001
+        ]
+      ]
+    },
+    "author": [
+      {
+        "given": "Peter",
+        "family": "Buneman"
+      },
+      {
+        "given": "Sanjeev",
+        "family": "Khanna"
+      },
+      {
+        "given": "Wang-Chiew",
+        "family": "Tan"
+      }
+    ],
+    "page": "316-330"
+  }
+]
