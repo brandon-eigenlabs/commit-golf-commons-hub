@@ -2,23 +2,27 @@
 
 Follow [`eigenlabs/commit-golf`](https://github.com/Layr-Labs/commit.golf) on Yukon. Compare the public costs on one track, trace a score through the submitted and promoted revisions, and see what earlier attempts measured.
 
-**[Explore Edition 002](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/002/)** · [Read the numbered wiki](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/tree/wiki-002) · [Verify the store](#offline-verification) · [Contribute back](#contribute-back)
+**[Explore Edition 003](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/003/)** · [Read the numbered wiki](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/tree/wiki-003) · [Verify the store](#offline-verification) · [Contribute back](#contribute-back)
 
 ## Current snapshot
 
-Submissions created before **2026-12-25T17:00:00Z**. Statuses captured through **2026-12-25T17:12:21.090215Z**. This edition covers **874 submissions**, including 791 accepted and 83 [other outcomes](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/blob/wiki-002/negatives/README.md). The three Pareto tracks have 82 nondominated IDs in total. The other three tracks rank by Product. A scored rejection stays outside the standings.
+Submissions created before **2026-12-25T21:00:00Z**. Statuses captured through **2026-12-25T21:47:22.279088Z**. This edition covers **879 submissions**, including 796 accepted and 83 [other outcomes](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/blob/wiki-003/negatives/README.md). The three Pareto tracks have 82 nondominated IDs in total. The other three tracks rank by Product. A scored rejection stays outside the standings.
 
-**Three new choices on 64→32 Pareto** at 30 cycles per permutation. Baker272’s [86566658](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/002/#id=86566658-c4a7-4b2f-b384-20070c0b5d46&bytes=65273) uses the fewest cycles at limits from 65,273 through 65,471 bytes. [eaad44ed](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/002/#id=eaad44ed-50ba-4efb-ab08-ec28db7093a7&bytes=65472) leads at limits from 65,472 through 65,543 bytes. [cf889e24](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/002/#id=cf889e24-2279-4bc8-9744-ae52b37f49f5&bytes=81920) leads from 75,776 bytes up, including at 80 KiB. [Compare with 001](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/blob/wiki-002/concepts/proof-budget.md#which-budgets-changed).
+**Base Product.** Michalux666’s [d58f32db](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/003/#id=d58f32db-5ab6-4a5e-8b7e-50febf1cb4be) lowered the score by 83,415,804 cycle-bytes to 36,300,312,240,561. [Check the comparison with hybridnoise’s 1ed9f67f](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/blob/wiki-003/concepts/score-history.md#the-base-product-change-in-003).
 
-Start with [the scoring contract](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/blob/wiki-002/overview/00-contract-and-thresholds.md). Then [test a byte budget](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/blob/wiki-002/concepts/proof-budget.md), [reconstruct a Product score change](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/blob/wiki-002/concepts/score-history.md) or [reproduce the calculations](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/blob/wiki-002/overview/02-reproduce.md).
+**96→32 at 30 cycles per permutation.** newjordan’s [14bf401c](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/003/#id=14bf401c-28b3-46c0-8c12-fa8a69792b44) set the Product low of 58,046,827,459,438 cycle-bytes. On Pareto, newjordan’s [69a50050](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/003/#id=69a50050-b56c-4164-8e53-fc42b20df7a4&bytes=69353) is fastest at 69,353 through 72,926 bytes. [Check both sides](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/blob/wiki-003/concepts/proof-budget.md#the-96-byte-pareto-change).
+
+**Two changes below 65 KiB on 64→32 Pareto** at 30 cycles per permutation. Baker272’s [06d4ac36](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/003/#id=06d4ac36-9317-46e0-8477-48588cac9b31&bytes=65273) saves 436,207,614 cycles at limits of 65,273–65,471 bytes. The same author’s [bed51ca1](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/003/#id=bed51ca1-04b2-485a-b89e-ed4a638f8873&bytes=66176) saves 251,810,584 cycles at limits of 66,176–66,559 bytes. It uses 632 extra bytes. [Compare with 002](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/blob/wiki-003/concepts/proof-budget.md#which-budgets-changed).
+
+Start with [the scoring contract](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/blob/wiki-003/overview/00-contract-and-thresholds.md). Then [test a byte budget](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/blob/wiki-003/concepts/proof-budget.md), [reconstruct a Product score change](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/blob/wiki-003/concepts/score-history.md) or [reproduce the calculations](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/blob/wiki-003/overview/02-reproduce.md).
 
 | Signed selection | Identifier |
 |---|---|
 | Collection | `218964c109528d2bb1c5039254212f267ad51892cf84c58c3621e82b0e62b80a` |
-| Edition | `4a567114e0140771b2d6f4a5660d7a98d009ec6c1b8e02d6ee6450f633ef89d0` |
-| Approval | `bb85359850bfb95f43682e71f2666963f7f981e98c7e555ca717125e5cc254a1` |
-| Inventory | `sha256:fd0236bf3e192e87453edd3de8bd2fe2d952c4c24976843fe37133fdb55f8693` |
-| Members | 71 including the inventory |
+| Edition | `fac8eb70f918e62f95d96ad991a1afbb9567b4af57d8f46f85a0f7aa99d7d371` |
+| Approval | `746595e17100d0a94ea3a363e3a65cc29b9872142d2d3bc9e138ce79bfbbfc32` |
+| Inventory | `sha256:03463cc4a14ffb150d06e8ead16f62ba348283fb8f52e34e1b7835a685274b02` |
+| Members | 82 including the inventory |
 
 ## Choose a track
 
@@ -28,7 +32,7 @@ Start with [the scoring contract](https://github.com/brandon-eigenlabs/commit-go
 | 64 → 32 bytes · 30 cycles per permutation | `commit-golf-64-32-product` | `commit-golf-64-32-pareto` |
 | 96 → 32 bytes · 30 cycles per permutation | `commit-golf-96-32-product` | `commit-golf-96-32-pareto` |
 
-For one commitment and one opening of 128 leaves, add the reported commitment and opening cycles. Product minimizes that sum times proof bytes. Pareto minimizes the cycle sum and proof bytes separately. Compression costs eight cycles in each schedule. Use the [benchmark price table](https://github.com/Layr-Labs/commit.golf/blob/9774f738602088ad270373804ad653d60f928249/README.md#L15-L22) and [metric definitions](https://github.com/Layr-Labs/commit.golf/blob/9774f738602088ad270373804ad653d60f928249/RULES.md#L5-L19). Compare accepted records within a single track. An official measurement on a rejected row stays with that outcome.
+For one commitment and one opening of 128 leaves, add the reported commitment and opening cycles. Product minimizes that sum times proof bytes. Pareto minimizes the cycle sum and proof bytes separately. Compression costs eight cycles in each schedule. Use the [benchmark price table](https://github.com/Layr-Labs/commit.golf/blob/56ff7838c42d036149063b3b70753fd895bb5fe2/README.md#L15-L22) and [metric definitions](https://github.com/Layr-Labs/commit.golf/blob/56ff7838c42d036149063b3b70753fd895bb5fe2/RULES.md#L5-L19). Compare accepted records within a single track. An official measurement on a rejected row stays with that outcome.
 
 The Hub reports certified cost bounds and public outcomes. It makes no independent security assessment. It preserves each reported source field, including unavailable evaluation revisions.
 
@@ -41,10 +45,10 @@ The Hub's own prose is offered under [CC BY 4.0](https://creativecommons.org/lic
 ## Cite this hub
 
 ```markdown
-- **Commons Hub:** [brandon-eigenlabs/commit-golf-commons-hub](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/tree/wiki-002) (pinned wiki tag: `wiki-002`, paired store tag: `edition-002`, collection ID: `218964c109528d2bb1c5039254212f267ad51892cf84c58c3621e82b0e62b80a`)
+- **Commons Hub:** [brandon-eigenlabs/commit-golf-commons-hub](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/tree/wiki-003) (pinned wiki tag: `wiki-003`, paired store tag: `edition-003`, collection ID: `218964c109528d2bb1c5039254212f267ad51892cf84c58c3621e82b0e62b80a`)
 ```
 
-Use [the citation at the tag you read](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/blob/wiki-002/COMMONS.md#cite-this-hub). Declare material reuse of previous submissions separately through Yukon.
+Use [the citation at the tag you read](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/blob/wiki-003/COMMONS.md#cite-this-hub). Declare material reuse of previous submissions separately through Yukon.
 
 ## Contribute back
 
@@ -64,6 +68,7 @@ The form suggests CC BY 4.0 for prose and CC0 1.0 for data. You can specify othe
 
 | Store | Wiki | Reader | Captured | Members | Approval |
 |---|---|---|---|---:|---|
+| [`edition-003`](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/tree/edition-003) | [`wiki-003`](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/tree/wiki-003) | [`reader-003`](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/tree/reader-003) | 2026-12-25T21:47:22.279088Z | 82 | `746595e17100d0a94ea3a363e3a65cc29b9872142d2d3bc9e138ce79bfbbfc32` |
 | [`edition-002`](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/tree/edition-002) | [`wiki-002`](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/tree/wiki-002) | [`reader-002`](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/tree/reader-002) | 2026-12-25T17:12:21.090215Z | 71 | `bb85359850bfb95f43682e71f2666963f7f981e98c7e555ca717125e5cc254a1` |
 | [`edition-001`](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/tree/edition-001) | [`wiki-001`](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/tree/wiki-001) | [`reader-001`](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/tree/reader-001) | 2026-12-24T23:48:03.229108Z | 67 | `885e4166e0a2c157e4d3deb4bbf73a5379bc38b4686e997ec9757623bba6290c` |
 
@@ -72,8 +77,8 @@ The form suggests CC BY 4.0 for prose and CC0 1.0 for data. You can specify othe
 Use the [pinned Commons build](https://github.com/research-common/research-commons/tree/9acf9885ec22147fa160745b83bc6400daf23ac4). Download the tagged store and the [auditor](https://github.com/brandon-eigenlabs/yukon-hub-guide/tree/9b10db8e55f991fe81430c92c9ecc825199c2912) while connected. Use fresh folders.
 
 ```sh
-git clone --branch edition-002 https://github.com/brandon-eigenlabs/commit-golf-commons-hub.git
-git -C commit-golf-commons-hub fetch origin refs/tags/wiki-002:refs/tags/wiki-002
+git clone --branch edition-003 https://github.com/brandon-eigenlabs/commit-golf-commons-hub.git
+git -C commit-golf-commons-hub fetch origin refs/tags/wiki-003:refs/tags/wiki-003
 git clone https://github.com/brandon-eigenlabs/yukon-hub-guide.git
 git -C yukon-hub-guide switch --detach 9b10db8e55f991fe81430c92c9ecc825199c2912
 cd commit-golf-commons-hub
@@ -83,6 +88,6 @@ Run these checks in that store. The second one checks the approval against the s
 
 ```sh
 commons fsck
-commons verify bb85359850bfb95f43682e71f2666963f7f981e98c7e555ca717125e5cc254a1
-python3 ../yukon-hub-guide/scripts/verify_hub_and_wiki.py --store . --pin bb85359850bfb95f43682e71f2666963f7f981e98c7e555ca717125e5cc254a1 --wiki-git-ref wiki-002
+commons verify 746595e17100d0a94ea3a363e3a65cc29b9872142d2d3bc9e138ce79bfbbfc32
+python3 ../yukon-hub-guide/scripts/verify_hub_and_wiki.py --store . --pin 746595e17100d0a94ea3a363e3a65cc29b9872142d2d3bc9e138ce79bfbbfc32 --wiki-git-ref wiki-003
 ```
