@@ -4,7 +4,7 @@ title: "96→32 Pareto results"
 role: overview
 status: verified
 cites: []
-submissions: [0b0a23b8-9360-457f-9f7c-de6eceba3383]
+submissions: [0b0a23b8-9360-457f-9f7c-de6eceba3383, 2037d2ea-088c-43a8-93d5-e11ef32928fa, 9f416f30-f405-4dd4-8565-a2ab8a4d10ce, 69a50050-b56c-4164-8e53-fc42b20df7a4, 1ecd883c-ebb2-4754-99ae-d677c0386284, 8c865934-4145-4c56-9853-d5eb4584ec52]
 relations:
   - { rel: derives-from, target: data/frontier.json }
   - { rel: related, target: concepts/proof-budget.md }
@@ -12,15 +12,17 @@ relations:
 
 # 96→32 Pareto results
 
-[Commit Golf · 002](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/002/)
+[Commit Golf · 003](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/003/)
 
 [All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/ab6bd9fdd6c296b942926bfeeaa6e4c1f172a673/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/323461b0-0fe6-44a9-a064-4879e1e30b04/submissions)
 
-`commit-golf-96-32-pareto` · 96 → 32 bytes · 30 cycles per permutation. Submissions created before **2026-12-25T17:00:00Z**. Statuses read through **2026-12-25T17:12:21Z**. Later submissions belong to a later edition.
+`commit-golf-96-32-pareto` · 96 → 32 bytes · 30 cycles per permutation. Submissions created before **2026-12-25T21:00:00Z**. Statuses read through **2026-12-25T21:47:22Z**. Later submissions belong to a later edition.
 
-96 rows, including 87 accepted, 0 rejected, 9 failed and 0 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
+97 rows, including 88 accepted, 0 rejected, 9 failed and 0 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
 
-The **41 nondominated IDs** run from [0b0a23b8](../submissions/0b0a23b8.md) by `0xplemonade` at 808,206,530 cycles to [fea7fd8f](../submissions/fea7fd8f.md) by `sean-regents` at 65,273 bytes. At [80 KiB](../concepts/proof-budget.md) the fewest cycles come from [8c865934](../submissions/8c865934.md).
+**Change from 002.** [Check both displaced results](../concepts/proof-budget.md#the-96-byte-pareto-change). newjordan’s 69a50050 leads at 69,353 through 72,926 bytes. It replaces yudduy’s 2037d2ea through 69,379 and Baker272’s 9f416f30 from 69,380. Neither remains on the boundary.
+
+The **40 nondominated IDs** run from [0b0a23b8](../submissions/0b0a23b8.md) by `0xplemonade` at 808,206,530 cycles to [fea7fd8f](../submissions/fea7fd8f.md) by `sean-regents` at 65,273 bytes. At [80 KiB](../concepts/proof-budget.md) the fewest cycles come from [8c865934](../submissions/8c865934.md).
 
 ### Accepted boundary in cycle order
 
@@ -30,9 +32,8 @@ Read down to exchange more cycles for fewer proof bytes. Both columns are minimi
 |---|---|---:|---:|---|
 | [0b0a23b8](../submissions/0b0a23b8.md) | `0xplemonade` | 808,206,530 | 82,560 | no |
 | [8c865934](../submissions/8c865934.md) | `piyushjha0409` | 823,718,126 | 72,927 | yes |
-| [9f416f30](https://api.yukon.org/api/submissions/9f416f30-f405-4dd4-8565-a2ab8a4d10ce) | `Baker272` | 837,172,328 | 69,380 | yes |
-| [2037d2ea](https://api.yukon.org/api/submissions/2037d2ea-088c-43a8-93d5-e11ef32928fa) | `yudduy` | 837,325,971 | 69,353 | yes |
-| [1ecd883c](https://api.yukon.org/api/submissions/1ecd883c-ebb2-4754-99ae-d677c0386284) | `yukonautominer` | 902,868,001 | 69,120 | yes |
+| [69a50050](../submissions/69a50050.md) | `newjordan` | 836,976,446 | 69,353 | yes |
+| [1ecd883c](../submissions/1ecd883c.md) | `yukonautominer` | 902,868,001 | 69,120 | yes |
 | [605fdbb5](https://api.yukon.org/api/submissions/605fdbb5-4b52-453c-adbf-3749451ba48c) | `yukonautominer` | 903,130,049 | 68,864 | yes |
 | [7c4e1ccc](https://api.yukon.org/api/submissions/7c4e1ccc-8b9c-43d4-83d1-4a00aed15312) | `yukonautominer` | 904,047,454 | 68,608 | yes |
 | [05a54c2e](https://api.yukon.org/api/submissions/05a54c2e-4b5e-4eb5-ad7c-82407f1ba61c) | `0xplemonade` | 905,095,934 | 68,352 | yes |

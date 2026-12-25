@@ -12,7 +12,7 @@ relations:
 
 # The Skyline Operator
 
-[Commit Golf · 002](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/002/)
+[Commit Golf · 003](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/003/)
 
 **Stephan Börzsönyi, Donald Kossmann, Konrad Stocker** · 2001 · Proceedings of the 17th International Conference on Data Engineering · pp. 421-430
 

@@ -4,7 +4,7 @@ title: "Base Product results"
 role: overview
 status: verified
 cites: []
-submissions: [1ed9f67f-3d2d-46f9-a757-06d30455efba]
+submissions: [d58f32db-5ab6-4a5e-8b7e-50febf1cb4be]
 relations:
   - { rel: derives-from, target: data/frontier.json }
   - { rel: related, target: concepts/score-history.md }
@@ -12,15 +12,15 @@ relations:
 
 # Base Product results
 
-[Commit Golf · 002](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/002/)
+[Commit Golf · 003](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/003/)
 
-[All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/9774f738602088ad270373804ad653d60f928249/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/b469bf0b-606b-4b74-a219-af3b5bbe3c6f/submissions)
+[All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/56ff7838c42d036149063b3b70753fd895bb5fe2/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/b469bf0b-606b-4b74-a219-af3b5bbe3c6f/submissions)
 
-`product` · 64 → 32 bytes · 8 cycles per permutation. Submissions created before **2026-12-25T17:00:00Z**. Statuses read through **2026-12-25T17:12:21Z**. Later submissions belong to a later edition.
+`product` · 64 → 32 bytes · 8 cycles per permutation. Submissions created before **2026-12-25T21:00:00Z**. Statuses read through **2026-12-25T21:47:22Z**. Later submissions belong to a later edition.
 
-129 rows, including 96 accepted, 16 rejected, 5 failed and 12 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
+130 rows, including 97 accepted, 16 rejected, 5 failed and 12 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
 
-**[1ed9f67f](../submissions/1ed9f67f.md) by `hybridnoise`** has the lowest accepted Product score, **36,300,395,656,365 cycle-bytes**. Relative to the recorded baseline of 405,449,900,236,800, this is a 91.05% reduction. The smallest accepted decrease was 72,159 cycle-bytes.
+**[d58f32db](../submissions/d58f32db.md) by `Michalux666`** has the lowest accepted Product score, **36,300,312,240,561 cycle-bytes**. Relative to the recorded baseline of 405,449,900,236,800, this is a 91.05% reduction. The smallest accepted decrease was 72,159 cycle-bytes.
 
 ### Accepted steps in score publication order
 
@@ -121,6 +121,7 @@ Start with the baseline and read down. The decrease column subtracts the new sco
 | 2026-12-17T15:49:50.941Z | [3b9e25ac](https://api.yukon.org/api/submissions/3b9e25ac-bb55-4706-a645-1e9b771f2de3) | `yukonautominer` | 503,106,984 | 72,159 | 36,303,696,858,456 | 360,289,887 |
 | 2026-12-17T22:15:03.878Z | [7e6548b9](https://api.yukon.org/api/submissions/7e6548b9-7cec-43bb-a3f3-010539aca6b0) | `TheBarLab` | 503,105,682 | 72,159 | 36,303,602,907,438 | 93,951,018 |
 | 2026-12-20T03:06:33.068Z | [7992f32d](https://api.yukon.org/api/submissions/7992f32d-4c29-4a75-a4d1-0d721b55d18a) | `yukonautominer` | 503,062,643 | 72,159 | 36,300,497,256,237 | 3,105,651,201 |
-| 2026-12-22T16:29:33.945Z | [a6ec3deb](https://api.yukon.org/api/submissions/a6ec3deb-6f07-4fd9-844c-eefc3b25ec76) | `Baker272` | 503,061,238 | 72,159 | 36,300,395,872,842 | 101,383,395 |
+| 2026-12-22T16:29:33.945Z | [a6ec3deb](../submissions/a6ec3deb.md) | `Baker272` | 503,061,238 | 72,159 | 36,300,395,872,842 | 101,383,395 |
 | 2026-12-24T10:05:34.747Z | [e4dba477](../submissions/e4dba477.md) | `yudduy` | 503,061,236 | 72,159 | 36,300,395,728,524 | 144,318 |
 | 2026-12-24T19:01:03.786Z | [1ed9f67f](../submissions/1ed9f67f.md) | `hybridnoise` | 503,061,235 | 72,159 | 36,300,395,656,365 | 72,159 |
+| 2026-12-25T20:06:11.274Z | [d58f32db](../submissions/d58f32db.md) | `Michalux666` | 503,060,079 | 72,159 | 36,300,312,240,561 | 83,415,804 |

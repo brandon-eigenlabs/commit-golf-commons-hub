@@ -12,7 +12,7 @@ relations:
 
 # Which commit does a result identify?
 
-[Commit Golf · 002](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/002/)
+[Commit Golf · 003](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/003/)
 
 Use a single submission UUID to join [normalized records](../data/records.json), the [accepted table](../data/frontier.json) and the public Yukon response. The benchmark pin identifies the track at capture. A submission can predate that pin.
 
@@ -25,11 +25,11 @@ Use a single submission UUID to join [normalized records](../data/records.json),
 | `officialMetrics.contractCommit` | Commit reported in the measurement |
 | `officialMetrics.artifactDigest` | Artifact identifier recorded with the result |
 
-All 587 accepted Pareto rows have matching submitted, evaluated and metric commits. Both score and validity evidence identify the same revision and the track’s source. All 204 Product acceptances lack an explicit evaluated commit, and the submitted and metric commits agree. 20 measured rejections have a metric commit but no submitted, evaluated or promoted commit in the listing.
+All 590 accepted Pareto rows have matching submitted, evaluated and metric commits. Both score and validity evidence identify the same revision and the track’s source. All 206 Product acceptances lack an explicit evaluated commit, and the submitted and metric commits agree. 20 measured rejections have a metric commit but no submitted, evaluated or promoted commit in the listing.
 
 ## When the hashes differ
 
-Among Product acceptances, 167 matched their promoted revision exactly. Of the 37 differing pairs, 23 had identical trees. The remaining 14 differed only outside the relevant submission directory. A matching subtree establishes recorded file equality under that directory. It cannot reconstruct an absent evaluation receipt.
+Among Product acceptances, 169 matched their promoted revision exactly. Of the 37 differing pairs, 23 had identical trees. The remaining 14 differed only outside the relevant submission directory. A matching subtree establishes recorded file equality under that directory. It cannot reconstruct an absent evaluation receipt.
 
 For [1ed9f67f](../submissions/1ed9f67f.md) by `hybridnoise`, the [submitted](https://github.com/Layr-Labs/commit.golf/commit/6f041a5d44fc29976cb416ece2838fe5bbd4dee0) and [promoted](https://github.com/Layr-Labs/commit.golf/commit/871f808eeb36eaf15d733cb371a4f6b221db0a3d) revisions differ. The complete Git trees differ at 27 paths, all outside `submission`. Affected top-level directories include `submission-commit-golf-64-32-product`, `submission-commit-golf-96-32-product`. The editable directory resolves to tree `8d82456e0e86f7f76faf291286e88586c686cae3` in both revisions.
 

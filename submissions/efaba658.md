@@ -10,12 +10,11 @@ relations:
   - { rel: related, target: overview/64-32-pareto.md }
   - { rel: related, target: concepts/revisions.md }
   - { rel: related, target: concepts/proof-budget.md }
-  - { rel: related, target: https://api.yukon.org/api/submissions/eaad44ed-50ba-4efb-ab08-ec28db7093a7 }
 ---
 
 # 64→32 Pareto · efaba658
 
-[Commit Golf · 002](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/002/)
+[Commit Golf · 003](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/003/)
 
 **Fastest fit at 65,472 bytes in Edition 001**
 
@@ -43,7 +42,7 @@ Commitment 2,416,735,938 plus opening 392,335 gives **2,417,128,273 cycles**. Th
 
 1 accepted pairs dominate this one, including [eaad44ed](https://api.yukon.org/api/submissions/eaad44ed-50ba-4efb-ab08-ec28db7093a7). No other ID has this pair. Submitted, evaluated and metric commit IDs match. The benchmark’s evaluation source is a separate reference.
 
-[Compare under a byte limit](../concepts/proof-budget.md) See [the change from 001](../concepts/proof-budget.md#which-budgets-changed) and the [other measurement at 65,472 bytes](https://api.yukon.org/api/submissions/eaad44ed-50ba-4efb-ab08-ec28db7093a7).
+[Compare under a byte limit](../concepts/proof-budget.md)
 
 ## Trace the comparison
 
