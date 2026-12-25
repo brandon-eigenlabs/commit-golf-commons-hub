@@ -1,0 +1,65 @@
+{
+  "schema": "yukon-commons-bibliography/1",
+  "challenge": "eigenlabs/commit-golf",
+  "licence": "CC0-1.0",
+  "as_of": "2026-12-25",
+  "rights_notice": "CC0 1.0 covers the Hub’s normalized data. Code, notes, workflow logs, separate contributions and papers retain their authors’ terms.",
+  "entries": [
+    {
+      "id": "skyline2001",
+      "title": "The Skyline Operator",
+      "authors": [
+        "Stephan Börzsönyi",
+        "Donald Kossmann",
+        "Konrad Stocker"
+      ],
+      "year": 2001,
+      "venue": "Proceedings of the 17th International Conference on Data Engineering",
+      "identifiers": {
+        "doi": "10.1109/ICDE.2001.914855",
+        "url": "https://publications.systems.ethz.ch/author/109/Stephan%20B%C3%B6rzs%C3%B6nyi"
+      },
+      "locators": [
+        {
+          "location": "p. 421, abstract and opening example",
+          "claim": "A skyline contains the records that survive comparison against every alternative on the chosen attributes."
+        }
+      ],
+      "transfer_status": "foundational",
+      "concepts": [
+        "proof-budget"
+      ],
+      "relevance": "A solver with a byte limit can compare the accepted Pareto entries that fit. Keep the original IDs, including equal pairs. The two costs both point down.",
+      "limitations": "The database operation takes the comparison set as input. It cannot determine whether two Yukon tracks share a contract. Choosing the fastest eligible row and breaking a cycle tie by bytes adds a preference.",
+      "verified_at": "2026-12-24"
+    },
+    {
+      "id": "provenance2001",
+      "title": "Why and Where: A Characterization of Data Provenance",
+      "authors": [
+        "Peter Buneman",
+        "Sanjeev Khanna",
+        "Wang-Chiew Tan"
+      ],
+      "year": 2001,
+      "venue": "Database Theory — ICDT 2001",
+      "identifiers": {
+        "doi": "10.1007/3-540-44503-X_20",
+        "url": "https://api.crossref.org/works/10.1007/3-540-44503-X_20"
+      },
+      "locators": [
+        {
+          "location": "p. 316, abstract",
+          "claim": "A record’s presence in a query result and the source of one particular field are different questions."
+        }
+      ],
+      "transfer_status": "context-only",
+      "concepts": [
+        "revisions"
+      ],
+      "relevance": "For inclusion in the standings, check status and track. For a revision link, identify the exact Yukon field. A promoted row can lack an evaluation commit. An artifact digest can repeat across tracks.",
+      "limitations": "This distinction helps audit a derived table. It gives no independent evidence about the code a runner executed or which earlier work deserves dependency credit.",
+      "verified_at": "2026-12-24"
+    }
+  ]
+}
