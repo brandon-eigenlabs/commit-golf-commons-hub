@@ -1,0 +1,199 @@
+{
+  "schema": "yukon-commons-negatives/1",
+  "challenge": "eigenlabs/commit-golf",
+  "licence": "CC0-1.0",
+  "as_of": "2026-12-24",
+  "rights_notice": "CC0 1.0 covers the Hub’s normalized data. Code, notes, workflow logs, separate contributions and papers retain their authors’ terms.",
+  "negatives": [
+    {
+      "id": "outcome-cancelled",
+      "title": "Cancelled submissions",
+      "kind": "outcome-class",
+      "page": "negatives/outcome-cancelled.md",
+      "status": "unaccepted-lead",
+      "claim_ruled_out": "There is no official measurement for these IDs in this capture. Their outcomes leave the costs of another attempt open.",
+      "revisit_if": "Check for a later completed record by full submission ID. No cost follows from cancellation.",
+      "leads": [],
+      "cites": [],
+      "submissions": [],
+      "outcome_class": "cancelled",
+      "rows": 16
+    },
+    {
+      "id": "outcome-failed-benchmark",
+      "title": "The benchmark step failed",
+      "kind": "outcome-class",
+      "page": "negatives/outcome-failed-benchmark.md",
+      "status": "unaccepted-lead",
+      "claim_ruled_out": "There is no official measurement for these IDs in this capture. Their outcomes leave the costs of another attempt open.",
+      "revisit_if": "A step exit covers several possible causes. Require the individual submitted result and a completed measurement for any performance comparison.",
+      "leads": [],
+      "cites": [],
+      "submissions": [],
+      "outcome_class": "failed-benchmark",
+      "rows": 17
+    },
+    {
+      "id": "outcome-failed-setup",
+      "title": "Verifier setup failed",
+      "kind": "outcome-class",
+      "page": "negatives/outcome-failed-setup.md",
+      "status": "unaccepted-lead",
+      "claim_ruled_out": "There is no official measurement for these IDs in this capture. Their outcomes leave the costs of another attempt open.",
+      "revisit_if": "Check whether setup finished before inspecting cost fields. Leave the underlying cause open.",
+      "leads": [],
+      "cites": [],
+      "submissions": [],
+      "outcome_class": "failed-setup",
+      "rows": 7
+    },
+    {
+      "id": "outcome-failed-startup",
+      "title": "The verifier VM did not start successfully",
+      "kind": "outcome-class",
+      "page": "negatives/outcome-failed-startup.md",
+      "status": "unaccepted-lead",
+      "claim_ruled_out": "There is no official measurement for these IDs in this capture. Their outcomes leave the costs of another attempt open.",
+      "revisit_if": "Check startup completion on a later run. A failed startup supplies no timing for the benchmark.",
+      "leads": [],
+      "cites": [],
+      "submissions": [],
+      "outcome_class": "failed-startup",
+      "rows": 10
+    },
+    {
+      "id": "outcome-failed-unchanged",
+      "title": "No code changes, failed",
+      "kind": "outcome-class",
+      "page": "negatives/outcome-failed-unchanged.md",
+      "status": "unaccepted-lead",
+      "claim_ruled_out": "There is no official measurement for these IDs in this capture. Their outcomes leave the costs of another attempt open.",
+      "revisit_if": "Compare the recorded status with the similarly worded rejections. Keep separate totals even where reason text matches.",
+      "leads": [],
+      "cites": [],
+      "submissions": [],
+      "outcome_class": "failed-unchanged",
+      "rows": 7
+    },
+    {
+      "id": "outcome-failed-unresolved",
+      "title": "Workflow without a confirmed failing step",
+      "kind": "outcome-class",
+      "page": "negatives/outcome-failed-unresolved.md",
+      "status": "unaccepted-lead",
+      "claim_ruled_out": "There is no official measurement for these IDs in this capture. Their outcomes leave the costs of another attempt open.",
+      "revisit_if": "Inspect the linked workflow if evidence becomes available. A workflow cancellation may still correspond to a Yukon failure.",
+      "leads": [],
+      "cites": [],
+      "submissions": [],
+      "outcome_class": "failed-unresolved",
+      "rows": 2
+    },
+    {
+      "id": "outcome-no-improvement",
+      "title": "A measured score did not improve the standing",
+      "kind": "outcome-class",
+      "page": "negatives/outcome-no-improvement.md",
+      "status": "refuted-negative",
+      "claim_ruled_out": "These measured submissions did not improve the best Product score on their respective tracks when judged.",
+      "revisit_if": "Recheck the published reference at the score time before comparing a separate attempt. The verdict settles only whether this result improved its own track at that decision.",
+      "leads": [],
+      "cites": [],
+      "submissions": [],
+      "outcome_class": "no-improvement",
+      "rows": 20
+    },
+    {
+      "id": "outcome-rejected-unchanged",
+      "title": "No code changes, rejected",
+      "kind": "outcome-class",
+      "page": "negatives/outcome-rejected-unchanged.md",
+      "status": "unaccepted-lead",
+      "claim_ruled_out": "There is no official measurement for these IDs in this capture. Their outcomes leave the costs of another attempt open.",
+      "revisit_if": "Check that the intended edit directory differs from the starting revision. Keep an absent measurement blank.",
+      "leads": [],
+      "cites": [],
+      "submissions": [],
+      "outcome_class": "rejected-unchanged",
+      "rows": 4
+    },
+    {
+      "id": "digest-comparisons",
+      "title": "One digest does not predict one cost pair",
+      "kind": "counterexample",
+      "page": "negatives/digest-comparisons.md",
+      "status": "refuted-negative",
+      "claim_ruled_out": "A reported artifact digest uniquely determines the certified cost pair across tracks.",
+      "revisit_if": "Base Pareto charges 8 cycles per permutation and 64→32 Pareto charges 30. The two prices prevent a like-for-like comparison of the cycle totals. Recheck the ID, track, revision, metric units and contract before grouping measurements. Revisit the comparison if Yukon corrects a record or revises the prices.",
+      "leads": [],
+      "cites": [
+        "provenance2001"
+      ],
+      "submissions": [
+        "e7e18f2b-d0c5-410e-adf8-41be33d50af0",
+        "a7d35280-c53f-40e6-8c1d-71765d19bf8b",
+        "9b8735d7-7e4f-4590-80e2-ffc57fac472d",
+        "8c865934-4145-4c56-9853-d5eb4584ec52"
+      ]
+    },
+    {
+      "id": "replay-product-limit",
+      "title": "Check a moving Product reference",
+      "kind": "lead-limit",
+      "page": "leads/replay-product.md",
+      "status": "benchmark-ready",
+      "claim_ruled_out": "An earlier creation-time comparison can reverse by publication. Agreement in this edition cannot identify the platform’s internal decision clock.",
+      "revisit_if": "Recheck on the next overlapping evaluation or price change.",
+      "leads": [
+        "replay-product"
+      ],
+      "cites": [
+        "provenance2001"
+      ],
+      "submissions": [
+        "873129e3-e77d-48a6-bc20-cb3646f2bf49",
+        "4fc1fdc6-26fd-4076-b7ed-b26c811d222f",
+        "cfff5595-2e68-4bde-a1fd-196b03e609e7"
+      ]
+    },
+    {
+      "id": "byte-steps-limit",
+      "title": "Measure what one more byte admits",
+      "kind": "lead-limit",
+      "page": "leads/byte-steps.md",
+      "status": "active-lead",
+      "claim_ruled_out": "An empty interval of observed costs gives no lower bound on other submissions. A change in price or origin can invalidate the comparison.",
+      "revisit_if": "Repeat when the track settles another result or a contract change is reconciled.",
+      "leads": [
+        "byte-steps"
+      ],
+      "cites": [
+        "skyline2001"
+      ],
+      "submissions": [
+        "0bd01f9a-e0c4-4c37-b37d-7f3512f9d865",
+        "97fc9f3f-2041-42b7-afcc-b6b102ed566f",
+        "0b0a23b8-9360-457f-9f7c-de6eceba3383"
+      ]
+    },
+    {
+      "id": "promotion-scope-limit",
+      "title": "Check the next differing promotion",
+      "kind": "lead-limit",
+      "page": "leads/promotion-scope.md",
+      "status": "benchmark-ready",
+      "claim_ruled_out": "The historical equality of editable subtrees establishes no rule for future promotions or missing evaluation fields.",
+      "revisit_if": "Revisit on a new revision pair or any change to the editable paths.",
+      "leads": [
+        "promotion-scope"
+      ],
+      "cites": [
+        "provenance2001"
+      ],
+      "submissions": [
+        "1ed9f67f-3d2d-46f9-a757-06d30455efba",
+        "cfff5595-2e68-4bde-a1fd-196b03e609e7"
+      ]
+    }
+  ]
+}
