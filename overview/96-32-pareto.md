@@ -12,11 +12,11 @@ relations:
 
 # 96→32 Pareto results
 
-[Commit Golf · 001](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/001/)
+[Commit Golf · 002](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/002/)
 
 [All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/ab6bd9fdd6c296b942926bfeeaa6e4c1f172a673/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/323461b0-0fe6-44a9-a064-4879e1e30b04/submissions)
 
-`commit-golf-96-32-pareto` · 96 → 32 bytes · 30 cycles per permutation. Submissions created before **2026-12-24T23:30:00Z**. Statuses read through **2026-12-24T23:48:03Z**. Later submissions belong to a later edition.
+`commit-golf-96-32-pareto` · 96 → 32 bytes · 30 cycles per permutation. Submissions created before **2026-12-25T17:00:00Z**. Statuses read through **2026-12-25T17:12:21Z**. Later submissions belong to a later edition.
 
 96 rows, including 87 accepted, 0 rejected, 9 failed and 0 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
 

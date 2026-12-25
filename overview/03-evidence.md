@@ -13,23 +13,23 @@ relations:
 
 # How to audit a row
 
-[Commit Golf · 001](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/001/)
+[Commit Golf · 002](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/002/)
 
 Find the full `submission_id` in [records](../data/records.json). Open `https://api.yukon.org/api/submissions/<submission-id>` and check the UUID, benchmark and status. Check the four [revision fields](../concepts/revisions.md) against that response. Follow its `attributionUrl` at the same host.
 
 ## Coverage
 
-Two complete production reads cover all 871 IDs created before 2026-12-24T23:30:00Z. Listing reads finished at 2026-12-24T23:36:17.789801Z and 2026-12-24T23:48:03.229108Z. Each read checked the signed-out listings, submission responses, public note fields, paginated attribution and matched failure evidence. The curator compared the full rows by ID and checked the benchmark source pins, including 845 distinct candidate, metric and promotion revisions. No candidate code was executed.
+Two complete production reads cover all 874 IDs created before 2026-12-25T17:00:00Z. Listing reads finished at 2026-12-25T17:00:33.193428Z and 2026-12-25T17:12:21.090215Z. Each read checked the signed-out listings, submission responses, public note fields, paginated attribution and matched failure evidence. The curator compared the full rows by ID and checked the benchmark source pins, including 848 distinct candidate, metric and promotion revisions. No candidate code was executed.
 
 ## Follow the credit
 
-782 rows supplied at least one dependency, 30 explicitly supplied an empty list, and 6 did not supply a list in a successful response. The 53 unavailable records cover 33 failed, 4 rejected and 16 cancelled submissions. Each returned an unavailable first page on a separate CLI check too. Credit stays on the submission. A null list and an explicit empty list mean different things.
+785 rows supplied at least one dependency, 30 explicitly supplied an empty list, and 6 did not supply a list in a successful response. We could not retrieve 53 histories (16 cancelled, 33 failed, 4 rejected). Each returned an unavailable first page on a separate CLI check too. Credit stays on the submission. A null list and an explicit empty list mean different things.
 
-Of 3,697 pending additions, 741 connect different tracks. No accepted edges were returned. A dependency listed in a proposal remains provisional. The [lineage table](../data/submissions.json) includes accepted submissions and editorial links to other accepted IDs with the same reported digest. [What that comparison can establish](../negatives/digest-comparisons.md).
+Of 3,716 pending additions, 748 connect different tracks. No accepted edges were returned. A dependency listed in a proposal remains provisional. The [lineage table](../data/submissions.json) includes accepted submissions and editorial links to other accepted IDs with the same reported digest. [What that comparison can establish](../negatives/digest-comparisons.md).
 
 ## Measurements and failures
 
-808 entries have official metrics. Among measured records with a claim, 2 claims differ from the public scalar score. The [contract](../overview/00-contract-and-thresholds.md) explains why a Pareto scalar alone cannot represent both coordinates. The Hub preserves claims separately.
+811 entries have official metrics. Among measured records with a claim, 2 claims differ from the public scalar score. The [contract](../overview/00-contract-and-thresholds.md) explains why a Pareto scalar alone cannot represent both coordinates. The Hub preserves claims separately.
 
 ### Check the unit on a claim
 

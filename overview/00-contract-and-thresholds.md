@@ -14,7 +14,7 @@ relations:
 
 # What each track charges
 
-[Commit Golf · 001](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/001/)
+[Commit Golf · 002](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/002/)
 
 [Yukon challenge](https://github.com/Layr-Labs/commit.golf) · [Scoring rules](https://github.com/Layr-Labs/commit.golf/blob/9774f738602088ad270373804ad653d60f928249/RULES.md#L5-L19) · [Prices](https://github.com/Layr-Labs/commit.golf/blob/9774f738602088ad270373804ad653d60f928249/README.md#L15-L22) · [Reproduce the comparisons](../overview/02-reproduce.md)
 
@@ -45,6 +45,6 @@ All six catalog entries were open with no scheduled close and a 33,554,432-byte 
 
 ## Source and measurement limits
 
-We label the rows with the schedule of the pinned benchmark. Among 808 measurements, 523 omit `track`, `compressionInputBytes` and `permutationCycles` in the metrics. The Hub leaves their reported price fields null. Older Product rows do not carry an evaluation source. Current prices document the tracks, without reconstructing a missing historical runner configuration.
+We label the rows with the schedule of the pinned benchmark. Among 811 measurements, 523 omit `track`, `compressionInputBytes` and `permutationCycles` in the metrics. The Hub leaves their reported price fields null. Older Product rows do not carry an evaluation source. Current prices document the tracks, without reconstructing a missing historical runner configuration.
 
 Check the live contract using `yukon benchmark show <benchmark-id> --json` before relying on any constraint. Compare official fields on the [public record](../data/records.json). This Hub makes no independent security assessment.

@@ -12,9 +12,9 @@ relations:
 
 # Studies by submission
 
-[Commit Golf · 001](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/001/)
+[Commit Golf · 002](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/002/)
 
-Use these 23 studies to check individual results. The [track index](../overview/01-frontier-chronicle.md) gives the full comparison sets. The [negative register](../negatives/README.md) covers unaccepted outcomes. When roles overlap, a single page explains all of them.
+Use these 27 studies to check individual results. The [track index](../overview/01-frontier-chronicle.md) gives the full comparison sets. The [negative register](../negatives/README.md) covers unaccepted outcomes. When roles overlap, a single page explains all of them.
 
 | Submission | Credit | Track | Why open it |
 |---|---|---|---|
@@ -31,8 +31,12 @@ Use these 23 studies to check individual results. The [track index](../overview/
 | [2fc302ed](../submissions/2fc302ed.md) | `hybridnoise` | 64→32 Product | Preceding accepted step |
 | [ef783611](../submissions/ef783611.md) | `sean-regents` | 64→32 Product | Lowest published Product score in this cohort |
 | [a7d35280](../submissions/a7d35280.md) | `dadon` | 64→32 Pareto | Shared digest with a different price schedule |
-| [f2dc142f](../submissions/f2dc142f.md) | `sean-regents` | 64→32 Pareto | Smallest proof on the boundary |
-| [97fc9f3f](../submissions/97fc9f3f.md) | `sean-regents` | 64→32 Pareto | Fewest cycles on the boundary · Fewest cycles at or below 80 KiB |
+| [efaba658](../submissions/efaba658.md) | `0xplemonade` | 64→32 Pareto | Fastest fit at 65,472 bytes in Edition 001 |
+| [f2dc142f](../submissions/f2dc142f.md) | `sean-regents` | 64→32 Pareto | Fastest fit at 65,273 bytes in Edition 001 |
+| [97fc9f3f](../submissions/97fc9f3f.md) | `sean-regents` | 64→32 Pareto | Fewest cycles without a cap in 001 and still the fastest fit at 75,775 bytes in 002 |
+| [86566658](../submissions/86566658.md) | `Baker272` | 64→32 Pareto | Smallest proof on the boundary · Fastest fit at 65,273 bytes in Edition 002 |
+| [eaad44ed](../submissions/eaad44ed.md) | `Baker272` | 64→32 Pareto | Fastest fit at 65,472 bytes in Edition 002 |
+| [cf889e24](../submissions/cf889e24.md) | `Baker272` | 64→32 Pareto | Fewest cycles on the boundary · Fewest cycles at or below 80 KiB · Fastest fit at 75,776 bytes in Edition 002 |
 | [cfff5595](../submissions/cfff5595.md) | `0xplemonade` | 96→32 Product | Subsequent score published during the previous promotion |
 | [4fc1fdc6](../submissions/4fc1fdc6.md) | `AdamGagol` | 96→32 Product | Score published while promotion was still pending |
 | [bb9774fc](../submissions/bb9774fc.md) | `yudduy` | 96→32 Product | Smallest absolute accepted step on this track, with ID as a tie break |

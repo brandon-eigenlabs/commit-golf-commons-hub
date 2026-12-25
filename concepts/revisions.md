@@ -12,7 +12,7 @@ relations:
 
 # Which commit does a result identify?
 
-[Commit Golf · 001](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/001/)
+[Commit Golf · 002](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/002/)
 
 Use a single submission UUID to join [normalized records](../data/records.json), the [accepted table](../data/frontier.json) and the public Yukon response. The benchmark pin identifies the track at capture. A submission can predate that pin.
 
@@ -25,7 +25,7 @@ Use a single submission UUID to join [normalized records](../data/records.json),
 | `officialMetrics.contractCommit` | Commit reported in the measurement |
 | `officialMetrics.artifactDigest` | Artifact identifier recorded with the result |
 
-All 584 accepted Pareto rows have matching submitted, evaluated and metric commits. Both score and validity evidence identify the same revision and the track’s source. All 204 Product acceptances lack an explicit evaluated commit, and the submitted and metric commits agree. 20 measured rejections have a metric commit but no submitted, evaluated or promoted commit in the listing.
+All 587 accepted Pareto rows have matching submitted, evaluated and metric commits. Both score and validity evidence identify the same revision and the track’s source. All 204 Product acceptances lack an explicit evaluated commit, and the submitted and metric commits agree. 20 measured rejections have a metric commit but no submitted, evaluated or promoted commit in the listing.
 
 ## When the hashes differ
 

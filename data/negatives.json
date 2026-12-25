@@ -2,7 +2,7 @@
   "schema": "yukon-commons-negatives/1",
   "challenge": "eigenlabs/commit-golf",
   "licence": "CC0-1.0",
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "rights_notice": "CC0 1.0 covers the Hub’s normalized data. Code, notes, workflow logs, separate contributions and papers retain their authors’ terms.",
   "negatives": [
     {
@@ -172,8 +172,15 @@
       ],
       "submissions": [
         "0bd01f9a-e0c4-4c37-b37d-7f3512f9d865",
-        "97fc9f3f-2041-42b7-afcc-b6b102ed566f",
-        "0b0a23b8-9360-457f-9f7c-de6eceba3383"
+        "cf889e24-2279-4bc8-9744-ae52b37f49f5",
+        "0b0a23b8-9360-457f-9f7c-de6eceba3383",
+        "f2dc142f-0307-48a6-90ad-218790efd1d0",
+        "86566658-c4a7-4b2f-b384-20070c0b5d46",
+        "eaad44ed-50ba-4efb-ab08-ec28db7093a7",
+        "efaba658-f5e1-4dcd-9485-eb97f3062fa5",
+        "fa2ef3cf-c835-45b4-a5cd-659e0215cb48",
+        "3ce6328a-4c24-4d34-b859-885ddf5a3a6a",
+        "97fc9f3f-2041-42b7-afcc-b6b102ed566f"
       ]
     },
     {

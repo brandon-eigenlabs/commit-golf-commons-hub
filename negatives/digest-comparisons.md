@@ -7,13 +7,14 @@ cites: [provenance2001]
 submissions: [e7e18f2b-d0c5-410e-adf8-41be33d50af0, a7d35280-c53f-40e6-8c1d-71765d19bf8b, 9b8735d7-7e4f-4590-80e2-ffc57fac472d, 8c865934-4145-4c56-9853-d5eb4584ec52]
 relations:
   - { rel: derives-from, target: data/comparisons.json }
+  - { rel: derives-from, target: data/records.json }
 ---
 
 # One digest does not predict one cost pair
 
-[Commit Golf · 001](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/001/)
+[Commit Golf · 002](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/002/)
 
-The reported artifact digest alone cannot identify a unique pair of certified costs across tracks. In 808 measured records, 107 reported digests occur across tracks, covering 232 records. Of these groups 13 contain more than one cost pair. This count includes the measured rejections.
+The reported artifact digest alone cannot identify a unique pair of certified costs across tracks. In 811 measured records, 107 reported digests occur across tracks, covering 232 records. Of these groups 13 contain more than one cost pair. This count includes the measured rejections.
 
 ## Check two accepted records
 
