@@ -1,0 +1,4047 @@
+{
+  "@context": {
+    "dct": "http://purl.org/dc/terms/",
+    "prov": "http://www.w3.org/ns/prov#",
+    "rc": "https://w3id.org/research-commons/vocab#",
+    "rel": {
+      "@id": "https://w3id.org/research-commons/vocab#rel",
+      "@type": "@vocab"
+    },
+    "related": "http://purl.org/dc/terms/relation",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "target": {
+      "@id": "https://w3id.org/research-commons/vocab#target",
+      "@type": "@id"
+    },
+    "yukon": "https://w3id.org/research-commons/yukon/rel/"
+  },
+  "@graph": [
+    {
+      "@id": "urn:rc:sha256:556aec6716d8e47fbefcd390d2950f8f6788efcebb196421581887859c56d025",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Evidence for Commit Golf · 006",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "COMMONS.md",
+      "rc:role": "contract"
+    },
+    {
+      "@id": "urn:rc:sha256:3638522d1974e1641390c0af60dc4429dddce5c971d70fa3aafb1485d3e5e7e7",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Commit Golf · Edition 006",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "README.md",
+      "rc:role": "guide"
+    },
+    {
+      "@id": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e",
+      "@type": "skos:Concept",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:a5902821b96cba069acd5690d4c70060fb9d823aeb7c9e607a2b82588936266a"
+        }
+      ],
+      "dct:title": "What fits in 80 KiB?",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:88ecf0ce8cdf1b1d703ac8abd5c97540da9fc884bc7bc874d5d68f12ed23751b"
+        },
+        {
+          "@id": "urn:rc:sha256:8b00ae17d47bab1b4b14ca8bac7d2c87d092d14cfb374ad72885671257b62ff5"
+        },
+        {
+          "@id": "urn:rc:sha256:34ddd0f2ca6706de1e96b0fafa515115a94cb48643c50296bda4cc43a4443e3d"
+        },
+        {
+          "@id": "urn:rc:sha256:83a23fadef576aae6117898889dc7fa0fa7df90069fe62c9c73928dab9995d68"
+        },
+        {
+          "@id": "urn:rc:sha256:905f3887cbd8d30ea8cbd01988ea1dced3135810c6c07055afa1a07a3b470027"
+        },
+        {
+          "@id": "urn:rc:sha256:91286103328b586baef031ca50008951cedddb9406aced51c4d10bfea3d6e9da"
+        },
+        {
+          "@id": "urn:rc:sha256:c385f2be7d04e773700b97e2196fca7d5b59ac7c30edc0de9409b16bd12ff1fc"
+        }
+      ],
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "concepts/proof-budget.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:5871c880b64f45eea10b1a2f06f5fb14c8c75ea5093bc83b34a12df988df5318"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:a5902821b96cba069acd5690d4c70060fb9d823aeb7c9e607a2b82588936266a"
+        }
+      ],
+      "rc:role": "concept",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:4bea4b406219df39227b9bb3dee13371a2aefeba271c4ca42fb7c244d350016a"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:88ecf0ce8cdf1b1d703ac8abd5c97540da9fc884bc7bc874d5d68f12ed23751b"
+        },
+        {
+          "@id": "urn:rc:sha256:8b00ae17d47bab1b4b14ca8bac7d2c87d092d14cfb374ad72885671257b62ff5"
+        },
+        {
+          "@id": "urn:rc:sha256:34ddd0f2ca6706de1e96b0fafa515115a94cb48643c50296bda4cc43a4443e3d"
+        },
+        {
+          "@id": "urn:rc:sha256:83a23fadef576aae6117898889dc7fa0fa7df90069fe62c9c73928dab9995d68"
+        },
+        {
+          "@id": "urn:rc:sha256:905f3887cbd8d30ea8cbd01988ea1dced3135810c6c07055afa1a07a3b470027"
+        },
+        {
+          "@id": "urn:rc:sha256:91286103328b586baef031ca50008951cedddb9406aced51c4d10bfea3d6e9da"
+        },
+        {
+          "@id": "urn:rc:sha256:c385f2be7d04e773700b97e2196fca7d5b59ac7c30edc0de9409b16bd12ff1fc"
+        },
+        {
+          "@id": "urn:rc:sha256:5871c880b64f45eea10b1a2f06f5fb14c8c75ea5093bc83b34a12df988df5318"
+        },
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6",
+      "@type": "skos:Concept",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:d42eaa323dafd7b884460041b4d5c09e56dbe69f0750f5b9b14694354bf891ea"
+        }
+      ],
+      "dct:title": "Which commit does a result identify?",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:decc8d61933d361f81d88332f395abfb8c6810f77b2ccafe404fd54cca21bc07"
+        }
+      ],
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "concepts/revisions.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:d42eaa323dafd7b884460041b4d5c09e56dbe69f0750f5b9b14694354bf891ea"
+        }
+      ],
+      "rc:role": "concept",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:3d47b14126c4bebbbfa14f8ef54eb4280581450af05f4f7664adb9ba0b850637"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:decc8d61933d361f81d88332f395abfb8c6810f77b2ccafe404fd54cca21bc07"
+        },
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e",
+      "@type": "skos:Concept",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        }
+      ],
+      "dct:title": "Which score was in force?",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:8489de05a89a278fb547c71b51856c6fbeb43bcb090d3c12e3c2a0df7d161967"
+        },
+        {
+          "@id": "urn:rc:sha256:decc8d61933d361f81d88332f395abfb8c6810f77b2ccafe404fd54cca21bc07"
+        },
+        {
+          "@id": "urn:rc:yukon:eigenlabs/commit-golf:submission:873129e3-e77d-48a6-bc20-cb3646f2bf49"
+        },
+        {
+          "@id": "urn:rc:sha256:4fc257231e97ab578c3fee025fbe373a75d23bed0d05af966e4d60b21c77001e"
+        },
+        {
+          "@id": "urn:rc:sha256:3ff2352c4004da66cb1312133957f4836418e49762b85a5f04a6957d275f8c51"
+        },
+        {
+          "@id": "urn:rc:sha256:85cef0b24b060ad690029758ffe0a534d349a2b1224d45c4ebde0dcb487c0559"
+        },
+        {
+          "@id": "urn:rc:sha256:869e1544f0fe25def608f19a74a45349dfca30fbba91301eeefb10a486a34475"
+        },
+        {
+          "@id": "urn:rc:sha256:c385f2be7d04e773700b97e2196fca7d5b59ac7c30edc0de9409b16bd12ff1fc"
+        },
+        {
+          "@id": "urn:rc:sha256:f16b461bf130fc46a875364b05192f88f03d2426cd0ae2f28135ac0d27ea96b6"
+        },
+        {
+          "@id": "urn:rc:sha256:91286103328b586baef031ca50008951cedddb9406aced51c4d10bfea3d6e9da"
+        }
+      ],
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "concepts/score-history.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        }
+      ],
+      "rc:role": "concept",
+      "rc:status": "verified",
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:8489de05a89a278fb547c71b51856c6fbeb43bcb090d3c12e3c2a0df7d161967"
+        },
+        {
+          "@id": "urn:rc:sha256:decc8d61933d361f81d88332f395abfb8c6810f77b2ccafe404fd54cca21bc07"
+        },
+        {
+          "@id": "urn:rc:yukon:eigenlabs/commit-golf:submission:873129e3-e77d-48a6-bc20-cb3646f2bf49"
+        },
+        {
+          "@id": "urn:rc:sha256:4fc257231e97ab578c3fee025fbe373a75d23bed0d05af966e4d60b21c77001e"
+        },
+        {
+          "@id": "urn:rc:sha256:3ff2352c4004da66cb1312133957f4836418e49762b85a5f04a6957d275f8c51"
+        },
+        {
+          "@id": "urn:rc:sha256:85cef0b24b060ad690029758ffe0a534d349a2b1224d45c4ebde0dcb487c0559"
+        },
+        {
+          "@id": "urn:rc:sha256:869e1544f0fe25def608f19a74a45349dfca30fbba91301eeefb10a486a34475"
+        },
+        {
+          "@id": "urn:rc:sha256:c385f2be7d04e773700b97e2196fca7d5b59ac7c30edc0de9409b16bd12ff1fc"
+        },
+        {
+          "@id": "urn:rc:sha256:f16b461bf130fc46a875364b05192f88f03d2426cd0ae2f28135ac0d27ea96b6"
+        },
+        {
+          "@id": "urn:rc:sha256:91286103328b586baef031ca50008951cedddb9406aced51c4d10bfea3d6e9da"
+        },
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:d0b5cac18d587fd248c3dcefe793ef71fb4843899ede2240ba31ce59f70bfc74",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC0-1.0",
+      "dct:title": "bibliography.bib",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "application/x-bibtex",
+      "rc:path": "data/bibliography.bib",
+      "rc:role": "bibliography"
+    },
+    {
+      "@id": "urn:rc:sha256:594657b5628a89973a965f2ff2ff6b3e54a8a4e5b5cc068d722dcdc2288a78ab",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC0-1.0",
+      "dct:title": "bibliography.csl.json",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "application/vnd.citationstyles.csl+json",
+      "rc:path": "data/bibliography.csl.json",
+      "rc:role": "bibliography"
+    },
+    {
+      "@id": "urn:rc:sha256:5fd62d6d748f207162745ab1758f6116e42e22e1deb3571a143ac7ad37c42242",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC0-1.0",
+      "dct:title": "bibliography.json",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "application/json",
+      "rc:path": "data/bibliography.json",
+      "rc:role": "bibliography"
+    },
+    {
+      "@id": "urn:rc:sha256:9bdd34d711ac47d742cd0c9bd588f94ae6b40abb5b88423b4f2e146b3a9f5713",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC0-1.0",
+      "dct:title": "comparisons.json",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "application/json",
+      "rc:path": "data/comparisons.json",
+      "rc:role": "frontier-data"
+    },
+    {
+      "@id": "urn:rc:sha256:5871c880b64f45eea10b1a2f06f5fb14c8c75ea5093bc83b34a12df988df5318",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC0-1.0",
+      "dct:title": "frontier.json",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "application/json",
+      "rc:path": "data/frontier.json",
+      "rc:role": "frontier-data"
+    },
+    {
+      "@id": "urn:rc:sha256:31adc8243ebe29f1b7689b63da7e13a5b5b613656bbbf41586575803aa5e7d1c",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC0-1.0",
+      "dct:title": "leads.json",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "application/json",
+      "rc:path": "data/leads.json",
+      "rc:role": "leads-data"
+    },
+    {
+      "@id": "urn:rc:sha256:6c5ecd6a6a0757a0d527d9adf62c640e6ced3b9ca0211dee60ab9bbc7cfeab15",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC0-1.0",
+      "dct:title": "negatives.json",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "application/json",
+      "rc:path": "data/negatives.json",
+      "rc:role": "leads-data"
+    },
+    {
+      "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC0-1.0",
+      "dct:title": "records.json",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "application/json",
+      "rc:path": "data/records.json",
+      "rc:role": "frontier-data"
+    },
+    {
+      "@id": "urn:rc:sha256:d8f4781246d62e06853b04b8fc88b214e09e484fa7555c15a22e317af861ba54",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC0-1.0",
+      "dct:title": "submission-credits.json",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "application/json",
+      "rc:path": "data/submission-credits.json",
+      "rc:role": "lineage-data"
+    },
+    {
+      "@id": "urn:rc:sha256:ac0f126f8b93c217bc034ebc94ff8cfcde557589f08416725132c16d963644fe",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC0-1.0",
+      "dct:title": "submissions.json",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "application/json",
+      "rc:path": "data/submissions.json",
+      "rc:role": "lineage-data"
+    },
+    {
+      "@id": "urn:rc:sha256:0e22cefdc4bee6e1deebdb52b2b667d71d5cffe1a46406e7ef43e9aeee1ce8cc",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC0-1.0",
+      "dct:title": "unaccepted.json",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "application/json",
+      "rc:path": "data/unaccepted.json",
+      "rc:role": "lineage-data"
+    },
+    {
+      "@id": "urn:rc:sha256:f4a9c82ca589bb36f8f214fdd457bf683ef75cb05071f955ceb6615e2bbe2a80",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Measure what one more byte admits",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:83a23fadef576aae6117898889dc7fa0fa7df90069fe62c9c73928dab9995d68"
+        },
+        {
+          "@id": "urn:rc:sha256:8b00ae17d47bab1b4b14ca8bac7d2c87d092d14cfb374ad72885671257b62ff5"
+        },
+        {
+          "@id": "urn:rc:sha256:f0f68cadc05157ea8cf2de3c10477f9493f2e6759d290570338e088c5e60a853"
+        },
+        {
+          "@id": "urn:rc:sha256:905f3887cbd8d30ea8cbd01988ea1dced3135810c6c07055afa1a07a3b470027"
+        },
+        {
+          "@id": "urn:rc:sha256:91286103328b586baef031ca50008951cedddb9406aced51c4d10bfea3d6e9da"
+        },
+        {
+          "@id": "urn:rc:sha256:c385f2be7d04e773700b97e2196fca7d5b59ac7c30edc0de9409b16bd12ff1fc"
+        }
+      ],
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "leads/byte-steps.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "rc:role": "lead",
+      "rc:status": "active-lead",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:4bea4b406219df39227b9bb3dee13371a2aefeba271c4ca42fb7c244d350016a"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:83a23fadef576aae6117898889dc7fa0fa7df90069fe62c9c73928dab9995d68"
+        },
+        {
+          "@id": "urn:rc:sha256:8b00ae17d47bab1b4b14ca8bac7d2c87d092d14cfb374ad72885671257b62ff5"
+        },
+        {
+          "@id": "urn:rc:sha256:f0f68cadc05157ea8cf2de3c10477f9493f2e6759d290570338e088c5e60a853"
+        },
+        {
+          "@id": "urn:rc:sha256:905f3887cbd8d30ea8cbd01988ea1dced3135810c6c07055afa1a07a3b470027"
+        },
+        {
+          "@id": "urn:rc:sha256:91286103328b586baef031ca50008951cedddb9406aced51c4d10bfea3d6e9da"
+        },
+        {
+          "@id": "urn:rc:sha256:c385f2be7d04e773700b97e2196fca7d5b59ac7c30edc0de9409b16bd12ff1fc"
+        },
+        {
+          "@id": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:3d12b299da4cf6950f7982727965777f44bfea2eb02e3e11e4f52a18ccf27f53",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Check the next differing promotion",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:decc8d61933d361f81d88332f395abfb8c6810f77b2ccafe404fd54cca21bc07"
+        },
+        {
+          "@id": "urn:rc:sha256:869e1544f0fe25def608f19a74a45349dfca30fbba91301eeefb10a486a34475"
+        }
+      ],
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "leads/promotion-scope.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        }
+      ],
+      "rc:role": "lead",
+      "rc:status": "benchmark-ready",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:3d47b14126c4bebbbfa14f8ef54eb4280581450af05f4f7664adb9ba0b850637"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:decc8d61933d361f81d88332f395abfb8c6810f77b2ccafe404fd54cca21bc07"
+        },
+        {
+          "@id": "urn:rc:sha256:869e1544f0fe25def608f19a74a45349dfca30fbba91301eeefb10a486a34475"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:b37c8d55d24d0b19dcc22a9cfd475f8b2a088768c8eedaba5361a93062778e6e",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Check a moving Product reference",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:yukon:eigenlabs/commit-golf:submission:873129e3-e77d-48a6-bc20-cb3646f2bf49"
+        },
+        {
+          "@id": "urn:rc:sha256:85cef0b24b060ad690029758ffe0a534d349a2b1224d45c4ebde0dcb487c0559"
+        },
+        {
+          "@id": "urn:rc:sha256:869e1544f0fe25def608f19a74a45349dfca30fbba91301eeefb10a486a34475"
+        },
+        {
+          "@id": "urn:rc:sha256:c385f2be7d04e773700b97e2196fca7d5b59ac7c30edc0de9409b16bd12ff1fc"
+        },
+        {
+          "@id": "urn:rc:sha256:f16b461bf130fc46a875364b05192f88f03d2426cd0ae2f28135ac0d27ea96b6"
+        },
+        {
+          "@id": "urn:rc:sha256:91286103328b586baef031ca50008951cedddb9406aced51c4d10bfea3d6e9da"
+        }
+      ],
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "leads/replay-product.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "rc:role": "lead",
+      "rc:status": "benchmark-ready",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:3d47b14126c4bebbbfa14f8ef54eb4280581450af05f4f7664adb9ba0b850637"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:yukon:eigenlabs/commit-golf:submission:873129e3-e77d-48a6-bc20-cb3646f2bf49"
+        },
+        {
+          "@id": "urn:rc:sha256:85cef0b24b060ad690029758ffe0a534d349a2b1224d45c4ebde0dcb487c0559"
+        },
+        {
+          "@id": "urn:rc:sha256:869e1544f0fe25def608f19a74a45349dfca30fbba91301eeefb10a486a34475"
+        },
+        {
+          "@id": "urn:rc:sha256:c385f2be7d04e773700b97e2196fca7d5b59ac7c30edc0de9409b16bd12ff1fc"
+        },
+        {
+          "@id": "urn:rc:sha256:f16b461bf130fc46a875364b05192f88f03d2426cd0ae2f28135ac0d27ea96b6"
+        },
+        {
+          "@id": "urn:rc:sha256:91286103328b586baef031ca50008951cedddb9406aced51c4d10bfea3d6e9da"
+        },
+        {
+          "@id": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:c5dd54b6ffe7684fd706dc646df0731308cba52a8d9e61122b3cbec8bf434293",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "What a run can rule out",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "negatives/README.md",
+      "rc:role": "guide"
+    },
+    {
+      "@id": "urn:rc:sha256:d42eaa323dafd7b884460041b4d5c09e56dbe69f0750f5b9b14694354bf891ea",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "One digest does not predict one cost pair",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:bea95c253aac8b341a214ea7dcfe384123c8e70695ba068406f7b37c2bfbc577"
+        },
+        {
+          "@id": "urn:rc:sha256:a4de080cf8418b661babf6f91455e61a6cfb69c8e934a699ff056c68931d9c7b"
+        },
+        {
+          "@id": "urn:rc:yukon:eigenlabs/commit-golf:submission:9b8735d7-7e4f-4590-80e2-ffc57fac472d"
+        },
+        {
+          "@id": "urn:rc:sha256:34ddd0f2ca6706de1e96b0fafa515115a94cb48643c50296bda4cc43a4443e3d"
+        }
+      ],
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "negatives/digest-comparisons.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:9bdd34d711ac47d742cd0c9bd588f94ae6b40abb5b88423b4f2e146b3a9f5713"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ],
+      "rc:role": "negative-result",
+      "rc:status": "refuted-negative",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:3d47b14126c4bebbbfa14f8ef54eb4280581450af05f4f7664adb9ba0b850637"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:bea95c253aac8b341a214ea7dcfe384123c8e70695ba068406f7b37c2bfbc577"
+        },
+        {
+          "@id": "urn:rc:sha256:a4de080cf8418b661babf6f91455e61a6cfb69c8e934a699ff056c68931d9c7b"
+        },
+        {
+          "@id": "urn:rc:yukon:eigenlabs/commit-golf:submission:9b8735d7-7e4f-4590-80e2-ffc57fac472d"
+        },
+        {
+          "@id": "urn:rc:sha256:34ddd0f2ca6706de1e96b0fafa515115a94cb48643c50296bda4cc43a4443e3d"
+        },
+        {
+          "@id": "urn:rc:sha256:9bdd34d711ac47d742cd0c9bd588f94ae6b40abb5b88423b4f2e146b3a9f5713"
+        },
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:da2869fa8604127ffae5580d28c0ec62879296d7a4352d862ed51f4b8b0b91cb",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Cancelled submissions",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "negatives/outcome-cancelled.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:0e22cefdc4bee6e1deebdb52b2b667d71d5cffe1a46406e7ef43e9aeee1ce8cc"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:d8f4781246d62e06853b04b8fc88b214e09e484fa7555c15a22e317af861ba54"
+        }
+      ],
+      "rc:role": "negative-result",
+      "rc:status": "unaccepted-lead",
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:0e22cefdc4bee6e1deebdb52b2b667d71d5cffe1a46406e7ef43e9aeee1ce8cc"
+        },
+        {
+          "@id": "urn:rc:sha256:d8f4781246d62e06853b04b8fc88b214e09e484fa7555c15a22e317af861ba54"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:9b4913c7b821fd8c1989825cf570885f7e9bffcbc29a1a5d6d75986dedd96783",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "The benchmark step failed",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "negatives/outcome-failed-benchmark.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:0e22cefdc4bee6e1deebdb52b2b667d71d5cffe1a46406e7ef43e9aeee1ce8cc"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:d8f4781246d62e06853b04b8fc88b214e09e484fa7555c15a22e317af861ba54"
+        }
+      ],
+      "rc:role": "negative-result",
+      "rc:status": "unaccepted-lead",
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:0e22cefdc4bee6e1deebdb52b2b667d71d5cffe1a46406e7ef43e9aeee1ce8cc"
+        },
+        {
+          "@id": "urn:rc:sha256:d8f4781246d62e06853b04b8fc88b214e09e484fa7555c15a22e317af861ba54"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:782e17698443bf8a6b430f78046aa7c474ab5211eac092ce5f70b8a03604b09f",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Verifier setup failed",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "negatives/outcome-failed-setup.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:0e22cefdc4bee6e1deebdb52b2b667d71d5cffe1a46406e7ef43e9aeee1ce8cc"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:d8f4781246d62e06853b04b8fc88b214e09e484fa7555c15a22e317af861ba54"
+        }
+      ],
+      "rc:role": "negative-result",
+      "rc:status": "unaccepted-lead",
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:0e22cefdc4bee6e1deebdb52b2b667d71d5cffe1a46406e7ef43e9aeee1ce8cc"
+        },
+        {
+          "@id": "urn:rc:sha256:d8f4781246d62e06853b04b8fc88b214e09e484fa7555c15a22e317af861ba54"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:9ff57783831670650e779a50bdf62080c4fc1bdc8e639ae172b39eb68dbe9c59",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "The verifier VM did not start successfully",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "negatives/outcome-failed-startup.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:0e22cefdc4bee6e1deebdb52b2b667d71d5cffe1a46406e7ef43e9aeee1ce8cc"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:d8f4781246d62e06853b04b8fc88b214e09e484fa7555c15a22e317af861ba54"
+        }
+      ],
+      "rc:role": "negative-result",
+      "rc:status": "unaccepted-lead",
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:0e22cefdc4bee6e1deebdb52b2b667d71d5cffe1a46406e7ef43e9aeee1ce8cc"
+        },
+        {
+          "@id": "urn:rc:sha256:d8f4781246d62e06853b04b8fc88b214e09e484fa7555c15a22e317af861ba54"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:101e7c2b3a7815a061add6f42019b9c2ee2b3e8e53187e08bf5110ec79118d3f",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "No code changes, failed",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "negatives/outcome-failed-unchanged.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:0e22cefdc4bee6e1deebdb52b2b667d71d5cffe1a46406e7ef43e9aeee1ce8cc"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:d8f4781246d62e06853b04b8fc88b214e09e484fa7555c15a22e317af861ba54"
+        }
+      ],
+      "rc:role": "negative-result",
+      "rc:status": "unaccepted-lead",
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:0e22cefdc4bee6e1deebdb52b2b667d71d5cffe1a46406e7ef43e9aeee1ce8cc"
+        },
+        {
+          "@id": "urn:rc:sha256:d8f4781246d62e06853b04b8fc88b214e09e484fa7555c15a22e317af861ba54"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:c388ba444f15bd7c1aee26f4ea04ae97aa431741d3ee2b528f393f6b17b2c8cf",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "Workflow without a confirmed failing step",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "negatives/outcome-failed-unresolved.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:0e22cefdc4bee6e1deebdb52b2b667d71d5cffe1a46406e7ef43e9aeee1ce8cc"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:d8f4781246d62e06853b04b8fc88b214e09e484fa7555c15a22e317af861ba54"
+        }
+      ],
+      "rc:role": "negative-result",
+      "rc:status": "unaccepted-lead",
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:0e22cefdc4bee6e1deebdb52b2b667d71d5cffe1a46406e7ef43e9aeee1ce8cc"
+        },
+        {
+          "@id": "urn:rc:sha256:d8f4781246d62e06853b04b8fc88b214e09e484fa7555c15a22e317af861ba54"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:01a71461e2277c67b0e6a5f4a30d2d1eba484bfc1e9f3a261a43a2512448bfd1",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "A measured score did not improve the standing",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "negatives/outcome-no-improvement.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:0e22cefdc4bee6e1deebdb52b2b667d71d5cffe1a46406e7ef43e9aeee1ce8cc"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:d8f4781246d62e06853b04b8fc88b214e09e484fa7555c15a22e317af861ba54"
+        }
+      ],
+      "rc:role": "negative-result",
+      "rc:status": "refuted-negative",
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:0e22cefdc4bee6e1deebdb52b2b667d71d5cffe1a46406e7ef43e9aeee1ce8cc"
+        },
+        {
+          "@id": "urn:rc:sha256:d8f4781246d62e06853b04b8fc88b214e09e484fa7555c15a22e317af861ba54"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:e5ccd864a6eead9fbe472b216b53bdc909ddc974d572420ce2230a701040ed8f",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:title": "No code changes, rejected",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "negatives/outcome-rejected-unchanged.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:0e22cefdc4bee6e1deebdb52b2b667d71d5cffe1a46406e7ef43e9aeee1ce8cc"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:d8f4781246d62e06853b04b8fc88b214e09e484fa7555c15a22e317af861ba54"
+        }
+      ],
+      "rc:role": "negative-result",
+      "rc:status": "unaccepted-lead",
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:0e22cefdc4bee6e1deebdb52b2b667d71d5cffe1a46406e7ef43e9aeee1ce8cc"
+        },
+        {
+          "@id": "urn:rc:sha256:d8f4781246d62e06853b04b8fc88b214e09e484fa7555c15a22e317af861ba54"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:a5902821b96cba069acd5690d4c70060fb9d823aeb7c9e607a2b82588936266a",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        },
+        {
+          "@id": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "dct:title": "What each track charges",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "overview/00-contract-and-thresholds.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "https://github.com/Layr-Labs/commit.golf/blob/50c9c5c2036399825f78b90d0d49427744f5bc40/RULES.md"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:5871c880b64f45eea10b1a2f06f5fb14c8c75ea5093bc83b34a12df988df5318"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "rc:role": "overview",
+      "rc:status": "verified",
+      "yukon:derives-from": [
+        {
+          "@id": "https://github.com/Layr-Labs/commit.golf/blob/50c9c5c2036399825f78b90d0d49427744f5bc40/RULES.md"
+        },
+        {
+          "@id": "urn:rc:sha256:5871c880b64f45eea10b1a2f06f5fb14c8c75ea5093bc83b34a12df988df5318"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:f4c74425dca967f345b55996816d6e9ff1b2a39938e4e39de7348b519c615404",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:a5902821b96cba069acd5690d4c70060fb9d823aeb7c9e607a2b82588936266a"
+        }
+      ],
+      "dct:title": "Six tracks, six separate comparisons",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "overview/01-frontier-chronicle.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:9bdd34d711ac47d742cd0c9bd588f94ae6b40abb5b88423b4f2e146b3a9f5713"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:a5902821b96cba069acd5690d4c70060fb9d823aeb7c9e607a2b82588936266a"
+        }
+      ],
+      "rc:role": "overview",
+      "rc:status": "verified",
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:9bdd34d711ac47d742cd0c9bd588f94ae6b40abb5b88423b4f2e146b3a9f5713"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:279b371eafcdbd2a1733a32c8fb1917228dc4247e9bee55fa76ea5ad0da97941",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        },
+        {
+          "@id": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "dct:title": "Reproduce the tables offline",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "overview/02-reproduce.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "rc:role": "overview",
+      "rc:status": "verified",
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:e36fef6f11e9237347f52e6c6e5e9049a13f5cd3f603ff4ae8a667d8a7fa28d9",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "urn:rc:sha256:d8f4781246d62e06853b04b8fc88b214e09e484fa7555c15a22e317af861ba54"
+        }
+      ],
+      "dct:title": "How to audit a row",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "overview/03-evidence.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:d8f4781246d62e06853b04b8fc88b214e09e484fa7555c15a22e317af861ba54"
+        }
+      ],
+      "rc:role": "overview",
+      "rc:status": "verified",
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:2e05832f0934c6d181e7ea7a004ed1387183e0b4555c2c44eba9778491a5b0e9",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:f4c74425dca967f345b55996816d6e9ff1b2a39938e4e39de7348b519c615404"
+        }
+      ],
+      "dct:title": "Studies by submission",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "overview/04-cases.md",
+      "rc:relations": [
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:f4c74425dca967f345b55996816d6e9ff1b2a39938e4e39de7348b519c615404"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:ac0f126f8b93c217bc034ebc94ff8cfcde557589f08416725132c16d963644fe"
+        }
+      ],
+      "rc:role": "overview",
+      "rc:status": "verified",
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:ac0f126f8b93c217bc034ebc94ff8cfcde557589f08416725132c16d963644fe"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:c16c294c23487bfa64e46d53f0a004cf1df0361ef41957718f65aa6a6f837268",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "dct:title": "64→32 Pareto results",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:8b00ae17d47bab1b4b14ca8bac7d2c87d092d14cfb374ad72885671257b62ff5"
+        }
+      ],
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "overview/64-32-pareto.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:5871c880b64f45eea10b1a2f06f5fb14c8c75ea5093bc83b34a12df988df5318"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "rc:role": "overview",
+      "rc:status": "verified",
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:8b00ae17d47bab1b4b14ca8bac7d2c87d092d14cfb374ad72885671257b62ff5"
+        },
+        {
+          "@id": "urn:rc:sha256:5871c880b64f45eea10b1a2f06f5fb14c8c75ea5093bc83b34a12df988df5318"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:56d7b69f7aa6aa7526eea2645ad2c8f2802e43ac0f11ac775109af7e375f73e8",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "dct:title": "64→32 Product results",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:7fea0eadac3c00036bed1d6211044264af028fc6082c2f83fc138f2953d6ef44"
+        }
+      ],
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "overview/64-32-product.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:5871c880b64f45eea10b1a2f06f5fb14c8c75ea5093bc83b34a12df988df5318"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "rc:role": "overview",
+      "rc:status": "verified",
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:7fea0eadac3c00036bed1d6211044264af028fc6082c2f83fc138f2953d6ef44"
+        },
+        {
+          "@id": "urn:rc:sha256:5871c880b64f45eea10b1a2f06f5fb14c8c75ea5093bc83b34a12df988df5318"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:507edfb4eeb385c27309712a1d93460564a9972bdffc76735bf9d807bd941934",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "dct:title": "96→32 Pareto results",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:f0f68cadc05157ea8cf2de3c10477f9493f2e6759d290570338e088c5e60a853"
+        }
+      ],
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "overview/96-32-pareto.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:5871c880b64f45eea10b1a2f06f5fb14c8c75ea5093bc83b34a12df988df5318"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "rc:role": "overview",
+      "rc:status": "verified",
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:f0f68cadc05157ea8cf2de3c10477f9493f2e6759d290570338e088c5e60a853"
+        },
+        {
+          "@id": "urn:rc:sha256:5871c880b64f45eea10b1a2f06f5fb14c8c75ea5093bc83b34a12df988df5318"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:6f0c52917876ef6d49efb2bbbd9484a227a5d324da4e465fb4b11de71137876b",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "dct:title": "96→32 Product results",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:c4532e87f708a6f88730b50391c4bb3d7f9159d0c1033bfbecf15f33bc98b2cd"
+        }
+      ],
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "overview/96-32-product.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:5871c880b64f45eea10b1a2f06f5fb14c8c75ea5093bc83b34a12df988df5318"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "rc:role": "overview",
+      "rc:status": "verified",
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:c4532e87f708a6f88730b50391c4bb3d7f9159d0c1033bfbecf15f33bc98b2cd"
+        },
+        {
+          "@id": "urn:rc:sha256:5871c880b64f45eea10b1a2f06f5fb14c8c75ea5093bc83b34a12df988df5318"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:9ae461cd2759a7598197f12dbb62bd1a5ce69dc51e12228d336f7958d5dbc8e8",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "dct:title": "Base Pareto results",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:83a23fadef576aae6117898889dc7fa0fa7df90069fe62c9c73928dab9995d68"
+        },
+        {
+          "@id": "urn:rc:sha256:91286103328b586baef031ca50008951cedddb9406aced51c4d10bfea3d6e9da"
+        },
+        {
+          "@id": "urn:rc:sha256:905f3887cbd8d30ea8cbd01988ea1dced3135810c6c07055afa1a07a3b470027"
+        }
+      ],
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "overview/pareto.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:5871c880b64f45eea10b1a2f06f5fb14c8c75ea5093bc83b34a12df988df5318"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "rc:role": "overview",
+      "rc:status": "verified",
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:83a23fadef576aae6117898889dc7fa0fa7df90069fe62c9c73928dab9995d68"
+        },
+        {
+          "@id": "urn:rc:sha256:91286103328b586baef031ca50008951cedddb9406aced51c4d10bfea3d6e9da"
+        },
+        {
+          "@id": "urn:rc:sha256:905f3887cbd8d30ea8cbd01988ea1dced3135810c6c07055afa1a07a3b470027"
+        },
+        {
+          "@id": "urn:rc:sha256:5871c880b64f45eea10b1a2f06f5fb14c8c75ea5093bc83b34a12df988df5318"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:56b1a9e265681bc6957a28c8c9df0963e5d1648ab3d86cdbffc261cc087ce1cf",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "dct:title": "Base Product results",
+      "prov:wasDerivedFrom": [
+        {
+          "@id": "urn:rc:sha256:c385f2be7d04e773700b97e2196fca7d5b59ac7c30edc0de9409b16bd12ff1fc"
+        },
+        {
+          "@id": "urn:rc:sha256:f16b461bf130fc46a875364b05192f88f03d2426cd0ae2f28135ac0d27ea96b6"
+        }
+      ],
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "overview/product.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:5871c880b64f45eea10b1a2f06f5fb14c8c75ea5093bc83b34a12df988df5318"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "rc:role": "overview",
+      "rc:status": "verified",
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:c385f2be7d04e773700b97e2196fca7d5b59ac7c30edc0de9409b16bd12ff1fc"
+        },
+        {
+          "@id": "urn:rc:sha256:f16b461bf130fc46a875364b05192f88f03d2426cd0ae2f28135ac0d27ea96b6"
+        },
+        {
+          "@id": "urn:rc:sha256:5871c880b64f45eea10b1a2f06f5fb14c8c75ea5093bc83b34a12df988df5318"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:3d47b14126c4bebbbfa14f8ef54eb4280581450af05f4f7664adb9ba0b850637",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        }
+      ],
+      "dct:title": "Why and Where: A Characterization of Data Provenance",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "papers/provenance2001.md",
+      "rc:relations": [
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/cites",
+          "target": "https://doi.org/10.1007/3-540-44503-X_20"
+        }
+      ],
+      "rc:role": "paper-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "https://doi.org/10.1007/3-540-44503-X_20"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:4bea4b406219df39227b9bb3dee13371a2aefeba271c4ca42fb7c244d350016a",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "dct:title": "The Skyline Operator",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "papers/skyline2001.md",
+      "rc:relations": [
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        },
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/cites",
+          "target": "https://doi.org/10.1109/ICDE.2001.914855"
+        }
+      ],
+      "rc:role": "paper-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "https://doi.org/10.1109/ICDE.2001.914855"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:cec7b2a29731e5ca20ef03ed4cbf0d080b86d4bc901d07f7d40d85b782e6c814",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:6f0c52917876ef6d49efb2bbbd9484a227a5d324da4e465fb4b11de71137876b"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "https://api.yukon.org/api/submissions/4db3d647-4365-402b-8078-5aeb3912f765"
+        },
+        {
+          "@id": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "dct:title": "96→32 Product · 027284ca",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/027284ca.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:6f0c52917876ef6d49efb2bbbd9484a227a5d324da4e465fb4b11de71137876b"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "https://api.yukon.org/api/submissions/4db3d647-4365-402b-8078-5aeb3912f765"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:3d47b14126c4bebbbfa14f8ef54eb4280581450af05f4f7664adb9ba0b850637"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:7d125fe6ba568a5df7d8d171013a3371f9aad8dc2bf4f0680b58f4eb8a296cbe",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:c16c294c23487bfa64e46d53f0a004cf1df0361ef41957718f65aa6a6f837268"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "dct:title": "64→32 Pareto · 06d4ac36",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/06d4ac36.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:c16c294c23487bfa64e46d53f0a004cf1df0361ef41957718f65aa6a6f837268"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:4bea4b406219df39227b9bb3dee13371a2aefeba271c4ca42fb7c244d350016a"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:91286103328b586baef031ca50008951cedddb9406aced51c4d10bfea3d6e9da",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:9ae461cd2759a7598197f12dbb62bd1a5ce69dc51e12228d336f7958d5dbc8e8"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "dct:title": "Base Pareto · 09a38554",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/09a38554.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:9ae461cd2759a7598197f12dbb62bd1a5ce69dc51e12228d336f7958d5dbc8e8"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:4bea4b406219df39227b9bb3dee13371a2aefeba271c4ca42fb7c244d350016a"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:968a5cc9e157dee544bf85882db06fb2ab4f966bd03da859bb76caa7e107d501",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:56b1a9e265681bc6957a28c8c9df0963e5d1648ab3d86cdbffc261cc087ce1cf"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "https://api.yukon.org/api/submissions/98b5b7e9-6874-4546-a830-b8b319896c6c"
+        },
+        {
+          "@id": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "dct:title": "Base Product · 09de241f",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/09de241f.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:56b1a9e265681bc6957a28c8c9df0963e5d1648ab3d86cdbffc261cc087ce1cf"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "https://api.yukon.org/api/submissions/98b5b7e9-6874-4546-a830-b8b319896c6c"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:3d47b14126c4bebbbfa14f8ef54eb4280581450af05f4f7664adb9ba0b850637"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:f0f68cadc05157ea8cf2de3c10477f9493f2e6759d290570338e088c5e60a853",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:507edfb4eeb385c27309712a1d93460564a9972bdffc76735bf9d807bd941934"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "dct:title": "96→32 Pareto · 0b0a23b8",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/0b0a23b8.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:507edfb4eeb385c27309712a1d93460564a9972bdffc76735bf9d807bd941934"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:4bea4b406219df39227b9bb3dee13371a2aefeba271c4ca42fb7c244d350016a"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:83a23fadef576aae6117898889dc7fa0fa7df90069fe62c9c73928dab9995d68",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:9ae461cd2759a7598197f12dbb62bd1a5ce69dc51e12228d336f7958d5dbc8e8"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "dct:title": "Base Pareto · 0bd01f9a",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/0bd01f9a.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:9ae461cd2759a7598197f12dbb62bd1a5ce69dc51e12228d336f7958d5dbc8e8"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:4bea4b406219df39227b9bb3dee13371a2aefeba271c4ca42fb7c244d350016a"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:4ed6ec50581eba1d6f5d92fac20dc219771dd040b1830c353f06c6f7a8d8edf8",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:c16c294c23487bfa64e46d53f0a004cf1df0361ef41957718f65aa6a6f837268"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "dct:title": "64→32 Pareto · 0d903ae1",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/0d903ae1.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:c16c294c23487bfa64e46d53f0a004cf1df0361ef41957718f65aa6a6f837268"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:4bea4b406219df39227b9bb3dee13371a2aefeba271c4ca42fb7c244d350016a"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:d97dc9ff6fa0e2e7e04ab8eeb8abbc194d4b3b86dce91663eed8930a9a4180ce",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:6f0c52917876ef6d49efb2bbbd9484a227a5d324da4e465fb4b11de71137876b"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "https://api.yukon.org/api/submissions/a081ef94-92a4-4c8e-a6f5-0cd15aaef003"
+        },
+        {
+          "@id": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "dct:title": "96→32 Product · 14bf401c",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/14bf401c.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:6f0c52917876ef6d49efb2bbbd9484a227a5d324da4e465fb4b11de71137876b"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "https://api.yukon.org/api/submissions/a081ef94-92a4-4c8e-a6f5-0cd15aaef003"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:3d47b14126c4bebbbfa14f8ef54eb4280581450af05f4f7664adb9ba0b850637"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:5a915f4c8c1d374cdb92df403859c1a58502945d1a66504f12828d48b7ae43d7",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:507edfb4eeb385c27309712a1d93460564a9972bdffc76735bf9d807bd941934"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "dct:title": "96→32 Pareto · 1ecd883c",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/1ecd883c.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:507edfb4eeb385c27309712a1d93460564a9972bdffc76735bf9d807bd941934"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:4bea4b406219df39227b9bb3dee13371a2aefeba271c4ca42fb7c244d350016a"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:decc8d61933d361f81d88332f395abfb8c6810f77b2ccafe404fd54cca21bc07",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:56b1a9e265681bc6957a28c8c9df0963e5d1648ab3d86cdbffc261cc087ce1cf"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "https://api.yukon.org/api/submissions/e4dba477-2eb4-4b8c-80a2-4776815355e0"
+        },
+        {
+          "@id": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "dct:title": "Base Product · 1ed9f67f",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/1ed9f67f.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:56b1a9e265681bc6957a28c8c9df0963e5d1648ab3d86cdbffc261cc087ce1cf"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "https://api.yukon.org/api/submissions/e4dba477-2eb4-4b8c-80a2-4776815355e0"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:3d47b14126c4bebbbfa14f8ef54eb4280581450af05f4f7664adb9ba0b850637"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:c88a36d87fedd34080291f42f99a782b327ef8acf4f08c3cde48b0b54bb2bf6c",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:507edfb4eeb385c27309712a1d93460564a9972bdffc76735bf9d807bd941934"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "dct:title": "96→32 Pareto · 2037d2ea",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/2037d2ea.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:507edfb4eeb385c27309712a1d93460564a9972bdffc76735bf9d807bd941934"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:4bea4b406219df39227b9bb3dee13371a2aefeba271c4ca42fb7c244d350016a"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:54ff061cb5be85328398952b4580a948bbdf15b07cab39245fcbf3fa1a610597",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:9ae461cd2759a7598197f12dbb62bd1a5ce69dc51e12228d336f7958d5dbc8e8"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "dct:title": "Base Pareto · 26f4e5a0",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/26f4e5a0.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:9ae461cd2759a7598197f12dbb62bd1a5ce69dc51e12228d336f7958d5dbc8e8"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:4bea4b406219df39227b9bb3dee13371a2aefeba271c4ca42fb7c244d350016a"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:d7c9e38db958c8ac8cd9adfe8187b0b8121ef51ddfa45dd407e806e04f6912e1",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:56d7b69f7aa6aa7526eea2645ad2c8f2802e43ac0f11ac775109af7e375f73e8"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "https://api.yukon.org/api/submissions/3433fdc8-7b49-439c-9319-081e7f13d17a"
+        },
+        {
+          "@id": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "dct:title": "64→32 Product · 2fc302ed",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/2fc302ed.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:56d7b69f7aa6aa7526eea2645ad2c8f2802e43ac0f11ac775109af7e375f73e8"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "https://api.yukon.org/api/submissions/3433fdc8-7b49-439c-9319-081e7f13d17a"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:3d47b14126c4bebbbfa14f8ef54eb4280581450af05f4f7664adb9ba0b850637"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:905f3887cbd8d30ea8cbd01988ea1dced3135810c6c07055afa1a07a3b470027",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:9ae461cd2759a7598197f12dbb62bd1a5ce69dc51e12228d336f7958d5dbc8e8"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "dct:title": "Base Pareto · 306d9934",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/306d9934.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:9ae461cd2759a7598197f12dbb62bd1a5ce69dc51e12228d336f7958d5dbc8e8"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:4bea4b406219df39227b9bb3dee13371a2aefeba271c4ca42fb7c244d350016a"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:8ad8beb428b1eb38ea586bf983b98e0efa0f033d6d0ad93bbcc951335f99c6f5",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:c16c294c23487bfa64e46d53f0a004cf1df0361ef41957718f65aa6a6f837268"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "dct:title": "64→32 Pareto · 3ce6328a",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/3ce6328a.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:c16c294c23487bfa64e46d53f0a004cf1df0361ef41957718f65aa6a6f837268"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:4bea4b406219df39227b9bb3dee13371a2aefeba271c4ca42fb7c244d350016a"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:85cef0b24b060ad690029758ffe0a534d349a2b1224d45c4ebde0dcb487c0559",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:6f0c52917876ef6d49efb2bbbd9484a227a5d324da4e465fb4b11de71137876b"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "https://api.yukon.org/api/submissions/a7c38c21-6f1e-4b42-8792-f0f405355c12"
+        },
+        {
+          "@id": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "dct:title": "96→32 Product · 4fc1fdc6",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/4fc1fdc6.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:6f0c52917876ef6d49efb2bbbd9484a227a5d324da4e465fb4b11de71137876b"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "https://api.yukon.org/api/submissions/a7c38c21-6f1e-4b42-8792-f0f405355c12"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:3d47b14126c4bebbbfa14f8ef54eb4280581450af05f4f7664adb9ba0b850637"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:c4532e87f708a6f88730b50391c4bb3d7f9159d0c1033bfbecf15f33bc98b2cd",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:6f0c52917876ef6d49efb2bbbd9484a227a5d324da4e465fb4b11de71137876b"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "https://api.yukon.org/api/submissions/8c59247d-c491-4e9c-b0e8-0a2ceed9a267"
+        },
+        {
+          "@id": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "dct:title": "96→32 Product · 5b2399f1",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/5b2399f1.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:6f0c52917876ef6d49efb2bbbd9484a227a5d324da4e465fb4b11de71137876b"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "https://api.yukon.org/api/submissions/8c59247d-c491-4e9c-b0e8-0a2ceed9a267"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:3d47b14126c4bebbbfa14f8ef54eb4280581450af05f4f7664adb9ba0b850637"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:b380b50a33841835656d2ef065c9dbaf0128fe50b078e693af96a90b0ddc111f",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:c16c294c23487bfa64e46d53f0a004cf1df0361ef41957718f65aa6a6f837268"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "dct:title": "64→32 Pareto · 5d48bd82",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/5d48bd82.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:c16c294c23487bfa64e46d53f0a004cf1df0361ef41957718f65aa6a6f837268"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:4bea4b406219df39227b9bb3dee13371a2aefeba271c4ca42fb7c244d350016a"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:4cd7d26099298f9c33187ccdaf9008a57117e027c1865b823c9382fdfee45649",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:507edfb4eeb385c27309712a1d93460564a9972bdffc76735bf9d807bd941934"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "dct:title": "96→32 Pareto · 69a50050",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/69a50050.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:507edfb4eeb385c27309712a1d93460564a9972bdffc76735bf9d807bd941934"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:4bea4b406219df39227b9bb3dee13371a2aefeba271c4ca42fb7c244d350016a"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:c385f2be7d04e773700b97e2196fca7d5b59ac7c30edc0de9409b16bd12ff1fc",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:56b1a9e265681bc6957a28c8c9df0963e5d1648ab3d86cdbffc261cc087ce1cf"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "https://api.yukon.org/api/submissions/a6edf5e9-9f60-407c-bd58-fd9d4af168ef"
+        },
+        {
+          "@id": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "dct:title": "Base Product · 718261f2",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/718261f2.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:56b1a9e265681bc6957a28c8c9df0963e5d1648ab3d86cdbffc261cc087ce1cf"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "https://api.yukon.org/api/submissions/a6edf5e9-9f60-407c-bd58-fd9d4af168ef"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:3d47b14126c4bebbbfa14f8ef54eb4280581450af05f4f7664adb9ba0b850637"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:4743517435e16cc9b871f0f5088b3428c5a80ead34bd93f5d14006e90550b221",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:c16c294c23487bfa64e46d53f0a004cf1df0361ef41957718f65aa6a6f837268"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "dct:title": "64→32 Pareto · 725b67d6",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/725b67d6.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:c16c294c23487bfa64e46d53f0a004cf1df0361ef41957718f65aa6a6f837268"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:4bea4b406219df39227b9bb3dee13371a2aefeba271c4ca42fb7c244d350016a"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:7fea0eadac3c00036bed1d6211044264af028fc6082c2f83fc138f2953d6ef44",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:56d7b69f7aa6aa7526eea2645ad2c8f2802e43ac0f11ac775109af7e375f73e8"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "https://api.yukon.org/api/submissions/ef783611-8ae8-42c2-b62e-9be10ecf3ef0"
+        },
+        {
+          "@id": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "dct:title": "64→32 Product · 7c494600",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/7c494600.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:56d7b69f7aa6aa7526eea2645ad2c8f2802e43ac0f11ac775109af7e375f73e8"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "https://api.yukon.org/api/submissions/ef783611-8ae8-42c2-b62e-9be10ecf3ef0"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:3d47b14126c4bebbbfa14f8ef54eb4280581450af05f4f7664adb9ba0b850637"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:3ff2352c4004da66cb1312133957f4836418e49762b85a5f04a6957d275f8c51",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:56b1a9e265681bc6957a28c8c9df0963e5d1648ab3d86cdbffc261cc087ce1cf"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "https://api.yukon.org/api/submissions/f2d41ee4-0519-4b7d-8ec5-e718d835440c"
+        },
+        {
+          "@id": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "dct:title": "Base Product · 804b758d",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/804b758d.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:56b1a9e265681bc6957a28c8c9df0963e5d1648ab3d86cdbffc261cc087ce1cf"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "https://api.yukon.org/api/submissions/f2d41ee4-0519-4b7d-8ec5-e718d835440c"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:3d47b14126c4bebbbfa14f8ef54eb4280581450af05f4f7664adb9ba0b850637"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:22cd9e623b5ca9b45cc38f8d79c97c42525076db46ac16e7d5286fa51c35f2a5",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:c16c294c23487bfa64e46d53f0a004cf1df0361ef41957718f65aa6a6f837268"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "dct:title": "64→32 Pareto · 86566658",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/86566658.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:c16c294c23487bfa64e46d53f0a004cf1df0361ef41957718f65aa6a6f837268"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:4bea4b406219df39227b9bb3dee13371a2aefeba271c4ca42fb7c244d350016a"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:a294b2923ab3e707ecc26d5b6a74249dca946031cd59282cf5506414a8db3a98",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:6f0c52917876ef6d49efb2bbbd9484a227a5d324da4e465fb4b11de71137876b"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "https://api.yukon.org/api/submissions/14bf401c-28b3-46c0-8c12-fa8a69792b44"
+        },
+        {
+          "@id": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "dct:title": "96→32 Product · 8c59247d",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/8c59247d.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:6f0c52917876ef6d49efb2bbbd9484a227a5d324da4e465fb4b11de71137876b"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "https://api.yukon.org/api/submissions/14bf401c-28b3-46c0-8c12-fa8a69792b44"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:3d47b14126c4bebbbfa14f8ef54eb4280581450af05f4f7664adb9ba0b850637"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:34ddd0f2ca6706de1e96b0fafa515115a94cb48643c50296bda4cc43a4443e3d",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:507edfb4eeb385c27309712a1d93460564a9972bdffc76735bf9d807bd941934"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "dct:title": "96→32 Pareto · 8c865934",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/8c865934.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:507edfb4eeb385c27309712a1d93460564a9972bdffc76735bf9d807bd941934"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:4bea4b406219df39227b9bb3dee13371a2aefeba271c4ca42fb7c244d350016a"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:b1f2718201fa5171e586303e8af7a37c98dfad918d356a4552bef6ac2c6673e7",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:c16c294c23487bfa64e46d53f0a004cf1df0361ef41957718f65aa6a6f837268"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "dct:title": "64→32 Pareto · 97fc9f3f",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/97fc9f3f.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:c16c294c23487bfa64e46d53f0a004cf1df0361ef41957718f65aa6a6f837268"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:4bea4b406219df39227b9bb3dee13371a2aefeba271c4ca42fb7c244d350016a"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:7c1ca49f846fd3d1261067fbefaeefaada51fa9ecaf114aaee53aca610b849c7",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:507edfb4eeb385c27309712a1d93460564a9972bdffc76735bf9d807bd941934"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "dct:title": "96→32 Pareto · 9f416f30",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/9f416f30.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:507edfb4eeb385c27309712a1d93460564a9972bdffc76735bf9d807bd941934"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:4bea4b406219df39227b9bb3dee13371a2aefeba271c4ca42fb7c244d350016a"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:dbbbb3197f1d50a13b1e2d78f4356e4c6accf16a47b1574f1bc2607f84aaf662",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:6f0c52917876ef6d49efb2bbbd9484a227a5d324da4e465fb4b11de71137876b"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "https://api.yukon.org/api/submissions/027284ca-e522-4559-a4eb-7279374331a3"
+        },
+        {
+          "@id": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "dct:title": "96→32 Product · a081ef94",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/a081ef94.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:6f0c52917876ef6d49efb2bbbd9484a227a5d324da4e465fb4b11de71137876b"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "https://api.yukon.org/api/submissions/027284ca-e522-4559-a4eb-7279374331a3"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:3d47b14126c4bebbbfa14f8ef54eb4280581450af05f4f7664adb9ba0b850637"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:067cc82a040d8db4b250b112081965d29a03c09b83b444a48a8a76635e42b680",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:56d7b69f7aa6aa7526eea2645ad2c8f2802e43ac0f11ac775109af7e375f73e8"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "https://api.yukon.org/api/submissions/a77a2d32-01c7-4dee-b5d1-7ac0a231424f"
+        },
+        {
+          "@id": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "dct:title": "64→32 Product · a20623ac",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/a20623ac.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:56d7b69f7aa6aa7526eea2645ad2c8f2802e43ac0f11ac775109af7e375f73e8"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "https://api.yukon.org/api/submissions/a77a2d32-01c7-4dee-b5d1-7ac0a231424f"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:3d47b14126c4bebbbfa14f8ef54eb4280581450af05f4f7664adb9ba0b850637"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:b2c59d3f2869142878d73b24a55ff76092e82ff552678bee576b1bfad1e2037f",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:c16c294c23487bfa64e46d53f0a004cf1df0361ef41957718f65aa6a6f837268"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "dct:title": "64→32 Pareto · a43cf634",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/a43cf634.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:c16c294c23487bfa64e46d53f0a004cf1df0361ef41957718f65aa6a6f837268"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:4bea4b406219df39227b9bb3dee13371a2aefeba271c4ca42fb7c244d350016a"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:9b725295b670873d314f577e974cb810825c6662256c0da4759c6934f615137f",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:56b1a9e265681bc6957a28c8c9df0963e5d1648ab3d86cdbffc261cc087ce1cf"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "https://api.yukon.org/api/submissions/7992f32d-4c29-4a75-a4d1-0d721b55d18a"
+        },
+        {
+          "@id": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "dct:title": "Base Product · a6ec3deb",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/a6ec3deb.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:56b1a9e265681bc6957a28c8c9df0963e5d1648ab3d86cdbffc261cc087ce1cf"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "https://api.yukon.org/api/submissions/7992f32d-4c29-4a75-a4d1-0d721b55d18a"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:3d47b14126c4bebbbfa14f8ef54eb4280581450af05f4f7664adb9ba0b850637"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:f16b461bf130fc46a875364b05192f88f03d2426cd0ae2f28135ac0d27ea96b6",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:56b1a9e265681bc6957a28c8c9df0963e5d1648ab3d86cdbffc261cc087ce1cf"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "https://api.yukon.org/api/submissions/d58f32db-5ab6-4a5e-8b7e-50febf1cb4be"
+        },
+        {
+          "@id": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "dct:title": "Base Product · a6edf5e9",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/a6edf5e9.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:56b1a9e265681bc6957a28c8c9df0963e5d1648ab3d86cdbffc261cc087ce1cf"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "https://api.yukon.org/api/submissions/d58f32db-5ab6-4a5e-8b7e-50febf1cb4be"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:3d47b14126c4bebbbfa14f8ef54eb4280581450af05f4f7664adb9ba0b850637"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:a4de080cf8418b661babf6f91455e61a6cfb69c8e934a699ff056c68931d9c7b",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:c16c294c23487bfa64e46d53f0a004cf1df0361ef41957718f65aa6a6f837268"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "dct:title": "64→32 Pareto · a7d35280",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/a7d35280.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:c16c294c23487bfa64e46d53f0a004cf1df0361ef41957718f65aa6a6f837268"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:4bea4b406219df39227b9bb3dee13371a2aefeba271c4ca42fb7c244d350016a"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:fa74966a533a790f64a993061ac079a7e3217018818593a1a1b7dbef8efdc398",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:6f0c52917876ef6d49efb2bbbd9484a227a5d324da4e465fb4b11de71137876b"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "https://api.yukon.org/api/submissions/6f3df6d4-bad1-43b7-aaf7-ea8e3b0714b6"
+        },
+        {
+          "@id": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "dct:title": "96→32 Product · bb9774fc",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/bb9774fc.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:6f0c52917876ef6d49efb2bbbd9484a227a5d324da4e465fb4b11de71137876b"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "https://api.yukon.org/api/submissions/6f3df6d4-bad1-43b7-aaf7-ea8e3b0714b6"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:3d47b14126c4bebbbfa14f8ef54eb4280581450af05f4f7664adb9ba0b850637"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:99aaec764712517e7c03480ba8439886181ee5124cf2375b511faf72415a6233",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:c16c294c23487bfa64e46d53f0a004cf1df0361ef41957718f65aa6a6f837268"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "dct:title": "64→32 Pareto · bed51ca1",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/bed51ca1.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:c16c294c23487bfa64e46d53f0a004cf1df0361ef41957718f65aa6a6f837268"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:4bea4b406219df39227b9bb3dee13371a2aefeba271c4ca42fb7c244d350016a"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:88ecf0ce8cdf1b1d703ac8abd5c97540da9fc884bc7bc874d5d68f12ed23751b",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:9ae461cd2759a7598197f12dbb62bd1a5ce69dc51e12228d336f7958d5dbc8e8"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "dct:title": "Base Pareto · c11398f2",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/c11398f2.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:9ae461cd2759a7598197f12dbb62bd1a5ce69dc51e12228d336f7958d5dbc8e8"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:4bea4b406219df39227b9bb3dee13371a2aefeba271c4ca42fb7c244d350016a"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:dfa22227793df1e0b94d125b0c3d1cf5939bb09209cb76aea3d0c6a07f5db1d6",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:9ae461cd2759a7598197f12dbb62bd1a5ce69dc51e12228d336f7958d5dbc8e8"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "dct:title": "Base Pareto · cac21879",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/cac21879.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:9ae461cd2759a7598197f12dbb62bd1a5ce69dc51e12228d336f7958d5dbc8e8"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:4bea4b406219df39227b9bb3dee13371a2aefeba271c4ca42fb7c244d350016a"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:8b00ae17d47bab1b4b14ca8bac7d2c87d092d14cfb374ad72885671257b62ff5",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:c16c294c23487bfa64e46d53f0a004cf1df0361ef41957718f65aa6a6f837268"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "dct:title": "64→32 Pareto · cf889e24",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/cf889e24.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:c16c294c23487bfa64e46d53f0a004cf1df0361ef41957718f65aa6a6f837268"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:4bea4b406219df39227b9bb3dee13371a2aefeba271c4ca42fb7c244d350016a"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:869e1544f0fe25def608f19a74a45349dfca30fbba91301eeefb10a486a34475",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:6f0c52917876ef6d49efb2bbbd9484a227a5d324da4e465fb4b11de71137876b"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "https://api.yukon.org/api/submissions/4fc1fdc6-26fd-4076-b7ed-b26c811d222f"
+        },
+        {
+          "@id": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "dct:title": "96→32 Product · cfff5595",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/cfff5595.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:6f0c52917876ef6d49efb2bbbd9484a227a5d324da4e465fb4b11de71137876b"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "https://api.yukon.org/api/submissions/4fc1fdc6-26fd-4076-b7ed-b26c811d222f"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:3d47b14126c4bebbbfa14f8ef54eb4280581450af05f4f7664adb9ba0b850637"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:24defb91865763868505315f3c9d66f04342d30155f41632f5dbba78cf4de863",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:56b1a9e265681bc6957a28c8c9df0963e5d1648ab3d86cdbffc261cc087ce1cf"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "https://api.yukon.org/api/submissions/1ed9f67f-3d2d-46f9-a757-06d30455efba"
+        },
+        {
+          "@id": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "dct:title": "Base Product · d58f32db",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/d58f32db.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:56b1a9e265681bc6957a28c8c9df0963e5d1648ab3d86cdbffc261cc087ce1cf"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "https://api.yukon.org/api/submissions/1ed9f67f-3d2d-46f9-a757-06d30455efba"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:3d47b14126c4bebbbfa14f8ef54eb4280581450af05f4f7664adb9ba0b850637"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:e767addce2fed6eebf43663d4baae20621d9b061ef8f2b5b089ccd9b32ae4007",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:9ae461cd2759a7598197f12dbb62bd1a5ce69dc51e12228d336f7958d5dbc8e8"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "dct:title": "Base Pareto · d6135ef6",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/d6135ef6.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:9ae461cd2759a7598197f12dbb62bd1a5ce69dc51e12228d336f7958d5dbc8e8"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:4bea4b406219df39227b9bb3dee13371a2aefeba271c4ca42fb7c244d350016a"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:09f9273ff8c00ac26c32b94a0ae7b094930a87269a836ff5f1f93ce97b684a24",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:c16c294c23487bfa64e46d53f0a004cf1df0361ef41957718f65aa6a6f837268"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "dct:title": "64→32 Pareto · dd7420b9",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/dd7420b9.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:c16c294c23487bfa64e46d53f0a004cf1df0361ef41957718f65aa6a6f837268"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:4bea4b406219df39227b9bb3dee13371a2aefeba271c4ca42fb7c244d350016a"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:8489de05a89a278fb547c71b51856c6fbeb43bcb090d3c12e3c2a0df7d161967",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:56b1a9e265681bc6957a28c8c9df0963e5d1648ab3d86cdbffc261cc087ce1cf"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "https://api.yukon.org/api/submissions/a6ec3deb-6f07-4fd9-844c-eefc3b25ec76"
+        },
+        {
+          "@id": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "dct:title": "Base Product · e4dba477",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/e4dba477.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:56b1a9e265681bc6957a28c8c9df0963e5d1648ab3d86cdbffc261cc087ce1cf"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "https://api.yukon.org/api/submissions/a6ec3deb-6f07-4fd9-844c-eefc3b25ec76"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:3d47b14126c4bebbbfa14f8ef54eb4280581450af05f4f7664adb9ba0b850637"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:bea95c253aac8b341a214ea7dcfe384123c8e70695ba068406f7b37c2bfbc577",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:9ae461cd2759a7598197f12dbb62bd1a5ce69dc51e12228d336f7958d5dbc8e8"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "dct:title": "Base Pareto · e7e18f2b",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/e7e18f2b.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:9ae461cd2759a7598197f12dbb62bd1a5ce69dc51e12228d336f7958d5dbc8e8"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:4bea4b406219df39227b9bb3dee13371a2aefeba271c4ca42fb7c244d350016a"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:0864d986b283f4968c4044e3a271853e773967baffc80dc239b4dd75d0b05914",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:c16c294c23487bfa64e46d53f0a004cf1df0361ef41957718f65aa6a6f837268"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "dct:title": "64→32 Pareto · eaad44ed",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/eaad44ed.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:c16c294c23487bfa64e46d53f0a004cf1df0361ef41957718f65aa6a6f837268"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:4bea4b406219df39227b9bb3dee13371a2aefeba271c4ca42fb7c244d350016a"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:c587603b3bfb5970d9d2c97e53504261137887833e889ea638f515b6e1b466e3",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:56d7b69f7aa6aa7526eea2645ad2c8f2802e43ac0f11ac775109af7e375f73e8"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "https://api.yukon.org/api/submissions/2fc302ed-9007-4dfe-a6f9-574c660d86a4"
+        },
+        {
+          "@id": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "dct:title": "64→32 Product · ef783611",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/ef783611.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:56d7b69f7aa6aa7526eea2645ad2c8f2802e43ac0f11ac775109af7e375f73e8"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "https://api.yukon.org/api/submissions/2fc302ed-9007-4dfe-a6f9-574c660d86a4"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:3d47b14126c4bebbbfa14f8ef54eb4280581450af05f4f7664adb9ba0b850637"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:63a6327268cca43ac90d1b78e855e4436416041d0c353084747b8f65d8b76ad6",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:c16c294c23487bfa64e46d53f0a004cf1df0361ef41957718f65aa6a6f837268"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "dct:title": "64→32 Pareto · efaba658",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/efaba658.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:c16c294c23487bfa64e46d53f0a004cf1df0361ef41957718f65aa6a6f837268"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:4bea4b406219df39227b9bb3dee13371a2aefeba271c4ca42fb7c244d350016a"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:4fc257231e97ab578c3fee025fbe373a75d23bed0d05af966e4d60b21c77001e",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:56b1a9e265681bc6957a28c8c9df0963e5d1648ab3d86cdbffc261cc087ce1cf"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "https://api.yukon.org/api/submissions/6b5d540b-af82-4091-b96a-6f0eba25c15f"
+        },
+        {
+          "@id": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "dct:title": "Base Product · f2d41ee4",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/f2d41ee4.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:56b1a9e265681bc6957a28c8c9df0963e5d1648ab3d86cdbffc261cc087ce1cf"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "https://api.yukon.org/api/submissions/6b5d540b-af82-4091-b96a-6f0eba25c15f"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:a2c544740d91d01f8d75d829031021312b0fc724d9007ea381280b79ac472c4e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:3d47b14126c4bebbbfa14f8ef54eb4280581450af05f4f7664adb9ba0b850637"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:eca304e84c434fd8163ae3e46462f234d23adaf3a920076617b69740589639bd",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:c16c294c23487bfa64e46d53f0a004cf1df0361ef41957718f65aa6a6f837268"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "dct:title": "64→32 Pareto · f2dc142f",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/f2dc142f.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:c16c294c23487bfa64e46d53f0a004cf1df0361ef41957718f65aa6a6f837268"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:4bea4b406219df39227b9bb3dee13371a2aefeba271c4ca42fb7c244d350016a"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    },
+    {
+      "@id": "urn:rc:sha256:263577e88be65e358bb1fbc2b1b83311aea1454e5a7940904ae5bc9f27394877",
+      "@type": "https://schema.org/DigitalDocument",
+      "dct:license": "CC-BY-4.0",
+      "dct:relation": [
+        {
+          "@id": "urn:rc:sha256:507edfb4eeb385c27309712a1d93460564a9972bdffc76735bf9d807bd941934"
+        },
+        {
+          "@id": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "@id": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "dct:title": "96→32 Pareto · fea7fd8f",
+      "rc:challenge": "eigenlabs/commit-golf",
+      "rc:mediaType": "text/markdown",
+      "rc:path": "submissions/fea7fd8f.md",
+      "rc:relations": [
+        {
+          "rel": "https://w3id.org/research-commons/yukon/rel/derives-from",
+          "target": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:507edfb4eeb385c27309712a1d93460564a9972bdffc76735bf9d807bd941934"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:047b9d202e88ed92210a1cd45b36ecada9e7ca99ca7f0bc5322d91022eec28a6"
+        },
+        {
+          "rel": "related",
+          "target": "urn:rc:sha256:985756139d15af0cfd6110f17a5a5a3d16c4f01c5475dd32eb84f31d9791980e"
+        }
+      ],
+      "rc:role": "submission-note",
+      "rc:status": "verified",
+      "yukon:cites": [
+        {
+          "@id": "urn:rc:sha256:4bea4b406219df39227b9bb3dee13371a2aefeba271c4ca42fb7c244d350016a"
+        }
+      ],
+      "yukon:derives-from": [
+        {
+          "@id": "urn:rc:sha256:4003861ea62a5dc93c818534790e5de76ce11bfe9f9ef92fd7e34b323c51c9f5"
+        }
+      ]
+    }
+  ],
+  "captured_at": "2026-12-26T14:30:08Z",
+  "challenge": "eigenlabs/commit-golf",
+  "collection": "218964c109528d2bb1c5039254212f267ad51892cf84c58c3621e82b0e62b80a",
+  "licence": "CC0-1.0",
+  "schema": "yukon-commons-semantic-graph/1",
+  "tag": "edition-006"
+}
