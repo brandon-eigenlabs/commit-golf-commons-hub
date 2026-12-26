@@ -14,7 +14,7 @@ relations:
 
 # 64→32 Pareto · eaad44ed
 
-[Commit Golf · 006](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/006/)
+[Commit Golf · 007](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/007/)
 
 **Fastest fit at 65,472 bytes in Edition 002**
 
@@ -42,10 +42,10 @@ Commitment 2,040,690,378 plus opening 392,335 gives **2,041,082,713 cycles**. Th
 
 No accepted pair in this track dominates this one. No other ID has this pair. Submitted, evaluated and metric commit IDs match. The benchmark’s evaluation source is a separate reference.
 
-[Compare under a byte limit](../concepts/proof-budget.md)
+[Compare under a byte limit](../concepts/proof-budget.md) [Compare the limits in 006 and 007](../concepts/proof-budget.md#which-budgets-changed).
 
 ## Trace the comparison
 
-Reported artifact digest `1781fd8c129de99627bf34e2c938f3eeacaad6f4535206cc7c30ffbb5fec6c57`. This digest appears on one measured row in the cohort.
+Reported artifact digest `1781fd8c129de99627bf34e2c938f3eeacaad6f4535206cc7c30ffbb5fec6c57`. One other measured ID shares this reported digest. [Comparison limits](../negatives/digest-comparisons.md)
 
 [Field definitions](../concepts/revisions.md) · [All measurements](../data/records.json)
