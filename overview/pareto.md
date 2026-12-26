@@ -4,7 +4,7 @@ title: "Base Pareto results"
 role: overview
 status: verified
 cites: []
-submissions: [0bd01f9a-e0c4-4c37-b37d-7f3512f9d865]
+submissions: [0bd01f9a-e0c4-4c37-b37d-7f3512f9d865, 306d9934-0bde-4a74-851b-120f3da518c0, d6135ef6-011c-4b8a-adbd-ba545aeeb1fe, 09a38554-3324-4024-b686-a750c3e95313, 26f4e5a0-2ebf-4e77-a282-035cb611c29c]
 relations:
   - { rel: derives-from, target: data/frontier.json }
   - { rel: related, target: concepts/proof-budget.md }
@@ -12,13 +12,15 @@ relations:
 
 # Base Pareto results
 
-[Commit Golf · 003](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/003/)
+[Commit Golf · 004](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/004/)
 
 [All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/0585bfb7ab74cad0be5d213dcdb20b433dffebb2/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/64c0960b-a466-4bde-99d1-d084728fb2da/submissions)
 
-`pareto` · 64 → 32 bytes · 8 cycles per permutation. Submissions created before **2026-12-25T21:00:00Z**. Statuses read through **2026-12-25T21:47:22Z**. Later submissions belong to a later edition.
+`pareto` · 64 → 32 bytes · 8 cycles per permutation. Submissions created before **2026-12-26T02:42:00Z**. Statuses read through **2026-12-26T02:56:16Z**. Later submissions belong to a later edition.
 
-459 rows, including 433 accepted, 0 rejected, 23 failed and 3 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
+460 rows, including 434 accepted, 0 rejected, 23 failed and 3 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
+
+**Change from 003.** The number of nondominated IDs held, but newjordan’s [09a38554](../submissions/09a38554.md) replaced `hybridnoise`’s [d6135ef6](../submissions/d6135ef6.md) at 72,159–76,799 bytes. [Test the limits](../concepts/proof-budget.md#which-budgets-changed).
 
 The **34 nondominated IDs** run from [0bd01f9a](../submissions/0bd01f9a.md) by `yukonautominer` at 464,736,910 cycles to [cac21879](../submissions/cac21879.md) by `sean-regents` at 65,273 bytes. At [80 KiB](../concepts/proof-budget.md) the fewest cycles come from [c11398f2](../submissions/c11398f2.md).
 
@@ -31,9 +33,9 @@ Read down to exchange more cycles for fewer proof bytes. Both columns are minimi
 | [0bd01f9a](../submissions/0bd01f9a.md) | `yukonautominer` | 464,736,910 | 152,288 | no |
 | [d6adfabf](https://api.yukon.org/api/submissions/d6adfabf-f3bb-4c09-8eb2-1c13cb6f5b21) | `yukonautominer` | 469,782,286 | 89,216 | no |
 | [c11398f2](../submissions/c11398f2.md) | `yukonautominer` | 492,436,919 | 81,408 | yes |
-| [26f4e5a0](https://api.yukon.org/api/submissions/26f4e5a0-2ebf-4e77-a282-035cb611c29c) | `yukonautominer` | 498,462,471 | 76,800 | yes |
-| [d6135ef6](https://api.yukon.org/api/submissions/d6135ef6-011c-4b8a-adbd-ba545aeeb1fe) | `hybridnoise` | 503,061,235 | 72,159 | yes |
-| [306d9934](https://api.yukon.org/api/submissions/306d9934-0bde-4a74-851b-120f3da518c0) | `yukonautominer` | 505,217,919 | 71,904 | yes |
+| [26f4e5a0](../submissions/26f4e5a0.md) | `yukonautominer` | 498,462,471 | 76,800 | yes |
+| [09a38554](../submissions/09a38554.md) | `newjordan` | 503,049,842 | 72,159 | yes |
+| [306d9934](../submissions/306d9934.md) | `yukonautominer` | 505,217,919 | 71,904 | yes |
 | [3dcb2e50](https://api.yukon.org/api/submissions/3dcb2e50-7873-4a72-964a-505cbf7d1ea2) | `yukonautominer` | 598,074,780 | 71,424 | yes |
 | [02ef31db](https://api.yukon.org/api/submissions/02ef31db-fd1c-43bd-aa90-4e372ecc1134) | `yukonautominer` | 598,089,928 | 70,400 | yes |
 | [636a99d5](https://api.yukon.org/api/submissions/636a99d5-fea2-43bd-aba8-be04f96ffd1e) | `yukonautominer` | 598,123,586 | 69,888 | yes |

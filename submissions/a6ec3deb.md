@@ -15,7 +15,7 @@ relations:
 
 # Base Product · a6ec3deb
 
-[Commit Golf · 003](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/003/)
+[Commit Golf · 004](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/004/)
 
 **Declared on d58f32db, distinct from the previous score leader**
 
@@ -45,7 +45,7 @@ The last lower-is-better reference before publication was [7992f32d](https://api
 
 The complete Git trees differ at 130 paths, all outside `submission`. Affected top-level directories include `submission-commit-golf-64-32-product`. The editable directory resolves to tree `52d5b0df274cc24faff1ce65b5f513f9abf71ffa` in both revisions. Yukon supplies no evaluated commit field value here. The commit in the metric record matches the submitted revision.
 
-[How the reference was chosen](../concepts/score-history.md) [Score and credit in 003](../concepts/score-history.md#the-base-product-change-in-003). Michalux666’s d58f32db beat the score set by hybridnoise’s 1ed9f67f. The dependency declared by Michalux666 for d58f32db is Baker272’s a6ec3deb. That proposal is pending.
+[How the reference was chosen](../concepts/score-history.md)
 
 ## Trace the comparison
 

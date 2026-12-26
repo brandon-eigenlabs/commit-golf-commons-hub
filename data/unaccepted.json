@@ -2,10 +2,10 @@
   "schema": "yukon-commons-unaccepted/1",
   "challenge": "eigenlabs/commit-golf",
   "licence": "CC0-1.0",
-  "captured_at": "2026-12-25T21:47:22.279088Z",
+  "captured_at": "2026-12-26T02:56:16.458732Z",
   "rights_notice": "CC0 1.0 covers the Hub’s normalized data. Code, notes, workflow logs, separate contributions and papers retain their authors’ terms.",
-  "source": "Public production Yukon submissions in all six tracks, created before 2026-12-25T21:00:00Z. The outcome time is scorePublishedAt where measured, otherwise updatedAt for decided rows. Score references use earlier accepted score publications, falling back to the catalog baseline. See concepts/score-history.md.",
-  "run_logs_source": "Linked GitHub Actions jobs checked through 2026-12-25T21:47:57.781391Z. A label and one runner exit line require a uniquely matched failed step. Missing step evidence has no verdict recorded.",
+  "source": "Public production Yukon submissions in all six tracks, created before 2026-12-26T02:42:00Z. The outcome time is scorePublishedAt where measured, otherwise updatedAt for decided rows. Score references use earlier accepted score publications, falling back to the catalog baseline. See concepts/score-history.md.",
+  "run_logs_source": "Linked GitHub Actions jobs checked through 2026-12-26T02:56:45.996805Z. A label and one runner exit line require a uniquely matched failed step. Missing step evidence has no verdict recorded.",
   "source_url_template": "https://github.com/Layr-Labs/commit.golf/tree/{source_commit}",
   "submission_url_template": "https://api.yukon.org/api/submissions/{submission_id}",
   "classes": [

@@ -2,14 +2,14 @@
   "schema": "commit-golf-comparisons/1",
   "challenge": "eigenlabs/commit-golf",
   "licence": "CC0-1.0",
-  "captured_at": "2026-12-25T21:47:22.279088Z",
-  "created_before": "2026-12-25T21:00:00Z",
+  "captured_at": "2026-12-26T02:56:16.458732Z",
+  "created_before": "2026-12-26T02:42:00Z",
   "tracks": {
     "product": {
-      "accepted": 97,
+      "accepted": 98,
       "mode": "scalar",
       "selected": [
-        "d58f32db-5ab6-4a5e-8b7e-50febf1cb4be"
+        "a6edf5e9-9f60-407c-bd58-fd9d4af168ef"
       ],
       "scored_history": [
         "c283c35a-98fc-4898-a64d-f586abfcee44",
@@ -122,19 +122,20 @@
         "a6ec3deb-6f07-4fd9-844c-eefc3b25ec76",
         "e4dba477-2eb4-4b8c-80a2-4776815355e0",
         "1ed9f67f-3d2d-46f9-a757-06d30455efba",
-        "d58f32db-5ab6-4a5e-8b7e-50febf1cb4be"
+        "d58f32db-5ab6-4a5e-8b7e-50febf1cb4be",
+        "a6edf5e9-9f60-407c-bd58-fd9d4af168ef"
       ],
       "fastest_at_81920": null
     },
     "pareto": {
-      "accepted": 433,
+      "accepted": 434,
       "mode": "pareto",
       "selected": [
         "0bd01f9a-e0c4-4c37-b37d-7f3512f9d865",
         "d6adfabf-f3bb-4c09-8eb2-1c13cb6f5b21",
         "c11398f2-7943-46ae-b57d-76b98c0983f9",
         "26f4e5a0-2ebf-4e77-a282-035cb611c29c",
-        "d6135ef6-011c-4b8a-adbd-ba545aeeb1fe",
+        "09a38554-3324-4024-b686-a750c3e95313",
         "306d9934-0bde-4a74-851b-120f3da518c0",
         "3dcb2e50-7873-4a72-964a-505cbf7d1ea2",
         "02ef31db-fd1c-43bd-aa90-4e372ecc1134",
@@ -171,10 +172,10 @@
       ]
     },
     "commit-golf-64-32-product": {
-      "accepted": 51,
+      "accepted": 52,
       "mode": "scalar",
       "selected": [
-        "ef783611-8ae8-42c2-b62e-9be10ecf3ef0"
+        "7c494600-66d0-40dd-876b-92f29b8af512"
       ],
       "scored_history": [
         "94cf09fa-fc8d-43a0-a06b-c90cbccf16d6",
@@ -230,22 +231,23 @@
         "a510e614-a8cc-4cc3-bed9-fe3ed9beed4e",
         "3433fdc8-7b49-439c-9319-081e7f13d17a",
         "2fc302ed-9007-4dfe-a6f9-574c660d86a4",
-        "ef783611-8ae8-42c2-b62e-9be10ecf3ef0"
+        "ef783611-8ae8-42c2-b62e-9be10ecf3ef0",
+        "7c494600-66d0-40dd-876b-92f29b8af512"
       ],
       "fastest_at_81920": null
     },
     "commit-golf-64-32-pareto": {
-      "accepted": 69,
+      "accepted": 71,
       "mode": "pareto",
       "selected": [
         "cf889e24-2279-4bc8-9744-ae52b37f49f5",
-        "97fc9f3f-2041-42b7-afcc-b6b102ed566f",
+        "a43cf634-ae4e-46e2-b79e-9f4f0b10571b",
         "725b67d6-b880-48ab-94a5-ab69ef9b45a4",
         "dd7420b9-ce4b-4934-9bde-b5354da5ee81",
         "bed51ca1-04b2-485a-b89e-ed4a638f8873",
         "3ce6328a-4c24-4d34-b859-885ddf5a3a6a",
         "eaad44ed-50ba-4efb-ab08-ec28db7093a7",
-        "06d4ac36-9317-46e0-8477-48588cac9b31"
+        "5d48bd82-d867-4219-907b-75817c355528"
       ],
       "scored_history": null,
       "fastest_at_81920": [
@@ -444,6 +446,7 @@
     {"artifact_digest":"8236acbfe29dd325258bb3f091b4439baaa4f024221b5520a304347c8021ae8b","submission_ids":["2037d2ea-088c-43a8-93d5-e11ef32928fa","a081ef94-92a4-4c8e-a6f5-0cd15aaef003"],"distinct_cost_pairs":1},
     {"artifact_digest":"84103191b2955cb16a8d79a18c300ac28c96ad58c3ce2cf0987fd18ee4796071","submission_ids":["45a3e161-478d-4916-9b38-f34849a0a318","d117ded3-220e-48a1-beb8-168cbd2040b7"],"distinct_cost_pairs":1},
     {"artifact_digest":"851912aef43c2fd4951b45e4b61f703ee2b84bd049e5d474c5b48f45327f753b","submission_ids":["b2a0e62d-f2ac-48d7-84c9-ebedc8fbc40e","cb6e5f27-4e5b-4ee8-8e70-965a42053be4"],"distinct_cost_pairs":2},
+    {"artifact_digest":"8dfd12d48838f7477d9b3b7cf3b76947f81c0a44e6e687bca5a69726549c7390","submission_ids":["09a38554-3324-4024-b686-a750c3e95313","a6edf5e9-9f60-407c-bd58-fd9d4af168ef"],"distinct_cost_pairs":1},
     {"artifact_digest":"9571aa1887ace0d2e93af3a6711779d7cee84fcb37880e435ae762e10be8232a","submission_ids":["1ed9f67f-3d2d-46f9-a757-06d30455efba","d6135ef6-011c-4b8a-adbd-ba545aeeb1fe"],"distinct_cost_pairs":1},
     {"artifact_digest":"9adbf6af361ebd78e16749ac1c70618340a179ab5f17060e0ba1e9ba7cd49f17","submission_ids":["9aa81c72-61b0-42dd-a536-1740c65a015e","c702df53-bd45-4e1a-839d-ef94e64d8a04","f437e584-e771-4120-a361-fa943ec33a44"],"distinct_cost_pairs":1},
     {"artifact_digest":"9d458f9ce766aeea68d402ea730e4d096f421d7baa3ce7db4e8a1c91ade01d44","submission_ids":["b98c54b3-0e76-4f7f-810f-dfead5c5ada3","e8537156-2e36-48f0-b790-005912633b50"],"distinct_cost_pairs":1},
@@ -458,6 +461,7 @@
     {"artifact_digest":"bab3f0231b073c012ce6f7fe84ad9df6fd4cb611553a306c7c71c36cd73aaf29","submission_ids":["a7d35280-c53f-40e6-8c1d-71765d19bf8b","e7e18f2b-d0c5-410e-adf8-41be33d50af0"],"distinct_cost_pairs":2},
     {"artifact_digest":"bf1be02da65129776b8cf1c43dcf90f0c03fb121b93112cbac69314a1ff70fc8","submission_ids":["6feae4d7-d421-4f41-aca7-814844197d1f","b12d2bd0-dab7-466c-8030-a29ee9f6c254"],"distinct_cost_pairs":1},
     {"artifact_digest":"c3aa3050d0bc7b772c18cbaec1dac2355d4edf0fc6d49c60f591965b06bf3160","submission_ids":["20182e74-9879-4c56-a5d1-7a65b83f03aa","9ac73e55-9fb6-4a80-89bc-0af462b98ca6","b0f4b564-a239-400c-92fb-482f0eaa06e1"],"distinct_cost_pairs":1},
+    {"artifact_digest":"c447ba9d015317c4ae9eae921ad23713b2f731b3a432fadd67a59e2176fde30b","submission_ids":["7c494600-66d0-40dd-876b-92f29b8af512","a43cf634-ae4e-46e2-b79e-9f4f0b10571b"],"distinct_cost_pairs":1},
     {"artifact_digest":"c5c5dc215cf95fc608cc785331757046cbbbc2b840dffc7caa6518de1f1bb778","submission_ids":["87b10c69-7e1e-45d4-91a5-0395082cd3b4","a508d365-db30-4a7e-b5e9-5ad069f69e14"],"distinct_cost_pairs":1},
     {"artifact_digest":"c6d7920b8b99ca3dadfc1f629c7a73d768c103d307e07fdf7a9b249b719aa070","submission_ids":["1c5437e3-e0a9-4f60-8d55-7032d45dadec","e0006d33-2e55-44fb-801b-068565bf7c09"],"distinct_cost_pairs":1},
     {"artifact_digest":"ca46c281981bce0a1cf039c1a4cf32b5439096fc9b2e41831dec3f67beaed4b3","submission_ids":["6d36a5c6-973a-48ed-a44e-de5ac1d41e5f","e678839b-4ac1-47a1-8f58-b74f0f3884c5"],"distinct_cost_pairs":1},

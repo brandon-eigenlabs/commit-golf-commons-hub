@@ -12,9 +12,9 @@ relations:
 
 # One digest does not predict one cost pair
 
-[Commit Golf · 003](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/003/)
+[Commit Golf · 004](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/004/)
 
-The reported artifact digest alone cannot identify a unique pair of certified costs across tracks. In 816 measured records, 108 reported digests occur across tracks, covering 234 records. Of these groups 13 contain more than one cost pair. This count includes the measured rejections.
+The reported artifact digest alone cannot identify a unique pair of certified costs across tracks. In 821 measured records, 110 reported digests occur across tracks, covering 238 records. Of these groups 13 contain more than one cost pair. This count includes the measured rejections.
 
 ## Check two accepted records
 

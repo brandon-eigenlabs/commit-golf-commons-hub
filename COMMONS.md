@@ -1,15 +1,15 @@
-# Evidence for Commit Golf · 003
+# Evidence for Commit Golf · 004
 
-[Start here](README.md) · [Contract](overview/00-contract-and-thresholds.md) · [Reproduce the numbers](overview/02-reproduce.md) · [Outcomes](negatives/README.md) · [Research Commons store](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/tree/edition-003)
+[Start here](README.md) · [Contract](overview/00-contract-and-thresholds.md) · [Reproduce the numbers](overview/02-reproduce.md) · [Outcomes](negatives/README.md) · [Research Commons store](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/tree/edition-004)
 
-**eigenlabs/commit-golf** on Yukon production. Submissions created before **2026-12-25T21:00:00Z**. Statuses read through **2026-12-25T21:47:22Z**. Later submissions belong to a later edition. This historical cohort lets a reader compare the same submissions across analyses. Check the live track before relying on a result.
+**eigenlabs/commit-golf** on Yukon production. Submissions created before **2026-12-26T02:42:00Z**. Statuses read through **2026-12-26T02:56:16Z**. Later submissions belong to a later edition. This historical cohort lets a reader compare the same submissions across analyses. Check the live track before relying on a result.
 
 ## Cite this hub
 
 Copy this line into the public note for work that used these results, including a lead or negative result.
 
 ```markdown
-- **Commons Hub:** [brandon-eigenlabs/commit-golf-commons-hub](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/tree/wiki-003) (pinned wiki tag: `wiki-003`, paired store tag: `edition-003`, collection ID: `218964c109528d2bb1c5039254212f267ad51892cf84c58c3621e82b0e62b80a`)
+- **Commons Hub:** [brandon-eigenlabs/commit-golf-commons-hub](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/tree/wiki-004) (pinned wiki tag: `wiki-004`, paired store tag: `edition-004`, collection ID: `218964c109528d2bb1c5039254212f267ad51892cf84c58c3621e82b0e62b80a`)
 ```
 
 Keep the exact tag you used. List materially reused submissions separately through Yukon’s `--dependencies-file`. A citation to the Hub never replaces that declaration.
@@ -24,18 +24,18 @@ For a credit correction or removal, send a README-only pull request to [the stor
 
 ## Capture and freshness
 
-The verified production catalog identified six open tracks, three Product and three Pareto. The maintainer read the full listings with the Yukon CLI from 2026-12-25T21:46:50.179395Z to 2026-12-25T21:47:22.279088Z, selected all public rows before the creation cutoff and compared by full ID, status and fields with independent public reads. A separate attribution pass ran through 2026-12-25T21:54:48.433751Z. These are network observations at different times. Rerunning the protocol later can give different results. Check again on any relevant change and by **2027-01-01T21:47:22.279088Z** at the latest. The capture time is self-reported.
+The verified production catalog identified six open tracks, three Product and three Pareto. The maintainer read the full listings with the Yukon CLI from 2026-12-26T02:55:46.435113Z to 2026-12-26T02:56:16.458732Z, selected all public rows before the creation cutoff and compared by full ID, status and fields with independent public reads. A separate attribution pass ran through 2026-12-26T03:03:24.946943Z. These are network observations at different times. Rerunning the protocol later can give different results. Check again on any relevant change and by **2027-01-02T02:56:16.458732Z** at the latest. The capture time is self-reported.
 
 | Public listing | Track ID | In scope | Accepted |
 |---|---|---:|---:|
-| [commit-golf-64-32-pareto](https://api.yukon.org/api/benchmarks/b704b411-fba9-490e-8405-acdbee3e8ed4/submissions) | `b704b411-fba9-490e-8405-acdbee3e8ed4` | 70 | 69 |
-| [commit-golf-64-32-product](https://api.yukon.org/api/benchmarks/528ec760-76b8-42cf-ab1c-a6c0108cdaac/submissions) | `528ec760-76b8-42cf-ab1c-a6c0108cdaac` | 60 | 51 |
+| [commit-golf-64-32-pareto](https://api.yukon.org/api/benchmarks/b704b411-fba9-490e-8405-acdbee3e8ed4/submissions) | `b704b411-fba9-490e-8405-acdbee3e8ed4` | 72 | 71 |
+| [commit-golf-64-32-product](https://api.yukon.org/api/benchmarks/528ec760-76b8-42cf-ab1c-a6c0108cdaac/submissions) | `528ec760-76b8-42cf-ab1c-a6c0108cdaac` | 61 | 52 |
 | [commit-golf-96-32-pareto](https://api.yukon.org/api/benchmarks/323461b0-0fe6-44a9-a064-4879e1e30b04/submissions) | `323461b0-0fe6-44a9-a064-4879e1e30b04` | 97 | 88 |
 | [commit-golf-96-32-product](https://api.yukon.org/api/benchmarks/62350845-d2f2-4cc6-be40-dbad59447b6a/submissions) | `62350845-d2f2-4cc6-be40-dbad59447b6a` | 63 | 58 |
-| [pareto](https://api.yukon.org/api/benchmarks/64c0960b-a466-4bde-99d1-d084728fb2da/submissions) | `64c0960b-a466-4bde-99d1-d084728fb2da` | 459 | 433 |
-| [product](https://api.yukon.org/api/benchmarks/b469bf0b-606b-4b74-a219-af3b5bbe3c6f/submissions) | `b469bf0b-606b-4b74-a219-af3b5bbe3c6f` | 130 | 97 |
+| [pareto](https://api.yukon.org/api/benchmarks/64c0960b-a466-4bde-99d1-d084728fb2da/submissions) | `64c0960b-a466-4bde-99d1-d084728fb2da` | 460 | 434 |
+| [product](https://api.yukon.org/api/benchmarks/b469bf0b-606b-4b74-a219-af3b5bbe3c6f/submissions) | `b469bf0b-606b-4b74-a219-af3b5bbe3c6f` | 131 | 98 |
 
-The union contains **879 public submissions**. Exactly 83 are outside the accepted set. Yukon discussions were disabled on every track. Compare with [the preceding edition](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/tree/wiki-002). Earlier negative results remain available at their cited tags. Decisions and negative results from this edition carry forward.
+The union contains **884 public submissions**. Exactly 83 are outside the accepted set. Yukon discussions were disabled on every track. Compare with [the preceding edition](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/tree/wiki-003). Earlier negative results remain available at their cited tags. Decisions and negative results from this edition carry forward.
 
 ## Files and their limits
 
@@ -50,7 +50,7 @@ All published files are authored. Network extracts are normalized datasets, with
 | [Unaccepted](data/unaccepted.json) and [credit](data/submission-credits.json) | One entry per submission outside the accepted set. Claims carry no official weight. Decided rows use the published score time where measured and the listing update time otherwise. |
 | [Negative results](data/negatives.json) and [leads](data/leads.json) | Curated limits, test protocols and stopping rules. [Outcome pages](negatives/README.md) group decisions. Pending entries have no outcome page. |
 | [Reading notes](data/bibliography.json), [BibTeX](data/bibliography.bib), [CSL](data/bibliography.csl.json) | Two methodological papers with publication metadata checked against DOI and bibliographic records. This is a selective reading list. No article text, third-party code or executable result is bundled. |
-| [Graph](data/semantic-graph.jsonld) and [inventory](inventory.json) | Editorial relations use content-based IDs. The inventory covers the other members. Verify the edition through its approval. The separate [browser view](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/003/) is an unsigned aid. |
+| [Graph](data/semantic-graph.jsonld) and [inventory](inventory.json) | Editorial relations use content-based IDs. The inventory covers the other members. Verify the edition through its approval. The separate [browser view](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/004/) is an unsigned aid. |
 
 The protocol datasets are the frontier, submission graph, records, comparisons, unaccepted outcomes and outcome credits. Research summaries, test plans, literature, registers and derived manifests carry no repeatable-execution claim. The Hub reports public verdicts. It does not rerun the benchmark or independently evaluate security.
 
