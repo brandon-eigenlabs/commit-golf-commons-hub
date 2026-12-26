@@ -12,13 +12,15 @@ relations:
 
 # 96→32 Pareto results
 
-[Commit Golf · 004](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/004/)
+[Commit Golf · 005](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/005/)
 
 [All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/ab6bd9fdd6c296b942926bfeeaa6e4c1f172a673/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/323461b0-0fe6-44a9-a064-4879e1e30b04/submissions)
 
-`commit-golf-96-32-pareto` · 96 → 32 bytes · 30 cycles per permutation. Submissions created before **2026-12-26T02:42:00Z**. Statuses read through **2026-12-26T02:56:16Z**. Later submissions belong to a later edition.
+`commit-golf-96-32-pareto` · 96 → 32 bytes · 30 cycles per permutation. Submissions created before **2026-12-26T08:00:00Z**. Statuses read through **2026-12-26T09:16:05Z**. Later submissions belong to a later edition.
 
 97 rows, including 88 accepted, 0 rejected, 9 failed and 0 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
+
+**No matching Pareto addition.** At 69,353 bytes, newjordan’s [69a50050](../submissions/69a50050.md) still wins in this table. The [two newer Product results](../concepts/score-history.md#two-promotions-at-the-same-size) are on a different track.
 
 The **40 nondominated IDs** run from [0b0a23b8](../submissions/0b0a23b8.md) by `0xplemonade` at 808,206,530 cycles to [fea7fd8f](../submissions/fea7fd8f.md) by `sean-regents` at 65,273 bytes. At [80 KiB](../concepts/proof-budget.md) the fewest cycles come from [8c865934](../submissions/8c865934.md).
 

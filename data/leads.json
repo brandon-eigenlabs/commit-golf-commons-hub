@@ -19,10 +19,10 @@
         "873129e3-e77d-48a6-bc20-cb3646f2bf49",
         "4fc1fdc6-26fd-4076-b7ed-b26c811d222f",
         "cfff5595-2e68-4bde-a1fd-196b03e609e7",
-        "a6edf5e9-9f60-407c-bd58-fd9d4af168ef",
-        "d58f32db-5ab6-4a5e-8b7e-50febf1cb4be",
-        "7c494600-66d0-40dd-876b-92f29b8af512",
-        "ef783611-8ae8-42c2-b62e-9be10ecf3ef0"
+        "14bf401c-28b3-46c0-8c12-fa8a69792b44",
+        "8c59247d-c491-4e9c-b0e8-0a2ceed9a267",
+        "5b2399f1-aa02-4a2c-9b7e-8dc65e5a04cd",
+        "69a50050-b56c-4164-8e53-fc42b20df7a4"
       ],
       "concepts": [
         "score-history"
@@ -43,16 +43,10 @@
         "0bd01f9a-e0c4-4c37-b37d-7f3512f9d865",
         "cf889e24-2279-4bc8-9744-ae52b37f49f5",
         "0b0a23b8-9360-457f-9f7c-de6eceba3383",
-        "306d9934-0bde-4a74-851b-120f3da518c0",
-        "d6135ef6-011c-4b8a-adbd-ba545aeeb1fe",
-        "09a38554-3324-4024-b686-a750c3e95313",
-        "26f4e5a0-2ebf-4e77-a282-035cb611c29c",
-        "725b67d6-b880-48ab-94a5-ab69ef9b45a4",
-        "97fc9f3f-2041-42b7-afcc-b6b102ed566f",
-        "a43cf634-ae4e-46e2-b79e-9f4f0b10571b",
-        "5d48bd82-d867-4219-907b-75817c355528",
-        "06d4ac36-9317-46e0-8477-48588cac9b31",
-        "eaad44ed-50ba-4efb-ab08-ec28db7093a7"
+        "eaad44ed-50ba-4efb-ab08-ec28db7093a7",
+        "3ce6328a-4c24-4d34-b859-885ddf5a3a6a",
+        "0d903ae1-f74b-47ea-b0d0-a2649ad94826",
+        "bed51ca1-04b2-485a-b89e-ed4a638f8873"
       ],
       "concepts": [
         "proof-budget"

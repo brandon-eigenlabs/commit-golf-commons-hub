@@ -12,9 +12,9 @@ relations:
 
 # Studies by submission
 
-[Commit Golf · 004](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/004/)
+[Commit Golf · 005](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/005/)
 
-Use these 47 studies to check individual results. The [track index](../overview/01-frontier-chronicle.md) gives the full comparison sets. The [negative register](../negatives/README.md) covers unaccepted outcomes. When roles overlap, a single page explains all of them.
+Use these 50 studies to check individual results. The [track index](../overview/01-frontier-chronicle.md) gives the full comparison sets. The [negative register](../negatives/README.md) covers unaccepted outcomes. When roles overlap, a single page explains all of them.
 
 | Submission | Credit | Track | Why open it |
 |---|---|---|---|
@@ -39,7 +39,7 @@ Use these 47 studies to check individual results. The [track index](../overview/
 | [ef783611](../submissions/ef783611.md) | `sean-regents` | 64→32 Product | Preceding accepted step |
 | [7c494600](../submissions/7c494600.md) | `newjordan` | 64→32 Product | Lowest published Product score in this cohort |
 | [a7d35280](../submissions/a7d35280.md) | `dadon` | 64→32 Pareto | Shared digest with a different price schedule |
-| [3ce6328a](../submissions/3ce6328a.md) | `0xplemonade` | 64→32 Pareto | Fastest fit at 66,175 bytes in 003 and 66,176 in 002 |
+| [3ce6328a](../submissions/3ce6328a.md) | `0xplemonade` | 64→32 Pareto | Fastest fit at 66,175 bytes in 003 and 66,176 in 002 · Fastest 64→32 Pareto fit from 65,544 through 66,175 bytes in 004 |
 | [efaba658](../submissions/efaba658.md) | `0xplemonade` | 64→32 Pareto | Fastest fit at 65,472 bytes in Edition 001 |
 | [725b67d6](../submissions/725b67d6.md) | `Baker272` | 64→32 Pareto | 64→32 Pareto control at 66,735 bytes in 003 and 004 |
 | [dd7420b9](../submissions/dd7420b9.md) | `Baker272` | 64→32 Pareto | Fastest fit at 66,560 bytes in 002 and 003 |
@@ -48,16 +48,19 @@ Use these 47 studies to check individual results. The [track index](../overview/
 | [86566658](../submissions/86566658.md) | `Baker272` | 64→32 Pareto | Fastest fit at 65,273 bytes in Edition 002 |
 | [eaad44ed](../submissions/eaad44ed.md) | `Baker272` | 64→32 Pareto | Fastest fit at 65,472 bytes in Edition 002 |
 | [cf889e24](../submissions/cf889e24.md) | `Baker272` | 64→32 Pareto | Fewest cycles on the boundary · Fewest cycles at or below 80 KiB · Fastest fit at 75,776 bytes in Edition 002 · 64→32 Pareto control at 75,776 bytes in 003 and 004 |
-| [bed51ca1](../submissions/bed51ca1.md) | `Baker272` | 64→32 Pareto | Fastest fit from 66,176 through 66,559 bytes in 003 |
+| [bed51ca1](../submissions/bed51ca1.md) | `Baker272` | 64→32 Pareto | Fastest fit from 66,176 through 66,559 bytes in 003 · Fastest 64→32 Pareto fit at 66,176 bytes in 004 and 005 |
 | [06d4ac36](../submissions/06d4ac36.md) | `Baker272` | 64→32 Pareto | Fastest fit from 65,273 through 65,471 bytes in 003 |
 | [a43cf634](../submissions/a43cf634.md) | `newjordan` | 64→32 Pareto | Fastest 64→32 Pareto fit at 66,736 through 75,775 bytes in 004 |
 | [5d48bd82](../submissions/5d48bd82.md) | `Baker272` | 64→32 Pareto | Smallest proof on the boundary · Fastest 64→32 Pareto fit at 65,273 through 65,471 bytes in 004 |
+| [0d903ae1](../submissions/0d903ae1.md) | `Baker272` | 64→32 Pareto | Fastest 64→32 Pareto fit from 65,544 through 66,175 bytes in 005 |
 | [cfff5595](../submissions/cfff5595.md) | `0xplemonade` | 96→32 Product | Subsequent score published during the previous promotion |
 | [4fc1fdc6](../submissions/4fc1fdc6.md) | `AdamGagol` | 96→32 Product | Score published while promotion was still pending |
 | [bb9774fc](../submissions/bb9774fc.md) | `yudduy` | 96→32 Product | Smallest absolute accepted step on this track, with ID as a tie break |
 | [027284ca](../submissions/027284ca.md) | `hybridnoise` | 96→32 Product | Preceded a081ef94 in the 96→32 Product history |
-| [a081ef94](../submissions/a081ef94.md) | `yudduy` | 96→32 Product | Preceding accepted step · Declared on both new Base records in 004 |
-| [14bf401c](../submissions/14bf401c.md) | `newjordan` | 96→32 Product | Lowest published Product score in this cohort |
+| [a081ef94](../submissions/a081ef94.md) | `yudduy` | 96→32 Product | Declared on both new Base records in 004 |
+| [14bf401c](../submissions/14bf401c.md) | `newjordan` | 96→32 Product | Previous comparison from edition 004 · 96→32 Product low in 004 |
+| [8c59247d](../submissions/8c59247d.md) | `Michalux666` | 96→32 Product | Preceding accepted step · First 96→32 Product improvement after 004 |
+| [5b2399f1](../submissions/5b2399f1.md) | `Michalux666` | 96→32 Product | Lowest published Product score in this cohort · Second 96→32 Product improvement after 004 |
 | [8c865934](../submissions/8c865934.md) | `piyushjha0409` | 96→32 Pareto | Fewest cycles at or below 80 KiB |
 | [0b0a23b8](../submissions/0b0a23b8.md) | `0xplemonade` | 96→32 Pareto | Fewest cycles on the boundary |
 | [1ecd883c](../submissions/1ecd883c.md) | `yukonautominer` | 96→32 Pareto | Fastest 96→32 Pareto fit at 69,352 bytes in 002 and 003 |

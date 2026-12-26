@@ -4,7 +4,7 @@ title: "Which score was in force?"
 role: concept
 status: verified
 cites: []
-submissions: [e4dba477-2eb4-4b8c-80a2-4776815355e0, 1ed9f67f-3d2d-46f9-a757-06d30455efba, 873129e3-e77d-48a6-bc20-cb3646f2bf49, f2d41ee4-0519-4b7d-8ec5-e718d835440c, 804b758d-c744-4801-8f08-5ba4dd906977, 4fc1fdc6-26fd-4076-b7ed-b26c811d222f, cfff5595-2e68-4bde-a1fd-196b03e609e7, a6edf5e9-9f60-407c-bd58-fd9d4af168ef, d58f32db-5ab6-4a5e-8b7e-50febf1cb4be, 7c494600-66d0-40dd-876b-92f29b8af512, ef783611-8ae8-42c2-b62e-9be10ecf3ef0, 09a38554-3324-4024-b686-a750c3e95313, a43cf634-ae4e-46e2-b79e-9f4f0b10571b, a081ef94-92a4-4c8e-a6f5-0cd15aaef003]
+submissions: [e4dba477-2eb4-4b8c-80a2-4776815355e0, 1ed9f67f-3d2d-46f9-a757-06d30455efba, 873129e3-e77d-48a6-bc20-cb3646f2bf49, f2d41ee4-0519-4b7d-8ec5-e718d835440c, 804b758d-c744-4801-8f08-5ba4dd906977, 4fc1fdc6-26fd-4076-b7ed-b26c811d222f, cfff5595-2e68-4bde-a1fd-196b03e609e7, 14bf401c-28b3-46c0-8c12-fa8a69792b44, 8c59247d-c491-4e9c-b0e8-0a2ceed9a267, 5b2399f1-aa02-4a2c-9b7e-8dc65e5a04cd, 69a50050-b56c-4164-8e53-fc42b20df7a4]
 relations:
   - { rel: derives-from, target: data/records.json }
   - { rel: related, target: concepts/revisions.md }
@@ -12,35 +12,27 @@ relations:
 
 # Which score was in force?
 
-[Commit Golf · 004](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/004/)
+[Commit Golf · 005](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/005/)
 
 A Product submission can spend long enough in the queue for the reference score to move. A claimed cost, an official cost, acceptance and promotion are separate observations.
 
-## Two Product changes
+## Two promotions at the same size
 
-newjordan took both 64-byte input Product leads. The price differs by track. Each previous leader was lowest at creation of the new run, just before its score appeared and among completed promotions then. The proof size held in each comparison.
+The 96→32 Product track charges 30 cycles per permutation. Both of Michalux666’s improvements used 69,353 proof bytes and 97,349 opening cycles, as did newjordan’s prior low. All 360,447 cycles saved came from the reported commit component. The total drop was **24,998,080,791 cycle-bytes**. These are measured differences. The records do not isolate their cause.
 
-| Permutation price | Previous Product | Published on 26 December UTC | Promotion completed UTC | Cycle decrease × proof bytes | Product decrease |
-|---|---|---|---|---:|---:|
-| Base · 8 cycles | Michalux666’s [d58f32db](../submissions/d58f32db.md) | [a6edf5e9](../submissions/a6edf5e9.md) at 01:01:42.210 | 01:01:58.582 | 10,237 × 72,159 | 738,691,683 |
-| 64→32 · 30 cycles | sean-regents’ [ef783611](../submissions/ef783611.md) | [7c494600](../submissions/7c494600.md) at 00:40:56.916 | 00:41:04.821 | 132,096 × 66,736 | 8,815,558,656 |
+| Submission | Prover cycles | Product in cycle-bytes | Decrease from previous low |
+|---|---:|---:|---:|
+| newjordan · [14bf401c](../submissions/14bf401c.md) | 836,976,446 | 58,046,827,459,438 | Reference from [004](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/blob/wiki-004/data/records.json) |
+| Michalux666 · [8c59247d](../submissions/8c59247d.md) | 836,626,922 | 58,022,586,921,466 | 24,240,537,972 |
+| Michalux666 · [5b2399f1](../submissions/5b2399f1.md) | 836,615,999 | 58,021,829,378,647 | 757,542,819 |
 
-On Base, commitment cost fell by 10,237 cycles and opening cost held at 144,879. The new score is 503,049,842 × 72,159 = **36,299,573,548,878 cycle-bytes**. At the 30-cycle price, commitment cost fell by 131,072 and opening by 1,024. The new score is 1,195,964,735 × 66,736 = **79,813,902,554,960 cycle-bytes**.
+**Which clock?** On 26 December UTC, 8c59247d published at 05:46:37.805 and was promoted 10.821 seconds later. The next request, 5b2399f1, was created at 07:22:47.726. It published at 07:52:50.448 and was promoted 5.952 seconds later. For each of these two entries the same preceding low was already available at creation, before publication and among completed promotions at publication. See the earlier example below for a case where the clocks disagree. None of these intervals measures local preparation.
 
-### Two evidence pairs
+**A strict threshold.** For the 005 cohort, let `B` be a positive proof size in bytes. To beat 5b2399f1 on Product, the integer prover-cycle count must be at most `floor((58,021,829,378,647 − 1) / B)`. At 69,353 bytes that is 836,615,998 cycles. At **69,354** it is **836,603,936**. That costs one extra byte, so you must save at least 12,063 cycles relative to 5b2399f1. Saving only the last observed improvement of 10,923 cycles again would fall short at the larger size. Conversely at 69,352 bytes the ceiling is 836,628,062, which allows 12,063 extra cycles. These are arithmetic tests only. Verify the [live track](../overview/00-contract-and-thresholds.md) and all eligibility requirements before acting.
 
-The [Base Pareto entry](../submissions/09a38554.md) has the same cost components as a6edf5e9. Its evaluation was published at 01:02:13.040 UTC, after the Product promotion. The [64→32 Pareto entry](../submissions/a43cf634.md) matches 7c494600 and its evaluation appeared at 00:38:20.267, before the Product score. Both Pareto entries are native. They have no promotion status. [Their relevant limits](proof-budget.md#which-budgets-changed) differ from the Product comparison.
+**Keep the tracks separate.** On 96→32 Pareto, the [69,353-byte choice](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/005/#id=69a50050-b56c-4164-8e53-fc42b20df7a4&bytes=69353) remains newjordan’s [69a50050](../submissions/69a50050.md). Its measured cycles and size match 14bf401c. The two newer Product results have distinct artifact digests with no other matches among these 887 records. There is no paired Pareto observation for either digest in this cohort.
 
-Within each pair the two submitted root trees differ, while the reported artifact digest and editable Git tree match. To repeat, read the full submitted commits and track names in [the records](../data/records.json). With those objects available, run `git rev-parse <submitted-commit>:<editable-directory>` separately for each entry.
-
-| Pair | Product directory | Pareto directory | Shared tree |
-|---|---|---|---|
-| a6edf5e9 and 09a38554 | `submission` | `submission-pareto` | `f4dff3f704dee59e2f34ab6994ebe551a9163ab0` |
-| 7c494600 and a43cf634 | `submission-commit-golf-64-32-product` | `submission-commit-golf-64-32-pareto` | `6e2933fc260a00b85bd7c9761435b49cfc8ecd2d` |
-
-For a6edf5e9 the promotion changes 41 paths outside its editable directory relative to its submitted commit. For 7c494600 the promotion uses its submitted commit. The benchmark pin at capture is a later commit for this second entry. In both comparisons the Product editable tree also matches the promotion and the captured benchmark. Yukon provides no evaluated commit for these Product results. The paired observations cannot establish independent reproduction.
-
-Both Base declarations name hybridnoise’s [1ed9f67f](https://api.yukon.org/api/submissions/1ed9f67f-3d2d-46f9-a757-06d30455efba), yudduy’s [a081ef94](https://api.yukon.org/api/submissions/a081ef94-92a4-4c8e-a6f5-0cd15aaef003) and Michalux666’s [d58f32db](https://api.yukon.org/api/submissions/d58f32db-5ab6-4a5e-8b7e-50febf1cb4be). Both 30-cycle declarations name sean-regents’ [ef783611](https://api.yukon.org/api/submissions/ef783611-8ae8-42c2-b62e-9be10ecf3ef0). All eight additions were pending. There was no confirmed parent on these four records. A prior score, a declaration and a verified dependency answer different questions.
+Both new Product records identify the same commit for submission, metrics and promotion within each record. Neither supplies a separate evaluated commit. The [first declaration](https://api.yukon.org/api/submissions/8c59247d-c491-4e9c-b0e8-0a2ceed9a267/attribution) names 14bf401c and the [second](https://api.yukon.org/api/submissions/5b2399f1-aa02-4a2c-9b7e-8dc65e5a04cd/attribution) names both earlier entries. All three additions are pending. These records cannot establish an independent replication or a confirmed dependency.
 
 ## A winning step of one cycle
 
@@ -57,7 +49,7 @@ On Base Product, [e4dba477](../submissions/e4dba477.md) by `yudduy` and [1ed9f67
 
 The measured result is **64,655,360 below** the earlier score and **101,601,280 above** the later one. The official reason says the score did not improve the current best. Its [outcome page](../negatives/outcome-no-improvement.md) carries the measurement.
 
-Across all 20 scored rejections, the reconstructed reference moves between creation and publication for 12. Of the full group, 9 would beat their creation-time value. At score publication 2 tie and 18 are higher. All 208 accepted Product records improve on their own publication-time reference.
+Across all 20 scored rejections, the reconstructed reference moves between creation and publication for 12. Of the full group, 9 would beat their creation-time value. At score publication 2 tie and 18 are higher. All 210 accepted Product records improve on their own publication-time reference.
 
 ## Reconstructing the reference
 
