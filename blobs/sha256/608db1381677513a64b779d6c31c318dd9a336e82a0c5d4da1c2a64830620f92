@@ -1,0 +1,81 @@
+{
+  "schema": "yukon-commons-leads/1",
+  "challenge": "eigenlabs/commit-golf",
+  "licence": "CC0-1.0",
+  "as_of": "2026-12-26",
+  "leads": [
+    {
+      "id": "replay-product",
+      "title": "Check a moving Product reference",
+      "state": "benchmark-ready",
+      "hypothesis": "The next scored Product result can be audited against both the latest published and the latest fully promoted lower score.",
+      "test_protocol": "Choose one track. Record accepted history and the baseline. At creation and score publication record the minimum strictly earlier accepted score. Separately use completed promotions. Compare the exact cost and official outcome. Preserve all three clocks and any tie.",
+      "proof_or_resource_obligation": "One complete listing, one public response per new measured ID and the matching benchmark. Repeat the comparison on the two linked records before extending it.",
+      "stop_criteria": "A timestamp is ambiguous, the benchmark changed, or either reference predicts a materially different ordering. Preserve the discrepancy and require more evidence before interpreting it.",
+      "cites": [
+        "provenance2001"
+      ],
+      "submissions": [
+        "873129e3-e77d-48a6-bc20-cb3646f2bf49",
+        "4fc1fdc6-26fd-4076-b7ed-b26c811d222f",
+        "cfff5595-2e68-4bde-a1fd-196b03e609e7",
+        "a6edf5e9-9f60-407c-bd58-fd9d4af168ef",
+        "d58f32db-5ab6-4a5e-8b7e-50febf1cb4be",
+        "7c494600-66d0-40dd-876b-92f29b8af512",
+        "ef783611-8ae8-42c2-b62e-9be10ecf3ef0"
+      ],
+      "concepts": [
+        "score-history"
+      ]
+    },
+    {
+      "id": "byte-steps",
+      "title": "Measure what one more byte admits",
+      "state": "active-lead",
+      "hypothesis": "A new result could replace an earlier choice over part of the budget range while the boundary count and the fastest result at 80 KiB both hold. Check the actual IDs even when these summaries stay stable.",
+      "test_protocol": "Freeze one Pareto track and compare two complete captures. Check budgets equal to every distinct proof length and one byte below each, plus 81,920. For each budget record the minimum cycles and all tied IDs. Report every changed interval and its endpoints. Check both neighboring limits.",
+      "proof_or_resource_obligation": "Two accepted tables of the same track and comparable measurements. This is an offline comparison. The number of budget probes is at most twice the number of rows plus one.",
+      "stop_criteria": "The evaluation contract differs or either table is incomplete. Otherwise stop after all breakpoints are checked. Record equal minima with different IDs as a credit change.",
+      "cites": [
+        "skyline2001"
+      ],
+      "submissions": [
+        "0bd01f9a-e0c4-4c37-b37d-7f3512f9d865",
+        "cf889e24-2279-4bc8-9744-ae52b37f49f5",
+        "0b0a23b8-9360-457f-9f7c-de6eceba3383",
+        "306d9934-0bde-4a74-851b-120f3da518c0",
+        "d6135ef6-011c-4b8a-adbd-ba545aeeb1fe",
+        "09a38554-3324-4024-b686-a750c3e95313",
+        "26f4e5a0-2ebf-4e77-a282-035cb611c29c",
+        "725b67d6-b880-48ab-94a5-ab69ef9b45a4",
+        "97fc9f3f-2041-42b7-afcc-b6b102ed566f",
+        "a43cf634-ae4e-46e2-b79e-9f4f0b10571b",
+        "5d48bd82-d867-4219-907b-75817c355528",
+        "06d4ac36-9317-46e0-8477-48588cac9b31",
+        "eaad44ed-50ba-4efb-ab08-ec28db7093a7"
+      ],
+      "concepts": [
+        "proof-budget"
+      ]
+    },
+    {
+      "id": "promotion-scope",
+      "title": "Check the next differing promotion",
+      "state": "benchmark-ready",
+      "hypothesis": "A Product promotion with a different commit ID could preserve the editable subtree while incorporating changes elsewhere.",
+      "test_protocol": "Select a new differing pair from one official record. Resolve both full commit IDs, compare the root trees and the editable directory tree at each revision, and count all changed paths without rename inference. Match the directory with the correct benchmark pinned at capture.",
+      "proof_or_resource_obligation": "One submitted and one promoted Git commit, the two trees and one confirmed track mapping. Metadata suffices. No candidate execution is required.",
+      "stop_criteria": "An object is unavailable or the editable path or its tree changed. Keep the two identities separate and flag the row for a source review. Otherwise record the exact scope of equality.",
+      "cites": [
+        "provenance2001"
+      ],
+      "submissions": [
+        "1ed9f67f-3d2d-46f9-a757-06d30455efba",
+        "cfff5595-2e68-4bde-a1fd-196b03e609e7"
+      ],
+      "concepts": [
+        "revisions"
+      ]
+    }
+  ]
+}
