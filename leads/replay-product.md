@@ -4,18 +4,18 @@ title: "Check a moving Product reference"
 role: lead
 status: benchmark-ready
 cites: [provenance2001]
-submissions: [873129e3-e77d-48a6-bc20-cb3646f2bf49, 4fc1fdc6-26fd-4076-b7ed-b26c811d222f, cfff5595-2e68-4bde-a1fd-196b03e609e7, 14bf401c-28b3-46c0-8c12-fa8a69792b44, 8c59247d-c491-4e9c-b0e8-0a2ceed9a267, 5b2399f1-aa02-4a2c-9b7e-8dc65e5a04cd, 69a50050-b56c-4164-8e53-fc42b20df7a4]
+submissions: [873129e3-e77d-48a6-bc20-cb3646f2bf49, 4fc1fdc6-26fd-4076-b7ed-b26c811d222f, cfff5595-2e68-4bde-a1fd-196b03e609e7, 718261f2-ec44-4c27-b854-6b7489393f91, a6edf5e9-9f60-407c-bd58-fd9d4af168ef, 09a38554-3324-4024-b686-a750c3e95313]
 relations:
   - { rel: derives-from, target: concepts/score-history.md }
 ---
 
 # Check a moving Product reference
 
-[Commit Golf · 005](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/005/)
+[Commit Golf · 006](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/006/)
 
 **benchmark-ready** · The next scored Product result can be audited against both the latest published and the latest fully promoted lower score.
 
-**Observed in 005.** [Two successive promotions](../concepts/score-history.md#two-promotions-at-the-same-size) on 96→32 matched all three references in each comparison. At 69,354 bytes a 10,923-cycle improvement over the 005 low would be insufficient. Check the next published value and apply the exact integer limit again.
+**Observed in 006.** [One commit cycle](../concepts/score-history.md#one-fewer-commit-cycle) gave the same product change as an earlier one-cycle opening improvement. Check all three time references and both components before assigning a cause. Recompute the strict limit for the actual proof length.
 
 ## Run the comparison
 
@@ -29,4 +29,4 @@ Choose one track. Record accepted history and the baseline. At creation and scor
 
 An earlier creation-time comparison can reverse by publication. Agreement in this edition cannot identify the platform’s internal decision clock. Recheck on the next overlapping evaluation or price change.
 
-[Why this test](../concepts/score-history.md) · [873129e3](https://api.yukon.org/api/submissions/873129e3-e77d-48a6-bc20-cb3646f2bf49) · [4fc1fdc6](../submissions/4fc1fdc6.md) · [cfff5595](../submissions/cfff5595.md) · [14bf401c](../submissions/14bf401c.md) · [8c59247d](../submissions/8c59247d.md) · [5b2399f1](../submissions/5b2399f1.md) · [69a50050](../submissions/69a50050.md) · [Report the result](../COMMONS.md#contribute-back)
+[Why this test](../concepts/score-history.md) · [873129e3](https://api.yukon.org/api/submissions/873129e3-e77d-48a6-bc20-cb3646f2bf49) · [4fc1fdc6](../submissions/4fc1fdc6.md) · [cfff5595](../submissions/cfff5595.md) · [718261f2](../submissions/718261f2.md) · [a6edf5e9](../submissions/a6edf5e9.md) · [09a38554](../submissions/09a38554.md) · [Report the result](../COMMONS.md#contribute-back)

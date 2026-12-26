@@ -4,7 +4,7 @@ title: "Base Pareto results"
 role: overview
 status: verified
 cites: []
-submissions: [0bd01f9a-e0c4-4c37-b37d-7f3512f9d865]
+submissions: [0bd01f9a-e0c4-4c37-b37d-7f3512f9d865, 09a38554-3324-4024-b686-a750c3e95313, 306d9934-0bde-4a74-851b-120f3da518c0]
 relations:
   - { rel: derives-from, target: data/frontier.json }
   - { rel: related, target: concepts/proof-budget.md }
@@ -12,14 +12,15 @@ relations:
 
 # Base Pareto results
 
-[Commit Golf · 005](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/005/)
+[Commit Golf · 006](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/006/)
 
 [All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/0585bfb7ab74cad0be5d213dcdb20b433dffebb2/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/64c0960b-a466-4bde-99d1-d084728fb2da/submissions)
 
-`pareto` · 64 → 32 bytes · 8 cycles per permutation. Submissions created before **2026-12-26T08:00:00Z**. Statuses read through **2026-12-26T09:16:05Z**. Later submissions belong to a later edition.
+`pareto` · 64 → 32 bytes · 8 cycles per permutation. Submissions created before **2026-12-26T14:00:00Z**. Statuses read through **2026-12-26T14:30:08Z**. Later submissions belong to a later edition.
 
 460 rows, including 434 accepted, 0 rejected, 23 failed and 3 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
 
+**No new Pareto measurement.** At 72,159 bytes, newjordan’s [09a38554](../submissions/09a38554.md) remains the fastest fit. [Check the neighboring limits](../concepts/proof-budget.md#which-budgets-changed) before comparing with Product.
 The **34 nondominated IDs** run from [0bd01f9a](../submissions/0bd01f9a.md) by `yukonautominer` at 464,736,910 cycles to [cac21879](../submissions/cac21879.md) by `sean-regents` at 65,273 bytes. At [80 KiB](../concepts/proof-budget.md) the fewest cycles come from [c11398f2](../submissions/c11398f2.md).
 
 ### Accepted boundary in cycle order

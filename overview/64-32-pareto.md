@@ -4,7 +4,7 @@ title: "64→32 Pareto results"
 role: overview
 status: verified
 cites: []
-submissions: [cf889e24-2279-4bc8-9744-ae52b37f49f5, eaad44ed-50ba-4efb-ab08-ec28db7093a7, 3ce6328a-4c24-4d34-b859-885ddf5a3a6a, 0d903ae1-f74b-47ea-b0d0-a2649ad94826, bed51ca1-04b2-485a-b89e-ed4a638f8873]
+submissions: [cf889e24-2279-4bc8-9744-ae52b37f49f5]
 relations:
   - { rel: derives-from, target: data/frontier.json }
   - { rel: related, target: concepts/proof-budget.md }
@@ -12,15 +12,13 @@ relations:
 
 # 64→32 Pareto results
 
-[Commit Golf · 005](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/005/)
+[Commit Golf · 006](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/006/)
 
 [All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/ab6bd9fdd6c296b942926bfeeaa6e4c1f172a673/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/b704b411-fba9-490e-8405-acdbee3e8ed4/submissions)
 
-`commit-golf-64-32-pareto` · 64 → 32 bytes · 30 cycles per permutation. Submissions created before **2026-12-26T08:00:00Z**. Statuses read through **2026-12-26T09:16:05Z**. Later submissions belong to a later edition.
+`commit-golf-64-32-pareto` · 64 → 32 bytes · 30 cycles per permutation. Submissions created before **2026-12-26T14:00:00Z**. Statuses read through **2026-12-26T14:30:08Z**. Later submissions belong to a later edition.
 
 73 rows, including 72 accepted, 0 rejected, 1 failed and 0 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
-
-**A change near 64 KiB.** Baker272’s [0d903ae1](../submissions/0d903ae1.md) takes over from 0xplemonade’s [3ce6328a](../submissions/3ce6328a.md) for 65,544 through 66,175 bytes. [Test the limits](../concepts/proof-budget.md#which-budgets-changed).
 
 The **8 nondominated IDs** run from [cf889e24](../submissions/cf889e24.md) by `Baker272` at 1,184,658,798 cycles to [5d48bd82](../submissions/5d48bd82.md) by `Baker272` at 65,273 bytes. At [80 KiB](../concepts/proof-budget.md) the fewest cycles come from [cf889e24](../submissions/cf889e24.md).
 
