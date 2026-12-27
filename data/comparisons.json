@@ -2,8 +2,8 @@
   "schema": "commit-golf-comparisons/1",
   "challenge": "eigenlabs/commit-golf",
   "licence": "CC0-1.0",
-  "captured_at": "2026-12-27T08:20:44.288758Z",
-  "created_before": "2026-12-27T08:00:00Z",
+  "captured_at": "2026-12-27T14:03:58.199612Z",
+  "created_before": "2026-12-27T14:00:00Z",
   "tracks": {
     "product": {
       "accepted": 102,
@@ -266,10 +266,10 @@
       ]
     },
     "commit-golf-96-32-product": {
-      "accepted": 67,
+      "accepted": 68,
       "mode": "scalar",
       "selected": [
-        "22eaf096-77ae-4a72-b30e-f7aefbc2bde6"
+        "1950d963-9eac-410e-9261-de9c4618e901"
       ],
       "scored_history": [
         "5bdec54a-8989-4807-9a7d-dd4d0e2c610c",
@@ -341,7 +341,8 @@
         "ac2e5b31-a4a2-44d3-9d8d-1d5808d43b16",
         "39766949-8991-4139-a105-3971bb3c40d7",
         "319d706e-0a07-4ff4-801e-3edffe481798",
-        "22eaf096-77ae-4a72-b30e-f7aefbc2bde6"
+        "22eaf096-77ae-4a72-b30e-f7aefbc2bde6",
+        "1950d963-9eac-410e-9261-de9c4618e901"
       ],
       "fastest_at_81920": null
     },

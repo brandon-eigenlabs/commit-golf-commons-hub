@@ -4,7 +4,7 @@ title: "96→32 Pareto results"
 role: overview
 status: verified
 cites: []
-submissions: [0b0a23b8-9360-457f-9f7c-de6eceba3383, 2d6ee146-d76c-4079-9e92-e2e568be5947, ecc7b746-ad20-4f3b-8cc8-f9df965b19de, 8d91e1d9-300f-459d-b8b4-fe2a9a881891, 6d616ef5-1f61-42ad-8d68-b3db987eb370]
+submissions: [0b0a23b8-9360-457f-9f7c-de6eceba3383, 2d6ee146-d76c-4079-9e92-e2e568be5947, ecc7b746-ad20-4f3b-8cc8-f9df965b19de, 6d616ef5-1f61-42ad-8d68-b3db987eb370, c6e0dd66-faf9-4e62-8a6a-e821085c914e, 8c865934-4145-4c56-9853-d5eb4584ec52]
 relations:
   - { rel: derives-from, target: data/frontier.json }
   - { rel: related, target: concepts/proof-budget.md }
@@ -12,15 +12,15 @@ relations:
 
 # 96→32 Pareto results
 
-[Commit Golf · 009](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/009/)
+[Commit Golf · 010](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/010/)
 
 [All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/ab6bd9fdd6c296b942926bfeeaa6e4c1f172a673/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/323461b0-0fe6-44a9-a064-4879e1e30b04/submissions)
 
-`commit-golf-96-32-pareto` · 96 → 32 bytes · 30 cycles per permutation. Submissions created before **2026-12-27T08:00:00Z**. Statuses read through **2026-12-27T08:20:44Z**. Later submissions belong to a later edition.
+`commit-golf-96-32-pareto` · 96 → 32 bytes · 30 cycles per permutation. Submissions created before **2026-12-27T14:00:00Z**. Statuses read through **2026-12-27T14:03:58Z**. Later submissions belong to a later edition.
 
 105 rows, including 96 accepted, 0 rejected, 9 failed and 0 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
 
-**Change since 008.** One new proof changes the fastest choice at 824 consecutive byte limits. [See the exact budget ranges and ties](../concepts/proof-budget.md#which-budgets-changed).
+**Since 009.** The 69,353-byte choice held while the Product record improved by one cycle. [Check byte limits and ties](../concepts/proof-budget.md#which-budgets-changed).
 The **24 nondominated IDs** run from [0b0a23b8](../submissions/0b0a23b8.md) by `0xplemonade` at 808,206,530 cycles to [fea7fd8f](../submissions/fea7fd8f.md) by `sean-regents` at 65,273 bytes. At [80 KiB](../concepts/proof-budget.md) the fewest cycles come from [8c865934](../submissions/8c865934.md).
 
 ### Accepted boundary in cycle order
