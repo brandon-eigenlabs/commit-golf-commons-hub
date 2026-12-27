@@ -12,15 +12,15 @@ relations:
 
 # Base Pareto results
 
-[Commit Golf · 010](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/010/)
+[Commit Golf · 011](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/011/)
 
 [All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/0585bfb7ab74cad0be5d213dcdb20b433dffebb2/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/64c0960b-a466-4bde-99d1-d084728fb2da/submissions)
 
-`pareto` · 64 → 32 bytes · 8 cycles per permutation. Submissions created before **2026-12-27T14:00:00Z**. Statuses read through **2026-12-27T14:03:58Z**. Later submissions belong to a later edition.
+`pareto` · 64 → 32 bytes · 8 cycles per permutation. Submissions created before **2026-12-27T20:00:00Z**. Statuses read through **2026-12-27T20:07:39Z**. Later submissions belong to a later edition.
 
 468 rows, including 441 accepted, 0 rejected, 23 failed and 4 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
 
-**Since 009.** No new rows. All minimum-cost sets under a byte limit are unchanged. [Check byte limits and ties](../concepts/proof-budget.md#which-budgets-changed).
+**Since 010.** All fastest-fit sets held, including the two-way tie at 65,273 bytes. [Check byte limits and ties](../concepts/proof-budget.md#which-budgets-changed).
 The **34 nondominated IDs** run from [0bd01f9a](../submissions/0bd01f9a.md) by `yukonautominer` at 464,736,910 cycles to [980a684d](../submissions/980a684d.md) by `Baker272` at 65,267 bytes. At [80 KiB](../concepts/proof-budget.md) the fewest cycles come from [c11398f2](../submissions/c11398f2.md).
 
 ### Accepted boundary in cycle order

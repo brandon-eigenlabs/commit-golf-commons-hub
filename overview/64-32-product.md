@@ -4,7 +4,7 @@ title: "64→32 Product results"
 role: overview
 status: verified
 cites: []
-submissions: [b04261e7-73fc-4405-a9ab-986fea4654fd]
+submissions: [eb0fe350-b8ee-48a5-bb3f-436dde69ddb4, b04261e7-73fc-4405-a9ab-986fea4654fd]
 relations:
   - { rel: derives-from, target: data/frontier.json }
   - { rel: related, target: concepts/score-history.md }
@@ -12,16 +12,16 @@ relations:
 
 # 64→32 Product results
 
-[Commit Golf · 010](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/010/)
+[Commit Golf · 011](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/011/)
 
-[All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/e4b9a119d2aed122925849f1ebdf70bc6a8cf917/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/528ec760-76b8-42cf-ab1c-a6c0108cdaac/submissions)
+[All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/4921f8fed2c091bb71a80ff829af1e24d5e1392c/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/528ec760-76b8-42cf-ab1c-a6c0108cdaac/submissions)
 
-`commit-golf-64-32-product` · 64 → 32 bytes · 30 cycles per permutation. Submissions created before **2026-12-27T14:00:00Z**. Statuses read through **2026-12-27T14:03:58Z**. Later submissions belong to a later edition.
+`commit-golf-64-32-product` · 64 → 32 bytes · 30 cycles per permutation. Submissions created before **2026-12-27T20:00:00Z**. Statuses read through **2026-12-27T20:07:39Z**. Later submissions belong to a later edition.
 
-66 rows, including 57 accepted, 4 rejected, 4 failed and 1 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
+67 rows, including 58 accepted, 4 rejected, 4 failed and 1 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
 
-**Since 009.** The 66,736-byte record holds. A sibling promotion changed the shared revision. [Recompute the strict limits](../concepts/score-history.md#strict-limits-at-the-new-records).
-**[b04261e7](../submissions/b04261e7.md) by `newjordan`** has the lowest accepted Product score, **79,798,364,211,872 cycle-bytes**. Relative to the recorded baseline of 405,449,900,236,800, this is a 80.32% reduction. The smallest accepted decrease was 134,976 cycle-bytes.
+**Since 010.** The 66,736-byte record fell by 384 opening cycles. [Check the strict cycle limits](../concepts/score-history.md#strict-limits-at-the-new-records).
+**[eb0fe350](../submissions/eb0fe350.md) by `mickeyjoes`** has the lowest accepted Product score, **79,798,338,585,248 cycle-bytes**. Relative to the recorded baseline of 405,449,900,236,800, this is a 80.32% reduction. The smallest accepted decrease was 134,976 cycle-bytes.
 
 ### Accepted steps in score publication order
 
@@ -86,3 +86,4 @@ Start with the baseline and read down. The decrease column subtracts the new sco
 | 2026-12-26T21:43:11.472Z | [bd28c84f](../submissions/bd28c84f.md) | `newjordan` | 1,195,753,790 | 66,736 | 79,799,824,929,440 | 5,167,301,744 | promoted |
 | 2026-12-26T22:40:23.732Z | [6ddee385](../submissions/6ddee385.md) | `newjordan` | 1,195,733,054 | 66,736 | 79,798,441,091,744 | 1,383,837,696 | promoted |
 | 2026-12-27T00:39:30.445Z | [b04261e7](../submissions/b04261e7.md) | `newjordan` | 1,195,731,902 | 66,736 | 79,798,364,211,872 | 76,879,872 | promoted |
+| 2026-12-27T17:40:57.010Z | [eb0fe350](../submissions/eb0fe350.md) | `mickeyjoes` | 1,195,731,518 | 66,736 | 79,798,338,585,248 | 25,626,624 | promoted |

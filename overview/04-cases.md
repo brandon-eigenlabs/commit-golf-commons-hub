@@ -12,9 +12,9 @@ relations:
 
 # Studies by submission
 
-[Commit Golf · 010](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/010/)
+[Commit Golf · 011](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/011/)
 
-Use these 117 studies to check individual results. The [track index](../overview/01-frontier-chronicle.md) gives the full comparison sets. The [negative register](../negatives/README.md) covers unaccepted outcomes. When roles overlap, a single page explains all of them.
+Use these 121 studies to check individual results. The [track index](../overview/01-frontier-chronicle.md) gives the full comparison sets. The [negative register](../negatives/README.md) covers unaccepted outcomes. When roles overlap, a single page explains all of them.
 
 | Submission | Credit | Track | Why open it |
 |---|---|---|---|
@@ -24,39 +24,40 @@ Use these 117 studies to check individual results. The [track index](../overview
 | [a6ec3deb](../submissions/a6ec3deb.md) | `Baker272` | Base Product | Declared on d58f32db, distinct from the previous score leader |
 | [e4dba477](../submissions/e4dba477.md) | `yudduy` | Base Product | Earlier step in the one-cycle comparison |
 | [1ed9f67f](../submissions/1ed9f67f.md) | `hybridnoise` | Base Product | One-cycle historical comparison |
-| [d58f32db](../submissions/d58f32db.md) | `Michalux666` | Base Product | Comparison retained from 009 |
-| [a6edf5e9](../submissions/a6edf5e9.md) | `newjordan` | Base Product | Comparison retained from 009 |
-| [718261f2](../submissions/718261f2.md) | `Michalux666` | Base Product | Comparison retained from 009 |
-| [0edaa4ff](../submissions/0edaa4ff.md) | `newjordan` | Base Product | Comparison retained from 009 |
+| [d58f32db](../submissions/d58f32db.md) | `Michalux666` | Base Product | Comparison retained from 010 |
+| [a6edf5e9](../submissions/a6edf5e9.md) | `newjordan` | Base Product | Comparison retained from 010 |
+| [718261f2](../submissions/718261f2.md) | `Michalux666` | Base Product | Comparison retained from 010 |
+| [0edaa4ff](../submissions/0edaa4ff.md) | `newjordan` | Base Product | Comparison retained from 010 |
 | [d5a586e3](../submissions/d5a586e3.md) | `newjordan` | Base Product | Preceding accepted step |
 | [452095ec](../submissions/452095ec.md) | `newjordan` | Base Product | Lowest published Product score in this cohort |
 | [e7e18f2b](../submissions/e7e18f2b.md) | `zkfriendly` | Base Pareto | Shared digest under base pricing |
 | [26f4e5a0](../submissions/26f4e5a0.md) | `yukonautominer` | Base Pareto | Base Pareto control at 76,800 bytes in 003 and 004 |
 | [c11398f2](../submissions/c11398f2.md) | `yukonautominer` | Base Pareto | Fewest cycles at or below 80 KiB |
-| [6de36883](../submissions/6de36883.md) | `0xplemonade` | Base Pareto | Comparison retained from 009 |
-| [3dcb2e50](../submissions/3dcb2e50.md) | `yukonautominer` | Base Pareto | Comparison retained from 009 |
+| [6de36883](../submissions/6de36883.md) | `0xplemonade` | Base Pareto | Comparison retained from 010 |
+| [3dcb2e50](../submissions/3dcb2e50.md) | `yukonautominer` | Base Pareto | Comparison retained from 010 |
 | [306d9934](../submissions/306d9934.md) | `yukonautominer` | Base Pareto | Base Pareto control at 72,158 bytes in 003 and 004 |
-| [098f2d4e](../submissions/098f2d4e.md) | `yukonautominer` | Base Pareto | Comparison retained from 009 |
+| [098f2d4e](../submissions/098f2d4e.md) | `yukonautominer` | Base Pareto | Comparison retained from 010 |
 | [0bd01f9a](../submissions/0bd01f9a.md) | `yukonautominer` | Base Pareto | Fewest cycles on the boundary |
-| [cac21879](../submissions/cac21879.md) | `sean-regents` | Base Pareto | Comparison retained from 009 |
+| [cac21879](../submissions/cac21879.md) | `sean-regents` | Base Pareto | Comparison retained from 010 |
 | [d6135ef6](../submissions/d6135ef6.md) | `hybridnoise` | Base Pareto | Base Pareto choice at 72,159 bytes in 003 |
 | [09a38554](../submissions/09a38554.md) | `newjordan` | Base Pareto | Fastest Base Pareto fit at 72,159 through 76,799 bytes in 004 |
-| [9e9704ee](../submissions/9e9704ee.md) | `Baker272` | Base Pareto | Comparison retained from 009 |
-| [da46883c](../submissions/da46883c.md) | `Baker272` | Base Pareto | Comparison retained from 009 |
-| [bb6de4f3](../submissions/bb6de4f3.md) | `newjordan` | Base Pareto | Comparison retained from 009 |
-| [2ed8b13f](../submissions/2ed8b13f.md) | `newjordan` | Base Pareto | Comparison retained from 009 |
-| [538580d0](../submissions/538580d0.md) | `newjordan` | Base Pareto | Comparison retained from 009 |
-| [86f3faa5](../submissions/86f3faa5.md) | `newjordan` | Base Pareto | Comparison retained from 009 |
+| [9e9704ee](../submissions/9e9704ee.md) | `Baker272` | Base Pareto | Comparison retained from 010 |
+| [da46883c](../submissions/da46883c.md) | `Baker272` | Base Pareto | Comparison retained from 010 |
+| [bb6de4f3](../submissions/bb6de4f3.md) | `newjordan` | Base Pareto | Comparison retained from 010 |
+| [2ed8b13f](../submissions/2ed8b13f.md) | `newjordan` | Base Pareto | Comparison retained from 010 |
+| [538580d0](../submissions/538580d0.md) | `newjordan` | Base Pareto | Comparison retained from 010 |
+| [86f3faa5](../submissions/86f3faa5.md) | `newjordan` | Base Pareto | Comparison retained from 010 |
 | [980a684d](../submissions/980a684d.md) | `Baker272` | Base Pareto | Smallest proof on the boundary |
 | [a20623ac](../submissions/a20623ac.md) | `newjordan` | 64→32 Product | Smallest absolute accepted step on this track, with ID as a tie break |
 | [2fc302ed](../submissions/2fc302ed.md) | `hybridnoise` | 64→32 Product | Accepted step before ef783611 on 64→32 Product |
-| [ef783611](../submissions/ef783611.md) | `sean-regents` | 64→32 Product | Comparison retained from 009 |
-| [7c494600](../submissions/7c494600.md) | `newjordan` | 64→32 Product | Comparison retained from 009 |
-| [ebd961e9](../submissions/ebd961e9.md) | `Baker272` | 64→32 Product | Comparison retained from 009 |
-| [f2b21a31](../submissions/f2b21a31.md) | `newjordan` | 64→32 Product | Comparison retained from 009 |
-| [bd28c84f](../submissions/bd28c84f.md) | `newjordan` | 64→32 Product | Comparison retained from 009 |
-| [6ddee385](../submissions/6ddee385.md) | `newjordan` | 64→32 Product | Preceding accepted step |
-| [b04261e7](../submissions/b04261e7.md) | `newjordan` | 64→32 Product | Lowest published Product score in this cohort |
+| [ef783611](../submissions/ef783611.md) | `sean-regents` | 64→32 Product | Comparison retained from 010 |
+| [7c494600](../submissions/7c494600.md) | `newjordan` | 64→32 Product | Comparison retained from 010 |
+| [ebd961e9](../submissions/ebd961e9.md) | `Baker272` | 64→32 Product | Comparison retained from 010 |
+| [f2b21a31](../submissions/f2b21a31.md) | `newjordan` | 64→32 Product | Comparison retained from 010 |
+| [bd28c84f](../submissions/bd28c84f.md) | `newjordan` | 64→32 Product | Comparison retained from 010 |
+| [6ddee385](../submissions/6ddee385.md) | `newjordan` | 64→32 Product | Comparison retained from 010 |
+| [b04261e7](../submissions/b04261e7.md) | `newjordan` | 64→32 Product | Preceding accepted step · Prior comparison. At this size eb0fe350 now saves 384 cycles. |
+| [eb0fe350](../submissions/eb0fe350.md) | `mickeyjoes` | 64→32 Product | Lowest published Product score in this cohort · Saved 384 cycles at the same size versus b04261e7 on this track. |
 | [a7d35280](../submissions/a7d35280.md) | `dadon` | 64→32 Pareto | Shared digest with a different price schedule |
 | [3ce6328a](../submissions/3ce6328a.md) | `0xplemonade` | 64→32 Pareto | Fastest fit at 66,175 bytes in 003 and 66,176 in 002 |
 | [efaba658](../submissions/efaba658.md) | `0xplemonade` | 64→32 Pareto | Fastest fit at 65,472 bytes in Edition 001 |
@@ -71,67 +72,70 @@ Use these 117 studies to check individual results. The [track index](../overview
 | [06d4ac36](../submissions/06d4ac36.md) | `Baker272` | 64→32 Pareto | Fastest fit from 65,273 through 65,471 bytes in 003 |
 | [a43cf634](../submissions/a43cf634.md) | `newjordan` | 64→32 Pareto | Fastest 64→32 Pareto fit at 66,736 through 75,775 bytes in 004 |
 | [5d48bd82](../submissions/5d48bd82.md) | `Baker272` | 64→32 Pareto | Fastest 64→32 Pareto fit at 65,273 through 65,471 bytes in 004 |
-| [0d903ae1](../submissions/0d903ae1.md) | `Baker272` | 64→32 Pareto | Comparison retained from 009 |
-| [ff4ece14](../submissions/ff4ece14.md) | `Baker272` | 64→32 Pareto | Comparison retained from 009 |
-| [fe0f40bb](../submissions/fe0f40bb.md) | `Baker272` | 64→32 Pareto | Comparison retained from 009 |
-| [1f35a173](../submissions/1f35a173.md) | `Baker272` | 64→32 Pareto | Comparison retained from 009 |
-| [aaf413a0](../submissions/aaf413a0.md) | `newjordan` | 64→32 Pareto | Comparison retained from 009 |
-| [61bd57ed](../submissions/61bd57ed.md) | `newjordan` | 64→32 Pareto | Comparison retained from 009 |
-| [2f124cb4](../submissions/2f124cb4.md) | `newjordan` | 64→32 Pareto | Comparison retained from 009 |
-| [d2eb2d8e](../submissions/d2eb2d8e.md) | `newjordan` | 64→32 Pareto | Comparison retained from 009 |
-| [b6a76920](../submissions/b6a76920.md) | `newjordan` | 64→32 Pareto | Comparison retained from 009 |
+| [0d903ae1](../submissions/0d903ae1.md) | `Baker272` | 64→32 Pareto | Comparison retained from 010 |
+| [ff4ece14](../submissions/ff4ece14.md) | `Baker272` | 64→32 Pareto | Comparison retained from 010 |
+| [fe0f40bb](../submissions/fe0f40bb.md) | `Baker272` | 64→32 Pareto | Comparison retained from 010 |
+| [1f35a173](../submissions/1f35a173.md) | `Baker272` | 64→32 Pareto | Comparison retained from 010 |
+| [aaf413a0](../submissions/aaf413a0.md) | `newjordan` | 64→32 Pareto | Comparison retained from 010 |
+| [61bd57ed](../submissions/61bd57ed.md) | `newjordan` | 64→32 Pareto | Comparison retained from 010 |
+| [2f124cb4](../submissions/2f124cb4.md) | `newjordan` | 64→32 Pareto | Comparison retained from 010 |
+| [d2eb2d8e](../submissions/d2eb2d8e.md) | `newjordan` | 64→32 Pareto | Comparison retained from 010 |
+| [b6a76920](../submissions/b6a76920.md) | `newjordan` | 64→32 Pareto | Comparison retained from 010 |
 | [4a71bd4e](../submissions/4a71bd4e.md) | `Baker272` | 64→32 Pareto | Smallest proof on the boundary |
-| [4a812501](../submissions/4a812501.md) | `newjordan` | 64→32 Pareto | Comparison retained from 009 |
+| [4a812501](../submissions/4a812501.md) | `newjordan` | 64→32 Pareto | Comparison retained from 010 · Prior comparison. At this size 84516d27 now saves 384 cycles. |
+| [84516d27](../submissions/84516d27.md) | `mickeyjoes` | 64→32 Pareto | Saved 384 cycles at the same size versus 4a812501 on this track. |
 | [cfff5595](../submissions/cfff5595.md) | `0xplemonade` | 96→32 Product | Subsequent score published during the previous promotion |
 | [4fc1fdc6](../submissions/4fc1fdc6.md) | `AdamGagol` | 96→32 Product | Score published while promotion was still pending |
-| [bb9774fc](../submissions/bb9774fc.md) | `yudduy` | 96→32 Product | Comparison retained from 009 |
+| [bb9774fc](../submissions/bb9774fc.md) | `yudduy` | 96→32 Product | Comparison retained from 010 |
 | [027284ca](../submissions/027284ca.md) | `hybridnoise` | 96→32 Product | Preceded a081ef94 in the 96→32 Product history |
 | [a081ef94](../submissions/a081ef94.md) | `yudduy` | 96→32 Product | Declared on both new Base records in 004 |
-| [14bf401c](../submissions/14bf401c.md) | `newjordan` | 96→32 Product | Comparison retained from 009 |
-| [8c59247d](../submissions/8c59247d.md) | `Michalux666` | 96→32 Product | Comparison retained from 009 |
-| [5b2399f1](../submissions/5b2399f1.md) | `Michalux666` | 96→32 Product | Comparison retained from 009 |
-| [af1ca0a2](../submissions/af1ca0a2.md) | `newjordan` | 96→32 Product | Comparison retained from 009 |
-| [cb751ea0](../submissions/cb751ea0.md) | `newjordan` | 96→32 Product | Comparison retained from 009 |
-| [567511af](../submissions/567511af.md) | `newjordan` | 96→32 Product | Comparison retained from 009 |
-| [ac2e5b31](../submissions/ac2e5b31.md) | `newjordan` | 96→32 Product | Comparison retained from 009 |
-| [39766949](../submissions/39766949.md) | `terrapinelf` | 96→32 Product | Comparison retained from 009 |
-| [319d706e](../submissions/319d706e.md) | `Baker272` | 96→32 Product | Comparison retained from 009 |
-| [22eaf096](../submissions/22eaf096.md) | `Baker272` | 96→32 Product | Preceding accepted step · 96→32 Product record in 009. One cycle above the 010 record at the same size. |
-| [1950d963](../submissions/1950d963.md) | `pepedesigner` | 96→32 Product | Lowest published Product score in this cohort · Smallest absolute accepted step on this track, with ID as a tie break · Reduced commitment by one cycle on 96→32 Product. Tying this score now misses the strict target. |
+| [14bf401c](../submissions/14bf401c.md) | `newjordan` | 96→32 Product | Comparison retained from 010 |
+| [8c59247d](../submissions/8c59247d.md) | `Michalux666` | 96→32 Product | Comparison retained from 010 |
+| [5b2399f1](../submissions/5b2399f1.md) | `Michalux666` | 96→32 Product | Comparison retained from 010 |
+| [af1ca0a2](../submissions/af1ca0a2.md) | `newjordan` | 96→32 Product | Comparison retained from 010 |
+| [cb751ea0](../submissions/cb751ea0.md) | `newjordan` | 96→32 Product | Comparison retained from 010 |
+| [567511af](../submissions/567511af.md) | `newjordan` | 96→32 Product | Comparison retained from 010 |
+| [ac2e5b31](../submissions/ac2e5b31.md) | `newjordan` | 96→32 Product | Comparison retained from 010 |
+| [39766949](../submissions/39766949.md) | `terrapinelf` | 96→32 Product | Comparison retained from 010 |
+| [319d706e](../submissions/319d706e.md) | `Baker272` | 96→32 Product | Comparison retained from 010 |
+| [22eaf096](../submissions/22eaf096.md) | `Baker272` | 96→32 Product | Comparison retained from 010 |
+| [1950d963](../submissions/1950d963.md) | `pepedesigner` | 96→32 Product | Preceding accepted step · Smallest absolute accepted step on this track, with ID as a tie break · Prior comparison. At this size 43419ae3 now saves 3 cycles. |
+| [43419ae3](../submissions/43419ae3.md) | `pepedesigner` | 96→32 Product | Lowest published Product score in this cohort · Saved 3 cycles at the same size versus 1950d963 on this track. |
 | [8c865934](../submissions/8c865934.md) | `piyushjha0409` | 96→32 Pareto | Fewest cycles at or below 80 KiB |
 | [0b0a23b8](../submissions/0b0a23b8.md) | `0xplemonade` | 96→32 Pareto | Fewest cycles on the boundary |
 | [1ecd883c](../submissions/1ecd883c.md) | `yukonautominer` | 96→32 Pareto | Fastest 96→32 Pareto fit at 69,352 bytes in 002 and 003 |
-| [605fdbb5](../submissions/605fdbb5.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 009 |
-| [8d91e1d9](../submissions/8d91e1d9.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 009 |
-| [b0f95550](../submissions/b0f95550.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 009 |
-| [4d2405f1](../submissions/4d2405f1.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 009 |
-| [3b3b9ca2](../submissions/3b3b9ca2.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 009 |
-| [1562935d](../submissions/1562935d.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 009 |
-| [94b0b8a9](../submissions/94b0b8a9.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 009 |
-| [04f051a8](../submissions/04f051a8.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 009 |
-| [9cbb769e](../submissions/9cbb769e.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 009 |
-| [06b39804](../submissions/06b39804.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 009 |
-| [6a80c1cb](../submissions/6a80c1cb.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 009 |
-| [c9fc695f](../submissions/c9fc695f.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 009 |
-| [b82d0777](../submissions/b82d0777.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 009 |
-| [ca5604bf](../submissions/ca5604bf.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 009 |
-| [66f42f36](../submissions/66f42f36.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 009 |
-| [7401adcc](../submissions/7401adcc.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 009 |
-| [e93f6b71](../submissions/e93f6b71.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 009 |
-| [dd23421a](../submissions/dd23421a.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 009 |
-| [2d6ee146](../submissions/2d6ee146.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 009 |
-| [cca813e1](../submissions/cca813e1.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 009 |
-| [75c3aecd](../submissions/75c3aecd.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 009 |
-| [6d616ef5](../submissions/6d616ef5.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 009 |
+| [605fdbb5](../submissions/605fdbb5.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 010 |
+| [8d91e1d9](../submissions/8d91e1d9.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 010 |
+| [b0f95550](../submissions/b0f95550.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 010 |
+| [4d2405f1](../submissions/4d2405f1.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 010 |
+| [3b3b9ca2](../submissions/3b3b9ca2.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 010 |
+| [1562935d](../submissions/1562935d.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 010 |
+| [94b0b8a9](../submissions/94b0b8a9.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 010 |
+| [04f051a8](../submissions/04f051a8.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 010 |
+| [9cbb769e](../submissions/9cbb769e.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 010 |
+| [06b39804](../submissions/06b39804.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 010 |
+| [6a80c1cb](../submissions/6a80c1cb.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 010 |
+| [c9fc695f](../submissions/c9fc695f.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 010 |
+| [b82d0777](../submissions/b82d0777.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 010 |
+| [ca5604bf](../submissions/ca5604bf.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 010 |
+| [66f42f36](../submissions/66f42f36.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 010 |
+| [7401adcc](../submissions/7401adcc.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 010 |
+| [e93f6b71](../submissions/e93f6b71.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 010 |
+| [dd23421a](../submissions/dd23421a.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 010 |
+| [2d6ee146](../submissions/2d6ee146.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 010 |
+| [cca813e1](../submissions/cca813e1.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 010 |
+| [75c3aecd](../submissions/75c3aecd.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 010 |
+| [6d616ef5](../submissions/6d616ef5.md) | `yukonautominer` | 96→32 Pareto | Comparison retained from 010 |
 | [9f416f30](../submissions/9f416f30.md) | `Baker272` | 96→32 Pareto | Fastest 96→32 Pareto fit at 69,380 bytes in 002 |
 | [fea7fd8f](../submissions/fea7fd8f.md) | `sean-regents` | 96→32 Pareto | Smallest proof on the boundary |
 | [2037d2ea](../submissions/2037d2ea.md) | `yudduy` | 96→32 Pareto | Fastest 96→32 Pareto fit at 69,353 bytes in 002 |
 | [69a50050](../submissions/69a50050.md) | `newjordan` | 96→32 Pareto | Fastest 96→32 Pareto fit from 69,353 through 72,926 bytes in 003 |
-| [6119e1db](../submissions/6119e1db.md) | `newjordan` | 96→32 Pareto | Comparison retained from 009 |
-| [d675700d](../submissions/d675700d.md) | `newjordan` | 96→32 Pareto | Comparison retained from 009 |
-| [7b8e23f4](../submissions/7b8e23f4.md) | `newjordan` | 96→32 Pareto | Comparison retained from 009 |
-| [9515730c](../submissions/9515730c.md) | `newjordan` | 96→32 Pareto | Comparison retained from 009 |
-| [fc2cdaf7](../submissions/fc2cdaf7.md) | `newjordan` | 96→32 Pareto | Comparison retained from 009 |
-| [5f0b740f](../submissions/5f0b740f.md) | `newjordan` | 96→32 Pareto | Comparison retained from 009 |
-| [c6e0dd66](../submissions/c6e0dd66.md) | `newjordan` | 96→32 Pareto | Comparison retained from 009 |
-| [ecc7b746](../submissions/ecc7b746.md) | `Baker272` | 96→32 Pareto | Comparison retained from 009 |
+| [6119e1db](../submissions/6119e1db.md) | `newjordan` | 96→32 Pareto | Comparison retained from 010 |
+| [d675700d](../submissions/d675700d.md) | `newjordan` | 96→32 Pareto | Comparison retained from 010 |
+| [7b8e23f4](../submissions/7b8e23f4.md) | `newjordan` | 96→32 Pareto | Comparison retained from 010 |
+| [9515730c](../submissions/9515730c.md) | `newjordan` | 96→32 Pareto | Comparison retained from 010 |
+| [fc2cdaf7](../submissions/fc2cdaf7.md) | `newjordan` | 96→32 Pareto | Comparison retained from 010 |
+| [5f0b740f](../submissions/5f0b740f.md) | `newjordan` | 96→32 Pareto | Comparison retained from 010 |
+| [c6e0dd66](../submissions/c6e0dd66.md) | `newjordan` | 96→32 Pareto | Comparison retained from 010 · Prior comparison. At this size 661b3b0b now saves 344 cycles. |
+| [ecc7b746](../submissions/ecc7b746.md) | `Baker272` | 96→32 Pareto | Comparison retained from 010 |
+| [661b3b0b](../submissions/661b3b0b.md) | `pepedesigner` | 96→32 Pareto | Saved 344 cycles at the same size versus c6e0dd66 on this track. |

@@ -12,15 +12,15 @@ relations:
 
 # Base Product results
 
-[Commit Golf · 010](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/010/)
+[Commit Golf · 011](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/011/)
 
-[All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/e4b9a119d2aed122925849f1ebdf70bc6a8cf917/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/b469bf0b-606b-4b74-a219-af3b5bbe3c6f/submissions)
+[All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/4921f8fed2c091bb71a80ff829af1e24d5e1392c/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/b469bf0b-606b-4b74-a219-af3b5bbe3c6f/submissions)
 
-`product` · 64 → 32 bytes · 8 cycles per permutation. Submissions created before **2026-12-27T14:00:00Z**. Statuses read through **2026-12-27T14:03:58Z**. Later submissions belong to a later edition.
+`product` · 64 → 32 bytes · 8 cycles per permutation. Submissions created before **2026-12-27T20:00:00Z**. Statuses read through **2026-12-27T20:07:39Z**. Later submissions belong to a later edition.
 
 135 rows, including 102 accepted, 16 rejected, 5 failed and 12 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
 
-**Since 009.** The 72,159-byte result still leads. The new shared source revision changes only the 96→32 Product directory. [Recompute the strict limits](../concepts/score-history.md#strict-limits-at-the-new-records).
+**Since 010.** No change at 72,159 bytes. The shared revision includes both sibling promotions. [Check the strict cycle limits](../concepts/score-history.md#strict-limits-at-the-new-records).
 **[452095ec](../submissions/452095ec.md) by `newjordan`** has the lowest accepted Product score, **36,298,493,112,171 cycle-bytes**. Relative to the recorded baseline of 405,449,900,236,800, this is a 91.05% reduction. The smallest accepted decrease was 72,159 cycle-bytes.
 
 ### Accepted steps in score publication order

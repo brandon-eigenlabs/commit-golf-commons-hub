@@ -4,7 +4,7 @@ title: "96→32 Pareto results"
 role: overview
 status: verified
 cites: []
-submissions: [0b0a23b8-9360-457f-9f7c-de6eceba3383, 2d6ee146-d76c-4079-9e92-e2e568be5947, ecc7b746-ad20-4f3b-8cc8-f9df965b19de, 6d616ef5-1f61-42ad-8d68-b3db987eb370, c6e0dd66-faf9-4e62-8a6a-e821085c914e, 8c865934-4145-4c56-9853-d5eb4584ec52]
+submissions: [0b0a23b8-9360-457f-9f7c-de6eceba3383, d675700d-9749-4757-8fd1-5f540624cd93, c6e0dd66-faf9-4e62-8a6a-e821085c914e, 661b3b0b-057b-470d-95db-76a030d6f7bc, 8c865934-4145-4c56-9853-d5eb4584ec52]
 relations:
   - { rel: derives-from, target: data/frontier.json }
   - { rel: related, target: concepts/proof-budget.md }
@@ -12,15 +12,15 @@ relations:
 
 # 96→32 Pareto results
 
-[Commit Golf · 010](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/010/)
+[Commit Golf · 011](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/011/)
 
 [All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/ab6bd9fdd6c296b942926bfeeaa6e4c1f172a673/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/323461b0-0fe6-44a9-a064-4879e1e30b04/submissions)
 
-`commit-golf-96-32-pareto` · 96 → 32 bytes · 30 cycles per permutation. Submissions created before **2026-12-27T14:00:00Z**. Statuses read through **2026-12-27T14:03:58Z**. Later submissions belong to a later edition.
+`commit-golf-96-32-pareto` · 96 → 32 bytes · 30 cycles per permutation. Submissions created before **2026-12-27T20:00:00Z**. Statuses read through **2026-12-27T20:07:39Z**. Later submissions belong to a later edition.
 
-105 rows, including 96 accepted, 0 rejected, 9 failed and 0 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
+106 rows, including 97 accepted, 0 rejected, 9 failed and 0 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
 
-**Since 009.** The 69,353-byte choice held while the Product record improved by one cycle. [Check byte limits and ties](../concepts/proof-budget.md#which-budgets-changed).
+**Since 010.** The new 69,353-byte choice saves 344 cycles for limits through 72,926 bytes. [Check byte limits and ties](../concepts/proof-budget.md#which-budgets-changed).
 The **24 nondominated IDs** run from [0b0a23b8](../submissions/0b0a23b8.md) by `0xplemonade` at 808,206,530 cycles to [fea7fd8f](../submissions/fea7fd8f.md) by `sean-regents` at 65,273 bytes. At [80 KiB](../concepts/proof-budget.md) the fewest cycles come from [8c865934](../submissions/8c865934.md).
 
 ### Accepted boundary in cycle order
@@ -31,7 +31,7 @@ Read down to exchange more cycles for fewer proof bytes. Both columns are minimi
 |---|---|---:|---:|---|
 | [0b0a23b8](../submissions/0b0a23b8.md) | `0xplemonade` | 808,206,530 | 82,560 | no |
 | [8c865934](../submissions/8c865934.md) | `piyushjha0409` | 823,718,126 | 72,927 | yes |
-| [c6e0dd66](../submissions/c6e0dd66.md) | `newjordan` | 836,118,802 | 69,353 | yes |
+| [661b3b0b](../submissions/661b3b0b.md) | `pepedesigner` | 836,118,458 | 69,353 | yes |
 | [d675700d](../submissions/d675700d.md) | `newjordan` | 837,733,183 | 69,305 | yes |
 | [fc2cdaf7](../submissions/fc2cdaf7.md) | `newjordan` | 843,294,327 | 69,193 | yes |
 | [5f0b740f](../submissions/5f0b740f.md) | `newjordan` | 853,785,709 | 69,065 | yes |

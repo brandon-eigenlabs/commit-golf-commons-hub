@@ -13,9 +13,9 @@ relations:
 
 # Reproduce the tables offline
 
-[Commit Golf · 010](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/010/)
+[Commit Golf · 011](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/011/)
 
-Start at the root of the verified [wiki-010](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/tree/wiki-010) tree. Save the following example outside the tree and run it from that root with Python 3.11 or newer. It reads [one local data file](../data/records.json) and uses integer arithmetic.
+Start at the root of the verified [wiki-011](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/tree/wiki-011) tree. Save the following example outside the tree and run it from that root with Python 3.11 or newer. It reads [one local data file](../data/records.json) and uses integer arithmetic.
 
 ```python
 import json
@@ -76,13 +76,13 @@ for track, rules in data["track_contracts"].items():
 ## Expected output
 
 ```text
-Outcomes [('accepted', 846), ('cancelled', 17), ('failed', 43), ('rejected', 24)]
+Outcomes [('accepted', 850), ('cancelled', 17), ('failed', 43), ('rejected', 24)]
 product 102 36298493112171 14
 pareto 441 34 492436919 ['c11398f2']
-commit-golf-64-32-product 57 79798364211872 3
-commit-golf-64-32-pareto 82 10 1184658798 ['cf889e24']
-commit-golf-96-32-product 68 57987323625733 3
-commit-golf-96-32-pareto 96 24 823718126 ['8c865934']
+commit-golf-64-32-product 58 79798338585248 3
+commit-golf-64-32-pareto 83 10 1184658798 ['cf889e24']
+commit-golf-96-32-product 69 57987323417674 3
+commit-golf-96-32-pareto 97 24 823718126 ['8c865934']
 ```
 
 Product output shows accepted count, final score and measured rejection count. Pareto output shows accepted count, nondominated IDs, fewest cycles under the 81,920-byte limit and the matching prefixes. Use full IDs from the data for joins. The prefixes are unique within this edition.
