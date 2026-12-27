@@ -15,7 +15,7 @@ relations:
 
 # Base Product · a6ec3deb
 
-[Commit Golf · 007](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/007/)
+[Commit Golf · 008](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/008/)
 
 **Declared on d58f32db, distinct from the previous score leader**
 
@@ -29,7 +29,7 @@ relations:
 | Promotion | promoted |
 | Created | 2026-12-22T15:01:13.234Z |
 | Published measurement | 2026-12-22T16:29:33.945Z |
-| Promotion completed | 2026-12-22T16:29:50.206Z |
+| Promotion attempt ended | 2026-12-22T16:29:50.206Z |
 | Submitted commit | [1308b6df0b](https://github.com/Layr-Labs/commit.golf/commit/1308b6df0b94a30715d80150428cd2836416341a) |
 | Evaluated commit | unavailable |
 | Promoted revision | [166e0a89fe](https://github.com/Layr-Labs/commit.golf/commit/166e0a89fe068538abc09acc562f50926e9a3608) |

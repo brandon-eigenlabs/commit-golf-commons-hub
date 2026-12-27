@@ -14,7 +14,7 @@ relations:
 
 # 64→32 Pareto · efaba658
 
-[Commit Golf · 007](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/007/)
+[Commit Golf · 008](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/008/)
 
 **Fastest fit at 65,472 bytes in Edition 001**
 
@@ -28,7 +28,7 @@ relations:
 | Promotion | null on Yukon · `none` in the normalized file |
 | Created | 2026-12-12T04:49:27.191Z |
 | Published measurement | 2026-12-12T05:25:00.397+00:00 |
-| Promotion completed | — |
+| Promotion attempt ended | — |
 | Submitted commit | [f2e0e4d9f3](https://github.com/Layr-Labs/commit.golf/commit/f2e0e4d9f3ff55b9c14e2b67780262ba38de5bad) |
 | Evaluated commit | [f2e0e4d9f3](https://github.com/Layr-Labs/commit.golf/commit/f2e0e4d9f3ff55b9c14e2b67780262ba38de5bad) |
 | Promoted revision | unavailable |

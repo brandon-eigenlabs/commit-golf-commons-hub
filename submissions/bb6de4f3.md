@@ -14,9 +14,9 @@ relations:
 
 # Base Pareto · bb6de4f3
 
-[Commit Golf · 007](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/007/)
+[Commit Golf · 008](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/008/)
 
-**Pareto result paired by digest and metrics in 007 · Fastest in 007 at 72,159–76,799 bytes**
+**Earlier comparison retained from 007 · Fastest in 007 at 72,159–76,799 bytes**
 
 | Field | Public evidence |
 |---|---|
@@ -28,7 +28,7 @@ relations:
 | Promotion | null on Yukon · `none` in the normalized file |
 | Created | 2026-12-26T19:09:32.029Z |
 | Published measurement | 2026-12-26T20:10:12.279+00:00 |
-| Promotion completed | — |
+| Promotion attempt ended | — |
 | Submitted commit | [6fb9a7fc87](https://github.com/Layr-Labs/commit.golf/commit/6fb9a7fc87d94bc4889461aef92a42b07c208cde) |
 | Evaluated commit | [6fb9a7fc87](https://github.com/Layr-Labs/commit.golf/commit/6fb9a7fc87d94bc4889461aef92a42b07c208cde) |
 | Promoted revision | unavailable |
@@ -40,9 +40,9 @@ relations:
 
 Commitment 502,898,817 plus opening 144,879 gives **503,043,696 cycles**. The proof costs **72,159 bytes**. Pareto cost pair **(503,043,696 cycles, 72,159 bytes)**. The single score field repeats the cycle count.
 
-No accepted pair in this track dominates this one. No other ID has this pair. Submitted, evaluated and metric commit IDs match. The benchmark’s evaluation source is a separate reference.
+2 accepted pairs dominate this one, including [2ed8b13f](https://api.yukon.org/api/submissions/2ed8b13f-9fca-4eda-b90b-45ac37537545). No other ID has this pair. Submitted, evaluated and metric commit IDs match. The benchmark’s evaluation source is a separate reference.
 
-[Compare under a byte limit](../concepts/proof-budget.md) [Check the four promotions and their paired Pareto results](../concepts/score-history.md#four-product-promotions). [Compare the limits in 006 and 007](../concepts/proof-budget.md#which-budgets-changed).
+[Compare under a byte limit](../concepts/proof-budget.md) [Compare 007 and 008 under byte limits](../concepts/proof-budget.md#which-budgets-changed).
 
 ## Trace the comparison
 

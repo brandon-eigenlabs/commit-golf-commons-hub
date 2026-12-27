@@ -14,9 +14,9 @@ relations:
 
 # 64→32 Pareto · bed51ca1
 
-[Commit Golf · 007](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/007/)
+[Commit Golf · 008](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/008/)
 
-**Fastest fit from 66,176 through 66,559 bytes in 003**
+**Fastest fit from 66,176 through 66,559 bytes in 003 · Fastest in 007 at 66,288–66,383 bytes · Fastest in 007 at 66,384–66,479 bytes · Fastest in 007 at 66,480–66,559 bytes**
 
 | Field | Public evidence |
 |---|---|
@@ -28,7 +28,7 @@ relations:
 | Promotion | null on Yukon · `none` in the normalized file |
 | Created | 2026-12-25T17:19:39.110Z |
 | Published measurement | 2026-12-25T18:04:53.096+00:00 |
-| Promotion completed | — |
+| Promotion attempt ended | — |
 | Submitted commit | [900ab487d7](https://github.com/Layr-Labs/commit.golf/commit/900ab487d711249b5a2fb3d297009f8e531495d5) |
 | Evaluated commit | [900ab487d7](https://github.com/Layr-Labs/commit.golf/commit/900ab487d711249b5a2fb3d297009f8e531495d5) |
 | Promoted revision | unavailable |
@@ -42,7 +42,7 @@ Commitment 1,237,779,893 plus opening 138,675 gives **1,237,918,568 cycles**. Th
 
 No accepted pair in this track dominates this one. No other ID has this pair. Submitted, evaluated and metric commit IDs match. The benchmark’s evaluation source is a separate reference.
 
-[Compare under a byte limit](../concepts/proof-budget.md)
+[Compare under a byte limit](../concepts/proof-budget.md) [Compare 007 and 008 under byte limits](../concepts/proof-budget.md#which-budgets-changed).
 
 ## Trace the comparison
 

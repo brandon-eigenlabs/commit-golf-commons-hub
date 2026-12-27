@@ -4,7 +4,7 @@ title: "Which score was in force?"
 role: concept
 status: verified
 cites: []
-submissions: [e4dba477-2eb4-4b8c-80a2-4776815355e0, 1ed9f67f-3d2d-46f9-a757-06d30455efba, 873129e3-e77d-48a6-bc20-cb3646f2bf49, f2d41ee4-0519-4b7d-8ec5-e718d835440c, 804b758d-c744-4801-8f08-5ba4dd906977, 4fc1fdc6-26fd-4076-b7ed-b26c811d222f, cfff5595-2e68-4bde-a1fd-196b03e609e7, 718261f2-ec44-4c27-b854-6b7489393f91, 0edaa4ff-7b51-4550-853c-417bbde96e32, bb6de4f3-340f-44a5-aaae-d126b574bfa0, 7c494600-66d0-40dd-876b-92f29b8af512, ebd961e9-86be-44e2-a740-d61ed718b572, ff4ece14-0e0f-466b-808e-71708af6d872, f2b21a31-e3d6-479e-8d5d-762c02a1ead1, aaf413a0-9486-4f7d-a6c2-89fda1830423, 5b2399f1-aa02-4a2c-9b7e-8dc65e5a04cd, af1ca0a2-e72e-4c27-8518-f68966bd3d3c, 6119e1db-79d2-4e1a-aa79-fced852505aa]
+submissions: [e4dba477-2eb4-4b8c-80a2-4776815355e0, 1ed9f67f-3d2d-46f9-a757-06d30455efba, 873129e3-e77d-48a6-bc20-cb3646f2bf49, f2d41ee4-0519-4b7d-8ec5-e718d835440c, 804b758d-c744-4801-8f08-5ba4dd906977, 4fc1fdc6-26fd-4076-b7ed-b26c811d222f, cfff5595-2e68-4bde-a1fd-196b03e609e7, 0edaa4ff-7b51-4550-853c-417bbde96e32, d5a586e3-e420-43d9-9166-ee730ff3fae4, 2ed8b13f-9fca-4eda-b90b-45ac37537545, 452095ec-df52-4465-a709-873c34fa7dbb, 86f3faa5-83a5-4c2d-a863-1de466a23f6c, f2b21a31-e3d6-479e-8d5d-762c02a1ead1, bd28c84f-a69a-4adf-80f6-204ab8fdb2c7, 2f124cb4-f190-4f0c-97a6-266f102fe0a1, 6ddee385-9948-463d-b6ae-7402354210d0, b04261e7-73fc-4405-a9ab-986fea4654fd, 4a812501-577e-49de-89ee-9212440ecf06, af1ca0a2-e72e-4c27-8518-f68966bd3d3c, cb751ea0-1fe1-401d-91fc-a49d0d13360e, 7b8e23f4-aecd-4b09-b2af-c7e22421e0d4, 567511af-7008-4c4a-b551-be2ea9454b8d, 9515730c-77ed-411b-a9a6-d4d814afeb77, ac2e5b31-a4a2-44d3-9d8d-1d5808d43b16, c6e0dd66-faf9-4e62-8a6a-e821085c914e, 39766949-8991-4139-a105-3971bb3c40d7]
 relations:
   - { rel: derives-from, target: data/records.json }
   - { rel: related, target: concepts/revisions.md }
@@ -12,45 +12,41 @@ relations:
 
 # Which score was in force?
 
-[Commit Golf · 007](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/007/)
+[Commit Golf · 008](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/008/)
 
 A Product submission can spend long enough in the queue for the reference score to move. A claimed cost, an official cost, acceptance and promotion are separate observations.
 
-## Four Product promotions
+## Nine Product steps
 
-Compare [006](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/blob/wiki-006/data/records.json) with [007](../data/records.json). In each step the old ID is the reference immediately before creation, before score publication and by completed promotion at scoring. Proof length is unchanged within each step. Signed cycle differences are new minus old. Positive savings indicate a lower Product.
+All nine lowered the accepted score. Eight were promoted. Read each track in score publication order. Multiply the sum of commitment and opening cycles by bytes. Each Pareto link identifies a separate acceptance on the corresponding track with matching reported artifact digest, cycle components and size. “No match” means no accepted result there with that digest in this capture. Neither match nor absence establishes ancestry.
 
-| Track | Prior record | Promoted result | Bytes | Δ commitment cycles | Δ opening cycles | Cycle-bytes saved |
-|---|---|---|---:|---:|---:|---:|
-| Base Product | Michalux666 · [718261f2](../submissions/718261f2.md) | newjordan · [0edaa4ff](../submissions/0edaa4ff.md) | 72,159 | -6,145 | +0 | 443,417,055 |
-| 64→32 Product | newjordan · [7c494600](../submissions/7c494600.md) | Baker272 · [ebd961e9](../submissions/ebd961e9.md) | 66,736 | -135,135 | +3,459 | 8,787,529,536 |
-| 64→32 Product | Baker272 · [ebd961e9](../submissions/ebd961e9.md) | newjordan · [f2b21a31](../submissions/f2b21a31.md) | 66,736 | -1,840 | +0 | 122,794,240 |
-| 96→32 Product | Michalux666 · [5b2399f1](../submissions/5b2399f1.md) | newjordan · [af1ca0a2](../submissions/af1ca0a2.md) | 69,353 | -202,502 | +0 | 14,044,121,206 |
+| Track | Product | Commit | Opening | Bytes | Cycle-bytes | Promotion | Pareto match |
+|---|---|---:|---:|---:|---:|---|---|
+| Base Product | newjordan · [d5a586e3](../submissions/d5a586e3.md) | 502,898,817 | 143,343 | 72,159 | 36,299,019,223,440 | failed | newjordan · [2ed8b13f](../submissions/2ed8b13f.md) |
+| Base Product | newjordan · [452095ec](../submissions/452095ec.md) | 502,898,822 | 136,047 | 72,159 | 36,298,493,112,171 | promoted | newjordan · [86f3faa5](../submissions/86f3faa5.md) |
+| 64→32 Product | newjordan · [bd28c84f](../submissions/bd28c84f.md) | 1,195,641,267 | 112,523 | 66,736 | 79,799,824,929,440 | promoted | newjordan · [2f124cb4](../submissions/2f124cb4.md) |
+| 64→32 Product | newjordan · [6ddee385](../submissions/6ddee385.md) | 1,195,641,267 | 91,787 | 66,736 | 79,798,441,091,744 | promoted | No match |
+| 64→32 Product | newjordan · [b04261e7](../submissions/b04261e7.md) | 1,195,641,267 | 90,635 | 66,736 | 79,798,364,211,872 | promoted | newjordan · [4a812501](../submissions/4a812501.md) |
+| 96→32 Product | newjordan · [cb751ea0](../submissions/cb751ea0.md) | 836,199,654 | 97,349 | 69,353 | 57,999,706,049,059 | promoted | newjordan · [7b8e23f4](../submissions/7b8e23f4.md) |
+| 96→32 Product | newjordan · [567511af](../submissions/567511af.md) | 836,026,297 | 94,786 | 69,353 | 57,987,505,469,299 | promoted | newjordan · [9515730c](../submissions/9515730c.md) |
+| 96→32 Product | newjordan · [ac2e5b31](../submissions/ac2e5b31.md) | 836,024,912 | 93,890 | 69,353 | 57,987,347,275,106 | promoted | newjordan · [c6e0dd66](../submissions/c6e0dd66.md) |
+| 96→32 Product | terrapinelf · [39766949](../submissions/39766949.md) | 836,024,906 | 93,890 | 69,353 | 57,987,346,858,988 | promoted | No match |
 
-On 64→32 the first step saves 135,135 commitment cycles and spends 3,459 of those savings on opening. The net reduction is 131,676 cycles. The next step saves 1,840 more without changing opening cost. These are measured components. They do not identify the implementation change responsible.
+**Base has two histories.** newjordan · [d5a586e3](../submissions/d5a586e3.md) improved on newjordan · [0edaa4ff](../submissions/0edaa4ff.md) by 1,536 cycles at 72,159 bytes. Yukon published the score at 22:10:08.207 UTC on 26 December. The promotion attempt failed at 22:10:12.094. No promoted revision is listed for that row. The next result, newjordan · [452095ec](../submissions/452095ec.md), beat the accepted score by **7,291 cycles** and the last successfully promoted Base score by **8,827 cycles**. It was promoted. A checkout alone would miss the intermediate price.
+
+**64→32 held commitment cost fixed** across the three new acceptances. Opening cost dropped from 112,523 to 91,787 and then 90,635 cycles. The 66,736-byte Pareto match for the last step, newjordan · [4a812501](../submissions/4a812501.md), received its verdict after the creation cutoff.
+
+**96→32 separated the tracks.** terrapinelf · [39766949](../submissions/39766949.md) kept the 93,890 opening cycles and 69,353 bytes of newjordan · [ac2e5b31](../submissions/ac2e5b31.md). Six fewer commitment cycles lowered the Product by **416,118 cycle-bytes**. The fastest Pareto fit at that cap, newjordan · [c6e0dd66](../submissions/c6e0dd66.md), matches the earlier Product, also judged on its own track. Its Pareto verdict arrived after the creation cutoff.
 
 ### Strict limits at the new records
 
-For a candidate length L in bytes, the maximum total cycles for a strict improvement are `(record − 1) // L`. A tie is insufficient. Recompute with the accepted reference in force when the result is judged.
+Open the track links to recheck the live score. For an integer score S and candidate size B in bytes, the largest cycle sum that beats S is **floor((S − 1) / B)**. Equality with S falls short. These columns vary size by a single byte around this edition’s winner.
 
-| Track | Reference length B | Product in cycle-bytes | Cycles at B−1 | At B | At B+1 |
+| Live Product | Bytes B | Score S | Max cycles at B − 1 | At B | At B + 1 |
 |---|---:|---:|---:|---:|---:|
-| Base Product | 72,159 | 36,299,130,059,664 | 503,050,667 | 503,043,695 | 503,036,724 |
-| 64→32 Product | 66,736 | 79,804,992,231,184 | 1,195,849,138 | 1,195,831,218 | 1,195,813,300 |
-| 96→32 Product | 69,353 | 58,007,785,257,441 | 836,425,557 | 836,413,496 | 836,401,436 |
-
-### Paired measurements
-
-| Product ID | Pareto ID at the same price | Total cycles | Bytes | Product in cycle-bytes |
-|---|---|---:|---:|---:|
-| newjordan · [0edaa4ff](../submissions/0edaa4ff.md) | newjordan · [bb6de4f3](../submissions/bb6de4f3.md) | 503,043,696 | 72,159 | 36,299,130,059,664 |
-| Baker272 · [ebd961e9](../submissions/ebd961e9.md) | Baker272 · [ff4ece14](../submissions/ff4ece14.md) | 1,195,833,059 | 66,736 | 79,805,115,025,424 |
-| newjordan · [f2b21a31](../submissions/f2b21a31.md) | newjordan · [aaf413a0](../submissions/aaf413a0.md) | 1,195,831,219 | 66,736 | 79,804,992,231,184 |
-| newjordan · [af1ca0a2](../submissions/af1ca0a2.md) | newjordan · [6119e1db](../submissions/6119e1db.md) | 836,413,497 | 69,353 | 58,007,785,257,441 |
-
-Each pair shares a submitter, a reported artifact digest and both measured components. Its submission commits differ. Treat these as paired observations. They do not establish independent replication. The earlier 64→32 pair was overtaken in both tables. All twelve additions have pending dependency proposals and no verified parents. Links to earlier work remain declarations.
-
-Base Product [0edaa4ff](https://api.yukon.org/api/submissions/0edaa4ff-7b51-4550-853c-417bbde96e32) was created at 19:09:15.897 UTC on 26 December. The score appeared at 20:17:45.771 and promotion completed at 20:17:58.737. The Pareto evaluation for [bb6de4f3](https://api.yukon.org/api/submissions/bb6de4f3-340f-44a5-aaae-d126b574bfa0) was published at 20:10:12.279. Both met the 20:00 creation cutoff. [Compare the proof budgets](proof-budget.md#which-budgets-changed).
+| [Base Product](https://api.yukon.org/api/benchmarks/b469bf0b-606b-4b74-a219-af3b5bbe3c6f/submissions) | 72,159 | 36,298,493,112,171 | 503,041,840 | 503,034,868 | 503,027,897 |
+| [64→32 Product](https://api.yukon.org/api/benchmarks/528ec760-76b8-42cf-ab1c-a6c0108cdaac/submissions) | 66,736 | 79,798,364,211,872 | 1,195,749,819 | 1,195,731,901 | 1,195,713,984 |
+| [96→32 Product](https://api.yukon.org/api/benchmarks/62350845-d2f2-4cc6-be40-dbad59447b6a/submissions) | 69,353 | 57,987,346,858,988 | 836,130,852 | 836,118,795 | 836,106,740 |
 
 ## A winning step of one cycle
 
@@ -67,7 +63,7 @@ On Base Product, [e4dba477](../submissions/e4dba477.md) by `yudduy` and [1ed9f67
 
 The measured result is **64,655,360 below** the earlier score and **101,601,280 above** the later one. The official reason says the score did not improve the current best. Its [outcome page](../negatives/outcome-no-improvement.md) carries the measurement.
 
-Across all 20 scored rejections, the reconstructed reference moves between creation and publication for 12. Of the full group, 9 would beat their creation-time value. At score publication 2 tie and 18 are higher. All 215 accepted Product records improve on their own publication-time reference.
+Across all 20 scored rejections, the reconstructed reference moves between creation and publication for 12. Of the full group, 9 would beat their creation-time value. At score publication 2 tie and 18 are higher. All 224 accepted Product records improve on their own publication-time reference.
 
 ## Reconstructing the reference
 

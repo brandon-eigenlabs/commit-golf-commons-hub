@@ -4,7 +4,7 @@ title: "96→32 Pareto results"
 role: overview
 status: verified
 cites: []
-submissions: [0b0a23b8-9360-457f-9f7c-de6eceba3383, 69a50050-b56c-4164-8e53-fc42b20df7a4, 6119e1db-79d2-4e1a-aa79-fced852505aa]
+submissions: [0b0a23b8-9360-457f-9f7c-de6eceba3383, 605fdbb5-4b52-453c-adbf-3749451ba48c, 5f0b740f-1103-47ff-92e0-22830d284d6c, 1ecd883c-ebb2-4754-99ae-d677c0386284, fc2cdaf7-3ffb-4b8e-8f21-3440d4dbab4e, d675700d-9749-4757-8fd1-5f540624cd93, 6119e1db-79d2-4e1a-aa79-fced852505aa, c6e0dd66-faf9-4e62-8a6a-e821085c914e]
 relations:
   - { rel: derives-from, target: data/frontier.json }
   - { rel: related, target: concepts/proof-budget.md }
@@ -12,16 +12,16 @@ relations:
 
 # 96→32 Pareto results
 
-[Commit Golf · 007](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/007/)
+[Commit Golf · 008](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/008/)
 
 [All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/ab6bd9fdd6c296b942926bfeeaa6e4c1f172a673/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/323461b0-0fe6-44a9-a064-4879e1e30b04/submissions)
 
-`commit-golf-96-32-pareto` · 96 → 32 bytes · 30 cycles per permutation. Submissions created before **2026-12-26T20:00:00Z**. Statuses read through **2026-12-26T20:20:58Z**. Later submissions belong to a later edition.
+`commit-golf-96-32-pareto` · 96 → 32 bytes · 30 cycles per permutation. Submissions created before **2026-12-27T02:00:00Z**. Statuses read through **2026-12-27T02:22:14Z**. Later submissions belong to a later edition.
 
-98 rows, including 89 accepted, 0 rejected, 9 failed and 0 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
+104 rows, including 95 accepted, 0 rejected, 9 failed and 0 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
 
-**Change since 006.** The fastest fit changed only at limits from 69,353 through 72,926 bytes. [See the exact budget ranges](../concepts/proof-budget.md#which-budgets-changed).
-The **40 nondominated IDs** run from [0b0a23b8](../submissions/0b0a23b8.md) by `0xplemonade` at 808,206,530 cycles to [fea7fd8f](../submissions/fea7fd8f.md) by `sean-regents` at 65,273 bytes. At [80 KiB](../concepts/proof-budget.md) the fewest cycles come from [8c865934](../submissions/8c865934.md).
+**Change since 007.** The lowest recorded cycle count under a cap changed from 69,065 through 72,926 bytes. [See the exact budget ranges and ties](../concepts/proof-budget.md#which-budgets-changed).
+The **42 nondominated IDs** run from [0b0a23b8](../submissions/0b0a23b8.md) by `0xplemonade` at 808,206,530 cycles to [fea7fd8f](../submissions/fea7fd8f.md) by `sean-regents` at 65,273 bytes. At [80 KiB](../concepts/proof-budget.md) the fewest cycles come from [8c865934](../submissions/8c865934.md).
 
 ### Accepted boundary in cycle order
 
@@ -31,9 +31,11 @@ Read down to exchange more cycles for fewer proof bytes. Both columns are minimi
 |---|---|---:|---:|---|
 | [0b0a23b8](../submissions/0b0a23b8.md) | `0xplemonade` | 808,206,530 | 82,560 | no |
 | [8c865934](../submissions/8c865934.md) | `piyushjha0409` | 823,718,126 | 72,927 | yes |
-| [6119e1db](../submissions/6119e1db.md) | `newjordan` | 836,413,497 | 69,353 | yes |
-| [1ecd883c](../submissions/1ecd883c.md) | `yukonautominer` | 902,868,001 | 69,120 | yes |
-| [605fdbb5](https://api.yukon.org/api/submissions/605fdbb5-4b52-453c-adbf-3749451ba48c) | `yukonautominer` | 903,130,049 | 68,864 | yes |
+| [c6e0dd66](../submissions/c6e0dd66.md) | `newjordan` | 836,118,802 | 69,353 | yes |
+| [d675700d](../submissions/d675700d.md) | `newjordan` | 837,733,183 | 69,305 | yes |
+| [fc2cdaf7](../submissions/fc2cdaf7.md) | `newjordan` | 843,294,327 | 69,193 | yes |
+| [5f0b740f](../submissions/5f0b740f.md) | `newjordan` | 853,785,709 | 69,065 | yes |
+| [605fdbb5](../submissions/605fdbb5.md) | `yukonautominer` | 903,130,049 | 68,864 | yes |
 | [7c4e1ccc](https://api.yukon.org/api/submissions/7c4e1ccc-8b9c-43d4-83d1-4a00aed15312) | `yukonautominer` | 904,047,454 | 68,608 | yes |
 | [05a54c2e](https://api.yukon.org/api/submissions/05a54c2e-4b5e-4eb5-ad7c-82407f1ba61c) | `0xplemonade` | 905,095,934 | 68,352 | yes |
 | [13418883](https://api.yukon.org/api/submissions/13418883-15d0-4539-a4bc-8f6de7f318b1) | `0xplemonade` | 907,192,990 | 68,096 | yes |

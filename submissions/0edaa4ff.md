@@ -15,9 +15,9 @@ relations:
 
 # Base Product · 0edaa4ff
 
-[Commit Golf · 007](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/007/)
+[Commit Golf · 008](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/008/)
 
-**Lowest published Product score in this cohort · Promoted Product result in the 007 comparison**
+**Earlier comparison retained from 007 · Reference for a Product improvement in 008**
 
 | Field | Public evidence |
 |---|---|
@@ -29,7 +29,7 @@ relations:
 | Promotion | promoted |
 | Created | 2026-12-26T19:09:15.897Z |
 | Published measurement | 2026-12-26T20:17:45.771Z |
-| Promotion completed | 2026-12-26T20:17:58.737Z |
+| Promotion attempt ended | 2026-12-26T20:17:58.737Z |
 | Submitted commit | [88277d0b3a](https://github.com/Layr-Labs/commit.golf/commit/88277d0b3ab902bd76d8f157a1585329a38dcc07) |
 | Evaluated commit | unavailable |
 | Promoted revision | [8473a5fd1f](https://github.com/Layr-Labs/commit.golf/commit/8473a5fd1f12980368db361e247d18df61a83bda) |
@@ -45,7 +45,7 @@ The last lower-is-better reference before publication was [718261f2](https://api
 
 The complete Git trees differ at 40 paths, all outside `submission`. Affected top-level directories include `submission-commit-golf-64-32-product`, `submission-commit-golf-96-32-product`. The editable directory resolves to tree `9731eab44efc0f7478ae03567a873a2dac9a2ff5` in both revisions. Yukon supplies no evaluated commit field value here. The commit in the metric record matches the submitted revision.
 
-[How the reference was chosen](../concepts/score-history.md) [Check the four promotions and their paired Pareto results](../concepts/score-history.md#four-product-promotions).
+[How the reference was chosen](../concepts/score-history.md) [Compare the nine score changes and eight promotions](../concepts/score-history.md#nine-product-steps).
 
 ## Trace the comparison
 

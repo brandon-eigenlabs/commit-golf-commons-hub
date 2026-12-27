@@ -15,9 +15,9 @@ relations:
 
 # 96→32 Product · af1ca0a2
 
-[Commit Golf · 007](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/007/)
+[Commit Golf · 008](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/008/)
 
-**Lowest published Product score in this cohort · Promoted Product result in the 007 comparison**
+**Earlier comparison retained from 007 · Reference for a Product improvement in 008**
 
 | Field | Public evidence |
 |---|---|
@@ -29,7 +29,7 @@ relations:
 | Promotion | promoted |
 | Created | 2026-12-26T19:03:56.326Z |
 | Published measurement | 2026-12-26T19:36:08.046Z |
-| Promotion completed | 2026-12-26T19:36:14.788Z |
+| Promotion attempt ended | 2026-12-26T19:36:14.788Z |
 | Submitted commit | [9060b6997b](https://github.com/Layr-Labs/commit.golf/commit/9060b6997b50a3645b9a9a7a14cc1bdce453b071) |
 | Evaluated commit | unavailable |
 | Promoted revision | [9060b6997b](https://github.com/Layr-Labs/commit.golf/commit/9060b6997b50a3645b9a9a7a14cc1bdce453b071) |
@@ -45,7 +45,7 @@ The last lower-is-better reference before publication was [5b2399f1](https://api
 
 The submitted and promoted revision IDs match. Yukon supplies no evaluated commit field value here. The commit in the metric record matches the submitted revision.
 
-[How the reference was chosen](../concepts/score-history.md) [Check the four promotions and their paired Pareto results](../concepts/score-history.md#four-product-promotions).
+[How the reference was chosen](../concepts/score-history.md) [Compare the nine score changes and eight promotions](../concepts/score-history.md#nine-product-steps).
 
 ## Trace the comparison
 
