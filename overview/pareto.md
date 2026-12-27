@@ -4,7 +4,7 @@ title: "Base Pareto results"
 role: overview
 status: verified
 cites: []
-submissions: [0bd01f9a-e0c4-4c37-b37d-7f3512f9d865, 980a684d-4747-4ead-84ce-6d9b5e00cc92, 9e9704ee-8bb8-4344-b0ca-6dfe1be5c382, 3dcb2e50-7873-4a72-964a-505cbf7d1ea2, 538580d0-2640-49c6-a771-866357a23312, 306d9934-0bde-4a74-851b-120f3da518c0, bb6de4f3-340f-44a5-aaae-d126b574bfa0, 86f3faa5-83a5-4c2d-a863-1de466a23f6c]
+submissions: [0bd01f9a-e0c4-4c37-b37d-7f3512f9d865]
 relations:
   - { rel: derives-from, target: data/frontier.json }
   - { rel: related, target: concepts/proof-budget.md }
@@ -12,15 +12,15 @@ relations:
 
 # Base Pareto results
 
-[Commit Golf · 008](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/008/)
+[Commit Golf · 009](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/009/)
 
 [All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/0585bfb7ab74cad0be5d213dcdb20b433dffebb2/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/64c0960b-a466-4bde-99d1-d084728fb2da/submissions)
 
-`pareto` · 64 → 32 bytes · 8 cycles per permutation. Submissions created before **2026-12-27T02:00:00Z**. Statuses read through **2026-12-27T02:22:14Z**. Later submissions belong to a later edition.
+`pareto` · 64 → 32 bytes · 8 cycles per permutation. Submissions created before **2026-12-27T08:00:00Z**. Statuses read through **2026-12-27T08:20:44Z**. Later submissions belong to a later edition.
 
-467 rows, including 441 accepted, 0 rejected, 23 failed and 3 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
+468 rows, including 441 accepted, 0 rejected, 23 failed and 4 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
 
-**Change since 007.** The minimum fell by six bytes. Limits from 71,903 through 76,799 also have faster choices. [See the exact budget ranges and ties](../concepts/proof-budget.md#which-budgets-changed).
+**Change since 008.** One more submission was cancelled without a score. No fastest fit changed. [See the exact budget ranges and ties](../concepts/proof-budget.md#which-budgets-changed).
 The **34 nondominated IDs** run from [0bd01f9a](../submissions/0bd01f9a.md) by `yukonautominer` at 464,736,910 cycles to [980a684d](../submissions/980a684d.md) by `Baker272` at 65,267 bytes. At [80 KiB](../concepts/proof-budget.md) the fewest cycles come from [c11398f2](../submissions/c11398f2.md).
 
 ### Accepted boundary in cycle order

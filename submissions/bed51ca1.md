@@ -14,9 +14,9 @@ relations:
 
 # 64→32 Pareto · bed51ca1
 
-[Commit Golf · 008](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/008/)
+[Commit Golf · 009](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/009/)
 
-**Fastest fit from 66,176 through 66,559 bytes in 003 · Fastest in 007 at 66,288–66,383 bytes · Fastest in 007 at 66,384–66,479 bytes · Fastest in 007 at 66,480–66,559 bytes**
+**Fastest fit from 66,176 through 66,559 bytes in 003**
 
 | Field | Public evidence |
 |---|---|
@@ -42,7 +42,7 @@ Commitment 1,237,779,893 plus opening 138,675 gives **1,237,918,568 cycles**. Th
 
 No accepted pair in this track dominates this one. No other ID has this pair. Submitted, evaluated and metric commit IDs match. The benchmark’s evaluation source is a separate reference.
 
-[Compare under a byte limit](../concepts/proof-budget.md) [Compare 007 and 008 under byte limits](../concepts/proof-budget.md#which-budgets-changed).
+[Compare under a byte limit](../concepts/proof-budget.md)
 
 ## Trace the comparison
 

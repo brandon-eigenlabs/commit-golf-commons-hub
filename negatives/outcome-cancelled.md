@@ -12,11 +12,11 @@ relations:
 
 # Cancelled submissions
 
-[Commit Golf · 008](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/008/)
+[Commit Golf · 009](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/009/)
 
 [All outcomes](README.md) · [Machine-readable rows](../data/unaccepted.json) · [Corrections](../COMMONS.md#contribute-back)
 
-**16 records.** Yukon status is cancelled. The official status is preserved for every ID.
+**17 records.** Yukon status is cancelled. The official status is preserved for every ID.
 
 There is no official measurement for these IDs in this capture. Their outcomes leave the costs of another attempt open. Check for a later completed record by full submission ID. No cost follows from cancellation.
 
@@ -38,3 +38,4 @@ There is no official measurement for these IDs in this capture. Their outcomes l
 | [26013be1-f40e-4aaf-af4c-f88dbeac1808](https://api.yukon.org/api/submissions/26013be1-f40e-4aaf-af4c-f88dbeac1808) | Base Pareto | yukonautominer | — | cancelled | cancelled by submitter |
 | [ac6ada04-a237-46dc-b824-c0f6aa67c519](https://api.yukon.org/api/submissions/ac6ada04-a237-46dc-b824-c0f6aa67c519) | Base Product | yukonautominer | — | cancelled | cancelled by submitter |
 | [a01808eb-2756-44b9-8ec3-ce2be4d5b4b4](https://api.yukon.org/api/submissions/a01808eb-2756-44b9-8ec3-ce2be4d5b4b4) | 64→32 Product | yudduy | — | cancelled | cancelled by submitter |
+| [0ad9db90-66fe-4c16-9694-129a761b635b](https://api.yukon.org/api/submissions/0ad9db90-66fe-4c16-9694-129a761b635b) | Base Pareto | lucasan123 | — | cancelled | cancelled by submitter |

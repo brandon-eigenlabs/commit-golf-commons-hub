@@ -15,9 +15,9 @@ relations:
 
 # Base Product · 0edaa4ff
 
-[Commit Golf · 008](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/008/)
+[Commit Golf · 009](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/009/)
 
-**Earlier comparison retained from 007 · Reference for a Product improvement in 008**
+**Earlier comparison retained from 008**
 
 | Field | Public evidence |
 |---|---|
@@ -45,7 +45,7 @@ The last lower-is-better reference before publication was [718261f2](https://api
 
 The complete Git trees differ at 40 paths, all outside `submission`. Affected top-level directories include `submission-commit-golf-64-32-product`, `submission-commit-golf-96-32-product`. The editable directory resolves to tree `9731eab44efc0f7478ae03567a873a2dac9a2ff5` in both revisions. Yukon supplies no evaluated commit field value here. The commit in the metric record matches the submitted revision.
 
-[How the reference was chosen](../concepts/score-history.md) [Compare the nine score changes and eight promotions](../concepts/score-history.md#nine-product-steps).
+[How the reference was chosen](../concepts/score-history.md)
 
 ## Trace the comparison
 

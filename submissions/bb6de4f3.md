@@ -14,9 +14,9 @@ relations:
 
 # Base Pareto · bb6de4f3
 
-[Commit Golf · 008](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/008/)
+[Commit Golf · 009](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/009/)
 
-**Earlier comparison retained from 007 · Fastest in 007 at 72,159–76,799 bytes**
+**Earlier comparison retained from 008**
 
 | Field | Public evidence |
 |---|---|
@@ -42,7 +42,7 @@ Commitment 502,898,817 plus opening 144,879 gives **503,043,696 cycles**. The pr
 
 2 accepted pairs dominate this one, including [2ed8b13f](https://api.yukon.org/api/submissions/2ed8b13f-9fca-4eda-b90b-45ac37537545). No other ID has this pair. Submitted, evaluated and metric commit IDs match. The benchmark’s evaluation source is a separate reference.
 
-[Compare under a byte limit](../concepts/proof-budget.md) [Compare 007 and 008 under byte limits](../concepts/proof-budget.md#which-budgets-changed).
+[Compare under a byte limit](../concepts/proof-budget.md)
 
 ## Trace the comparison
 

@@ -1,7 +1,7 @@
 {
   "schema": "yukon-commons-submission-credits/1",
   "challenge": "eigenlabs/commit-golf",
-  "captured_at": "2026-12-27T02:22:14.721079Z",
+  "captured_at": "2026-12-27T08:20:44.288758Z",
   "licence": "CC0-1.0",
   "rights_notice": "CC0 1.0 covers the Hub\u2019s normalized data. Code, notes, workflow logs, separate contributions and papers retain their authors\u2019 terms.",
   "source": "Public Yukon submission listing, solverUsername and coauthors, joined by submission ID",
@@ -88,6 +88,7 @@
     {"submission_id": "98828bbe-fbb2-490a-959b-f947ad3df47f", "status": "failed", "submitted_by": "TheBarLab", "coauthors": []},
     {"submission_id": "e9797f0e-50d6-4896-bccf-9d12b0628763", "status": "failed", "submitted_by": "yukonautominer", "coauthors": []},
     {"submission_id": "ac6ada04-a237-46dc-b824-c0f6aa67c519", "status": "cancelled", "submitted_by": "yukonautominer", "coauthors": []},
-    {"submission_id": "a01808eb-2756-44b9-8ec3-ce2be4d5b4b4", "status": "cancelled", "submitted_by": "yudduy", "coauthors": []}
+    {"submission_id": "a01808eb-2756-44b9-8ec3-ce2be4d5b4b4", "status": "cancelled", "submitted_by": "yudduy", "coauthors": []},
+    {"submission_id": "0ad9db90-66fe-4c16-9694-129a761b635b", "status": "cancelled", "submitted_by": "lucasan123", "coauthors": []}
   ]
 }

@@ -2,9 +2,9 @@
 
 [Home](../README.md) · [Evidence and coverage](../COMMONS.md) · [Contribute back](../COMMONS.md#contribute-back)
 
-Submissions created before **2026-12-27T02:00:00Z**. Statuses read through **2026-12-27T02:22:14Z**. Later submissions belong to a later edition.
+Submissions created before **2026-12-27T08:00:00Z**. Statuses read through **2026-12-27T08:20:44Z**. Later submissions belong to a later edition.
 
-**83 outside the accepted set.** 24 rejected, 43 failed and 16 cancelled. No row is pending in this cohort. Of the 83 unaccepted submissions, 20 have an official measurement. The other 63 have none.
+**84 outside the accepted set.** 24 rejected, 43 failed and 17 cancelled. No row is pending in this cohort. Of the 84 unaccepted submissions, 20 have an official measurement. The other 64 have none.
 
 **A result can improve on an earlier score and still lose.** Of 20 measured rejections, 9 beat the reconstructed Product reference at creation. By score publication, 2 tied the reference and 18 were worse across the entire measured group. Inspect [the timeline](../concepts/score-history.md) before treating the first comparison as decisive. These rows remain outside accepted standings.
 
@@ -12,7 +12,7 @@ Submissions created before **2026-12-27T02:00:00Z**. Statuses read through **202
 
 | Evidence | Status | Scope |
 |---|---|---|
-| [Cancelled submissions](../negatives/outcome-cancelled.md) | `unaccepted-lead` | 16 rows |
+| [Cancelled submissions](../negatives/outcome-cancelled.md) | `unaccepted-lead` | 17 rows |
 | [The benchmark step failed](../negatives/outcome-failed-benchmark.md) | `unaccepted-lead` | 17 rows |
 | [Verifier setup failed](../negatives/outcome-failed-setup.md) | `unaccepted-lead` | 7 rows |
 | [The verifier VM did not start successfully](../negatives/outcome-failed-startup.md) | `unaccepted-lead` | 10 rows |
