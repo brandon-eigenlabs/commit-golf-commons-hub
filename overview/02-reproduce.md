@@ -13,9 +13,9 @@ relations:
 
 # Reproduce the tables offline
 
-[Commit Golf · 011](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/011/)
+[Commit Golf · 012](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/012/)
 
-Start at the root of the verified [wiki-011](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/tree/wiki-011) tree. Save the following example outside the tree and run it from that root with Python 3.11 or newer. It reads [one local data file](../data/records.json) and uses integer arithmetic.
+Start at the root of the verified [wiki-012](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/tree/wiki-012) tree. Save the following example outside the tree and run it from that root with Python 3.11 or newer. It reads [one local data file](../data/records.json) and uses integer arithmetic.
 
 ```python
 import json
@@ -76,13 +76,13 @@ for track, rules in data["track_contracts"].items():
 ## Expected output
 
 ```text
-Outcomes [('accepted', 850), ('cancelled', 17), ('failed', 43), ('rejected', 24)]
-product 102 36298493112171 14
-pareto 441 34 492436919 ['c11398f2']
-commit-golf-64-32-product 58 79798338585248 3
-commit-golf-64-32-pareto 83 10 1184658798 ['cf889e24']
-commit-golf-96-32-product 69 57987323417674 3
-commit-golf-96-32-pareto 97 24 823718126 ['8c865934']
+Outcomes [('accepted', 893), ('cancelled', 17), ('failed', 51), ('rejected', 24)]
+product 105 36297394274919 14
+pareto 445 34 492436919 ['c11398f2']
+commit-golf-64-32-product 63 79798200174784 3
+commit-golf-64-32-pareto 94 10 1184613748 ['f975c880']
+commit-golf-96-32-product 80 57985999954375 3
+commit-golf-96-32-pareto 106 24 823718126 ['8c865934']
 ```
 
 Product output shows accepted count, final score and measured rejection count. Pareto output shows accepted count, nondominated IDs, fewest cycles under the 81,920-byte limit and the matching prefixes. Use full IDs from the data for joins. The prefixes are unique within this edition.

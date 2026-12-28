@@ -4,7 +4,7 @@ title: "64→32 Product results"
 role: overview
 status: verified
 cites: []
-submissions: [eb0fe350-b8ee-48a5-bb3f-436dde69ddb4, b04261e7-73fc-4405-a9ab-986fea4654fd]
+submissions: [9c1109cf-a9eb-4b50-aef9-2144d39615b7, 69d4032c-2b41-4d70-98c2-7c6020002fae, aec42bb9-b5a5-4c50-8e57-d0e6bdd87eb0, 256c73b2-e560-4655-b905-1807afedbd68, be8ecbe6-1c5d-42e3-a8a1-55b7f4aa2c59, eb0fe350-b8ee-48a5-bb3f-436dde69ddb4]
 relations:
   - { rel: derives-from, target: data/frontier.json }
   - { rel: related, target: concepts/score-history.md }
@@ -12,16 +12,16 @@ relations:
 
 # 64→32 Product results
 
-[Commit Golf · 011](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/011/)
+[Commit Golf · 012](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/012/)
 
-[All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/4921f8fed2c091bb71a80ff829af1e24d5e1392c/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/528ec760-76b8-42cf-ab1c-a6c0108cdaac/submissions)
+[All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/70de6c5ce4f358ad7e5b01c4d25acac4c8094101/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/528ec760-76b8-42cf-ab1c-a6c0108cdaac/submissions)
 
-`commit-golf-64-32-product` · 64 → 32 bytes · 30 cycles per permutation. Submissions created before **2026-12-27T20:00:00Z**. Statuses read through **2026-12-27T20:07:39Z**. Later submissions belong to a later edition.
+`commit-golf-64-32-product` · 64 → 32 bytes · 30 cycles per permutation. Submissions created before **2026-12-28T21:05:19Z**. Statuses read through **2026-12-28T21:11:34Z**. Later submissions belong to a later edition.
 
-67 rows, including 58 accepted, 4 rejected, 4 failed and 1 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
+72 rows, including 63 accepted, 4 rejected, 4 failed and 1 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
 
-**Since 010.** The 66,736-byte record fell by 384 opening cycles. [Check the strict cycle limits](../concepts/score-history.md#strict-limits-at-the-new-records).
-**[eb0fe350](../submissions/eb0fe350.md) by `mickeyjoes`** has the lowest accepted Product score, **79,798,338,585,248 cycle-bytes**. Relative to the recorded baseline of 405,449,900,236,800, this is a 80.32% reduction. The smallest accepted decrease was 134,976 cycle-bytes.
+**Since 011.** Five promotions cut 2,074 cycles at 66,736 bytes. The Pareto choice at that size still costs 919 more. [Check the strict cycle limits](../concepts/score-history.md#strict-limits-at-the-new-records).
+**[9c1109cf](../submissions/9c1109cf.md) by `Baker272`** has the lowest accepted Product score, **79,798,200,174,784 cycle-bytes**. Relative to the recorded baseline of 405,449,900,236,800, this is a 80.32% reduction. The smallest accepted decrease was 134,976 cycle-bytes.
 
 ### Accepted steps in score publication order
 
@@ -87,3 +87,8 @@ Start with the baseline and read down. The decrease column subtracts the new sco
 | 2026-12-26T22:40:23.732Z | [6ddee385](../submissions/6ddee385.md) | `newjordan` | 1,195,733,054 | 66,736 | 79,798,441,091,744 | 1,383,837,696 | promoted |
 | 2026-12-27T00:39:30.445Z | [b04261e7](../submissions/b04261e7.md) | `newjordan` | 1,195,731,902 | 66,736 | 79,798,364,211,872 | 76,879,872 | promoted |
 | 2026-12-27T17:40:57.010Z | [eb0fe350](../submissions/eb0fe350.md) | `mickeyjoes` | 1,195,731,518 | 66,736 | 79,798,338,585,248 | 25,626,624 | promoted |
+| 2026-12-27T23:10:43.158Z | [69d4032c](../submissions/69d4032c.md) | `newjordan` | 1,195,731,134 | 66,736 | 79,798,312,958,624 | 25,626,624 | promoted |
+| 2026-12-28T06:00:28.703Z | [aec42bb9](../submissions/aec42bb9.md) | `Baker272` | 1,195,730,747 | 66,736 | 79,798,287,131,792 | 25,826,832 | promoted |
+| 2026-12-28T06:36:14.599Z | [256c73b2](../submissions/256c73b2.md) | `Baker272` | 1,195,730,363 | 66,736 | 79,798,261,505,168 | 25,626,624 | promoted |
+| 2026-12-28T07:13:40.448Z | [be8ecbe6](../submissions/be8ecbe6.md) | `Baker272` | 1,195,730,340 | 66,736 | 79,798,259,970,240 | 1,534,928 | promoted |
+| 2026-12-28T07:49:38.587Z | [9c1109cf](../submissions/9c1109cf.md) | `Baker272` | 1,195,729,444 | 66,736 | 79,798,200,174,784 | 59,795,456 | promoted |

@@ -4,7 +4,7 @@ title: "96→32 Product results"
 role: overview
 status: verified
 cites: []
-submissions: [43419ae3-86b6-49a8-a0da-61308e2885e3, 1950d963-9eac-410e-9261-de9c4618e901]
+submissions: [2b262138-372e-4b0a-b505-f80019116911, c4ce7f74-b053-4aab-96c4-3a8c2a2ea40e, c7b43b12-1be7-48cd-b4cb-86911e4bf95b, 54fce05e-96ec-4c4e-97ea-4963982be452, e53b2f33-e28d-4923-a215-ffd04a23c696, 184d1237-3bcc-451a-a196-ceb965e771d4, f59a1ebd-b923-47c6-8120-730256339425, 6d21d013-129c-4ac7-a842-af964cf1e145, 601b5f9c-e643-4502-bfc3-42beb327a020, ba4f80bb-4efd-466f-a480-7eaddbaef9d4, ecb8f16f-b4f8-4a64-90d6-86e241bd61e7, 43419ae3-86b6-49a8-a0da-61308e2885e3]
 relations:
   - { rel: derives-from, target: data/frontier.json }
   - { rel: related, target: concepts/score-history.md }
@@ -12,16 +12,16 @@ relations:
 
 # 96→32 Product results
 
-[Commit Golf · 011](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/011/)
+[Commit Golf · 012](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/012/)
 
-[All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/4921f8fed2c091bb71a80ff829af1e24d5e1392c/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/62350845-d2f2-4cc6-be40-dbad59447b6a/submissions)
+[All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/70de6c5ce4f358ad7e5b01c4d25acac4c8094101/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/62350845-d2f2-4cc6-be40-dbad59447b6a/submissions)
 
-`commit-golf-96-32-product` · 96 → 32 bytes · 30 cycles per permutation. Submissions created before **2026-12-27T20:00:00Z**. Statuses read through **2026-12-27T20:07:39Z**. Later submissions belong to a later edition.
+`commit-golf-96-32-product` · 96 → 32 bytes · 30 cycles per permutation. Submissions created before **2026-12-28T21:05:19Z**. Statuses read through **2026-12-28T21:11:34Z**. Later submissions belong to a later edition.
 
-74 rows, including 69 accepted, 4 rejected, 1 failed and 0 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
+87 rows, including 80 accepted, 4 rejected, 3 failed and 0 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
 
-**Since 010.** At 69,353 bytes the next promotion saved three commitment cycles. [Check the strict cycle limits](../concepts/score-history.md#strict-limits-at-the-new-records).
-**[43419ae3](../submissions/43419ae3.md) by `pepedesigner`** has the lowest accepted Product score, **57,987,323,417,674 cycle-bytes**. Relative to the recorded baseline of 652,840,014,848,000, this is a 91.12% reduction. The smallest accepted decrease was 69,353 cycle-bytes.
+**Since 011.** Eleven promotions saved 19,083 cycles at 69,353 bytes. One filing beat a reference that changed while it waited. [Check the strict cycle limits](../concepts/score-history.md#strict-limits-at-the-new-records).
+**[2b262138](../submissions/2b262138.md) by `GumbiiDigital`** has the lowest accepted Product score, **57,985,999,954,375 cycle-bytes**. Relative to the recorded baseline of 652,840,014,848,000, this is a 91.12% reduction. The smallest accepted decrease was 69,353 cycle-bytes.
 
 ### Accepted steps in score publication order
 
@@ -98,3 +98,14 @@ Start with the baseline and read down. The decrease column subtracts the new sco
 | 2026-12-27T05:45:33.070Z | [22eaf096](../submissions/22eaf096.md) | `Baker272` | 836,118,462 | 69,353 | 57,987,323,695,086 | 901,589 | promoted |
 | 2026-12-27T12:25:55.621Z | [1950d963](../submissions/1950d963.md) | `pepedesigner` | 836,118,461 | 69,353 | 57,987,323,625,733 | 69,353 | promoted |
 | 2026-12-27T19:11:23.366Z | [43419ae3](../submissions/43419ae3.md) | `pepedesigner` | 836,118,458 | 69,353 | 57,987,323,417,674 | 208,059 | promoted |
+| 2026-12-28T02:26:12.577Z | [c4ce7f74](../submissions/c4ce7f74.md) | `Baker272` | 836,117,069 | 69,353 | 57,987,227,086,357 | 96,331,317 | promoted |
+| 2026-12-28T03:48:10.005Z | [c7b43b12](../submissions/c7b43b12.md) | `Baker272` | 836,115,794 | 69,353 | 57,987,138,661,282 | 88,425,075 | promoted |
+| 2026-12-28T05:21:11.190Z | [54fce05e](../submissions/54fce05e.md) | `GumbiiDigital` | 836,115,734 | 69,353 | 57,987,134,500,102 | 4,161,180 | promoted |
+| 2026-12-28T05:37:39.361Z | [e53b2f33](../submissions/e53b2f33.md) | `Baker272` | 836,114,764 | 69,353 | 57,987,067,227,692 | 67,272,410 | promoted |
+| 2026-12-28T06:15:00.785Z | [184d1237](../submissions/184d1237.md) | `Baker272` | 836,114,573 | 69,353 | 57,987,053,981,269 | 13,246,423 | promoted |
+| 2026-12-28T07:13:06.590Z | [f59a1ebd](../submissions/f59a1ebd.md) | `Baker272` | 836,113,713 | 69,353 | 57,986,994,337,689 | 59,643,580 | promoted |
+| 2026-12-28T07:50:17.895Z | [6d21d013](../submissions/6d21d013.md) | `Baker272` | 836,099,848 | 69,353 | 57,986,032,758,344 | 961,579,345 | promoted |
+| 2026-12-28T08:37:13.740Z | [601b5f9c](../submissions/601b5f9c.md) | `GumbiiDigital` | 836,099,763 | 69,353 | 57,986,026,863,339 | 5,895,005 | promoted |
+| 2026-12-28T16:36:58.477Z | [ba4f80bb](../submissions/ba4f80bb.md) | `SATOReth` | 836,099,757 | 69,353 | 57,986,026,447,221 | 416,118 | promoted |
+| 2026-12-28T18:41:36.798Z | [ecb8f16f](../submissions/ecb8f16f.md) | `GumbiiDigital` | 836,099,631 | 69,353 | 57,986,017,708,743 | 8,738,478 | promoted |
+| 2026-12-28T20:17:34.998Z | [2b262138](../submissions/2b262138.md) | `GumbiiDigital` | 836,099,375 | 69,353 | 57,985,999,954,375 | 17,754,368 | promoted |

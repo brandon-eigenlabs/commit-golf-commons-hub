@@ -2,14 +2,14 @@
   "schema": "commit-golf-comparisons/1",
   "challenge": "eigenlabs/commit-golf",
   "licence": "CC0-1.0",
-  "captured_at": "2026-12-27T20:07:39.746747Z",
-  "created_before": "2026-12-27T20:00:00Z",
+  "captured_at": "2026-12-28T21:11:34.351499Z",
+  "created_before": "2026-12-28T21:05:19Z",
   "tracks": {
     "product": {
-      "accepted": 102,
+      "accepted": 105,
       "mode": "scalar",
       "selected": [
-        "452095ec-df52-4465-a709-873c34fa7dbb"
+        "94c3aad6-9c34-4e14-a8bd-af382f426080"
       ],
       "scored_history": [
         "c283c35a-98fc-4898-a64d-f586abfcee44",
@@ -127,23 +127,26 @@
         "718261f2-ec44-4c27-b854-6b7489393f91",
         "0edaa4ff-7b51-4550-853c-417bbde96e32",
         "d5a586e3-e420-43d9-9166-ee730ff3fae4",
-        "452095ec-df52-4465-a709-873c34fa7dbb"
+        "452095ec-df52-4465-a709-873c34fa7dbb",
+        "4e9c1170-1d16-48c1-9679-f306536fdd9c",
+        "c4400d18-88de-458e-a055-edf176c67424",
+        "94c3aad6-9c34-4e14-a8bd-af382f426080"
       ],
       "fastest_at_81920": null
     },
     "pareto": {
-      "accepted": 441,
+      "accepted": 445,
       "mode": "pareto",
       "selected": [
-        "0bd01f9a-e0c4-4c37-b37d-7f3512f9d865",
+        "6484af4b-e228-4644-aa7f-08fc70e648c2",
         "d6adfabf-f3bb-4c09-8eb2-1c13cb6f5b21",
         "c11398f2-7943-46ae-b57d-76b98c0983f9",
         "26f4e5a0-2ebf-4e77-a282-035cb611c29c",
         "86f3faa5-83a5-4c2d-a863-1de466a23f6c",
         "538580d0-2640-49c6-a771-866357a23312",
-        "3dcb2e50-7873-4a72-964a-505cbf7d1ea2",
+        "2ea797fe-58df-4074-aeb7-db9b24de5702",
         "02ef31db-fd1c-43bd-aa90-4e372ecc1134",
-        "636a99d5-fea2-43bd-aba8-be04f96ffd1e",
+        "808e69eb-41bc-4dc5-8645-33c41e3a2a2d",
         "61ec1432-f75e-49a4-9e85-bbd9a2142ffc",
         "1dfbd9cb-a3d6-4840-b0c3-134f9de7c438",
         "5f2a5f55-984f-404f-8b9a-3f5bef347c25",
@@ -168,7 +171,7 @@
         "a20f5e85-f903-4f0d-bf34-6358c1cb03a9",
         "098f2d4e-bd64-4e0c-b24f-c38d3e983308",
         "da46883c-9e0c-474e-b44b-8adbb8abf657",
-        "980a684d-4747-4ead-84ce-6d9b5e00cc92"
+        "c7f8991d-e4d9-4ae9-a025-afc5c6476809"
       ],
       "scored_history": null,
       "fastest_at_81920": [
@@ -176,10 +179,10 @@
       ]
     },
     "commit-golf-64-32-product": {
-      "accepted": 58,
+      "accepted": 63,
       "mode": "scalar",
       "selected": [
-        "eb0fe350-b8ee-48a5-bb3f-436dde69ddb4"
+        "9c1109cf-a9eb-4b50-aef9-2144d39615b7"
       ],
       "scored_history": [
         "94cf09fa-fc8d-43a0-a06b-c90cbccf16d6",
@@ -242,35 +245,40 @@
         "bd28c84f-a69a-4adf-80f6-204ab8fdb2c7",
         "6ddee385-9948-463d-b6ae-7402354210d0",
         "b04261e7-73fc-4405-a9ab-986fea4654fd",
-        "eb0fe350-b8ee-48a5-bb3f-436dde69ddb4"
+        "eb0fe350-b8ee-48a5-bb3f-436dde69ddb4",
+        "69d4032c-2b41-4d70-98c2-7c6020002fae",
+        "aec42bb9-b5a5-4c50-8e57-d0e6bdd87eb0",
+        "256c73b2-e560-4655-b905-1807afedbd68",
+        "be8ecbe6-1c5d-42e3-a8a1-55b7f4aa2c59",
+        "9c1109cf-a9eb-4b50-aef9-2144d39615b7"
       ],
       "fastest_at_81920": null
     },
     "commit-golf-64-32-pareto": {
-      "accepted": 83,
+      "accepted": 94,
       "mode": "pareto",
       "selected": [
-        "cf889e24-2279-4bc8-9744-ae52b37f49f5",
-        "fe0f40bb-85aa-42c4-8f63-c9ac78b48308",
-        "84516d27-3ff6-4e4f-9bd7-1d2d0fbd151d",
-        "61bd57ed-910d-436f-adf6-3a6b39111c63",
-        "d2eb2d8e-817c-4f2f-98d9-5217002c8299",
-        "b6a76920-849c-4270-851e-83d859d18797",
-        "bed51ca1-04b2-485a-b89e-ed4a638f8873",
+        "f975c880-f102-46dc-aa12-e1354b1d0b54",
+        "754d973d-274d-48bb-9f7a-eb58bb82244f",
+        "a8cd3a5d-ebc7-4409-b672-01e9e81bbf4a",
+        "cace302d-e895-44bd-b575-01419f326aa4",
+        "25bf89af-d279-46ba-9cef-6778129c7a4f",
+        "825aa6bb-a5e7-4f6d-bbd1-eb5d587c8a05",
+        "addc327d-b587-408f-8b5f-927beae1667a",
         "0d903ae1-f74b-47ea-b0d0-a2649ad94826",
         "eaad44ed-50ba-4efb-ab08-ec28db7093a7",
-        "4a71bd4e-7f16-4fd1-9098-6d5d74120419"
+        "ab88fa91-28c8-4928-b3ee-bd710f9a1a1b"
       ],
       "scored_history": null,
       "fastest_at_81920": [
-        "cf889e24-2279-4bc8-9744-ae52b37f49f5"
+        "f975c880-f102-46dc-aa12-e1354b1d0b54"
       ]
     },
     "commit-golf-96-32-product": {
-      "accepted": 69,
+      "accepted": 80,
       "mode": "scalar",
       "selected": [
-        "43419ae3-86b6-49a8-a0da-61308e2885e3"
+        "2b262138-372e-4b0a-b505-f80019116911"
       ],
       "scored_history": [
         "5bdec54a-8989-4807-9a7d-dd4d0e2c610c",
@@ -344,24 +352,35 @@
         "319d706e-0a07-4ff4-801e-3edffe481798",
         "22eaf096-77ae-4a72-b30e-f7aefbc2bde6",
         "1950d963-9eac-410e-9261-de9c4618e901",
-        "43419ae3-86b6-49a8-a0da-61308e2885e3"
+        "43419ae3-86b6-49a8-a0da-61308e2885e3",
+        "c4ce7f74-b053-4aab-96c4-3a8c2a2ea40e",
+        "c7b43b12-1be7-48cd-b4cb-86911e4bf95b",
+        "54fce05e-96ec-4c4e-97ea-4963982be452",
+        "e53b2f33-e28d-4923-a215-ffd04a23c696",
+        "184d1237-3bcc-451a-a196-ceb965e771d4",
+        "f59a1ebd-b923-47c6-8120-730256339425",
+        "6d21d013-129c-4ac7-a842-af964cf1e145",
+        "601b5f9c-e643-4502-bfc3-42beb327a020",
+        "ba4f80bb-4efd-466f-a480-7eaddbaef9d4",
+        "ecb8f16f-b4f8-4a64-90d6-86e241bd61e7",
+        "2b262138-372e-4b0a-b505-f80019116911"
       ],
       "fastest_at_81920": null
     },
     "commit-golf-96-32-pareto": {
-      "accepted": 97,
+      "accepted": 106,
       "mode": "pareto",
       "selected": [
-        "0b0a23b8-9360-457f-9f7c-de6eceba3383",
+        "876aef01-419d-4bf5-81dc-47c90a227688",
         "8c865934-4145-4c56-9853-d5eb4584ec52",
-        "661b3b0b-057b-470d-95db-76a030d6f7bc",
+        "34308166-7b9c-4101-9698-4fa75c56be05",
         "d675700d-9749-4757-8fd1-5f540624cd93",
         "fc2cdaf7-3ffb-4b8e-8f21-3440d4dbab4e",
         "5f0b740f-1103-47ff-92e0-22830d284d6c",
-        "605fdbb5-4b52-453c-adbf-3749451ba48c",
-        "7c4e1ccc-8b9c-43d4-83d1-4a00aed15312",
-        "05a54c2e-4b5e-4eb5-ad7c-82407f1ba61c",
-        "13418883-15d0-4539-a4bc-8f6de7f318b1",
+        "049d426c-0295-429a-8721-7dc7dfb9b37a",
+        "3f583f37-e0b0-4e72-98d9-893a6cfc868d",
+        "383e7562-55e5-439f-9796-14b6bd05197a",
+        "9105ff55-f135-4d96-aa83-7b90b9cf42b5",
         "658eedd6-182b-4671-b755-be1830238871",
         "6c262563-ab6d-400d-8e5f-bb5a876e07b6",
         "acc11261-9deb-4fc5-a6d7-090f77fd0eb5",
@@ -375,7 +394,7 @@
         "6d616ef5-1f61-42ad-8d68-b3db987eb370",
         "ecc7b746-ad20-4f3b-8cc8-f9df965b19de",
         "2d6ee146-d76c-4079-9e92-e2e568be5947",
-        "fea7fd8f-7c79-422d-9529-d3fb4bbe1b4c"
+        "157869c5-ba43-4483-9810-50d9057cfcaa"
       ],
       "scored_history": null,
       "fastest_at_81920": [
@@ -390,12 +409,14 @@
     {"artifact_digest":"0343398ab1adad8055a575151a911ddc28ae8e782a6514a43fe1ec7224022862","submission_ids":["6c15581d-c616-4a01-8188-a0a595d3c6e9","c28dd9ca-eec2-4c63-a1d2-3fe14c5e5492"],"distinct_cost_pairs":1},
     {"artifact_digest":"03bfeff92ec4ce7cddeeb7339d96a54d43540d09841f74c6f10f0903625e7503","submission_ids":["4f3d2931-cf12-4ad1-9ede-00634455251b","73cf2437-f404-49c7-b959-465719aba02d"],"distinct_cost_pairs":1},
     {"artifact_digest":"04bb44ccfe229d9d6b8f6d3a1127dedababcbf4f4ad7449c6e3fdef9fea6c186","submission_ids":["606a7986-afd0-4f91-84b4-6c11f779c9d1","6c82f78c-64ca-41dc-b953-7551b87f6a38"],"distinct_cost_pairs":1},
+    {"artifact_digest":"07a5c247463e7f12487040895589037c1ca8f9b00cb6c4382d03287435861165","submission_ids":["2b262138-372e-4b0a-b505-f80019116911","34308166-7b9c-4101-9698-4fa75c56be05"],"distinct_cost_pairs":1},
     {"artifact_digest":"0e3946c9f087c284e0cf57df54e91699ff162b3f738e098c2dfbbe2a0bfae2ca","submission_ids":["7347c155-ed06-498b-aa4c-8cb5574a8d0e","74ebddc1-4fdb-4b4f-8ade-20ac376862e8"],"distinct_cost_pairs":1},
     {"artifact_digest":"104fb246415148329db05a3170f30d0f613b3d94dfbb830df2fcd3b08d31d3fc","submission_ids":["567511af-7008-4c4a-b551-be2ea9454b8d","9515730c-77ed-411b-a9a6-d4d814afeb77"],"distinct_cost_pairs":1},
     {"artifact_digest":"111f53a1caa407d2fcdd2bda58ebc22c1bb930f3bda58d9a201b6a1beec5c51f","submission_ids":["027284ca-e522-4559-a4eb-7279374331a3","4b2a09e0-705a-4b2a-a709-7c4db0055740"],"distinct_cost_pairs":1},
     {"artifact_digest":"16fb66fdb7cd9604910ef14e1e1bea135e1627515d43d48a2b2b9d255f1acb11","submission_ids":["98a11d90-2809-490d-9812-0f2f0457da50","a6ec3deb-6f07-4fd9-844c-eefc3b25ec76"],"distinct_cost_pairs":1},
     {"artifact_digest":"1781fd8c129de99627bf34e2c938f3eeacaad6f4535206cc7c30ffbb5fec6c57","submission_ids":["da46883c-9e0c-474e-b44b-8adbb8abf657","eaad44ed-50ba-4efb-ab08-ec28db7093a7"],"distinct_cost_pairs":2},
     {"artifact_digest":"1837249b46c3eb6500ff39b794929140752cac8e87669558bf4acbb0d4df3bcc","submission_ids":["6119e1db-79d2-4e1a-aa79-fced852505aa","af1ca0a2-e72e-4c27-8518-f68966bd3d3c"],"distinct_cost_pairs":1},
+    {"artifact_digest":"1947ccd0aae557a1e6c70ae233e90a7eca60359ae51cb6e7b9a9a06878d29e1b","submission_ids":["30e82d18-9473-45fa-a457-f8d765d219d8","54fce05e-96ec-4c4e-97ea-4963982be452"],"distinct_cost_pairs":1},
     {"artifact_digest":"1d2ef4f19c71ac2cd5cb9c2b663d4d2eea6bd49dde15648d3dd62f72914e7245","submission_ids":["40e6743f-a260-4459-abb7-193f5df93a61","bb61ceef-4009-460f-883c-e42fc1fe6fa1","c283c35a-98fc-4898-a64d-f586abfcee44"],"distinct_cost_pairs":1},
     {"artifact_digest":"1e0d8e92ab8d782b2c9ec0ecf6c6e5f78eda389f4ea094f3e6e1583e2c8db4b1","submission_ids":["03deed64-0ad9-45b1-8fae-c096a1ffedeb","56649284-34be-420b-93c1-e6c7ac3a8a94"],"distinct_cost_pairs":1},
     {"artifact_digest":"1ee3c167ea1349c0ab69ab3b373c8225f38ca4ae70cd58ec23c20ba4db794fa0","submission_ids":["574aef91-1433-4a6b-9b48-07ae24c2a57b","c4598882-fa8a-43ec-9c00-b628b5e8eea8"],"distinct_cost_pairs":1},
@@ -422,6 +443,7 @@
     {"artifact_digest":"37f17a4073f1ebf2181e3df232ac3f6b4bde4dbf57a865fcfbc8cd88a14d96cf","submission_ids":["14bf401c-28b3-46c0-8c12-fa8a69792b44","69a50050-b56c-4164-8e53-fc42b20df7a4"],"distinct_cost_pairs":1},
     {"artifact_digest":"389a1b2ac201f51eefaa3baf2dcdc2bcaee74f6f8ad802925931ff4fba477a9a","submission_ids":["04c14a46-dce9-4b50-ab77-d73af34d7616","fd0e31bc-2185-46fa-83bd-d73583729836"],"distinct_cost_pairs":2},
     {"artifact_digest":"395e9de530c05dac7b33977b61ec836c78b7fc69600dced349e335d4a1ce097f","submission_ids":["1f35a173-e493-4b7e-8959-87dc00270080","9e9704ee-8bb8-4344-b0ca-6dfe1be5c382"],"distinct_cost_pairs":1},
+    {"artifact_digest":"3a408c7127c98443a2c3287fe12e4a513bea31723d9402cccb47c3af2b82f39d","submission_ids":["601b5f9c-e643-4502-bfc3-42beb327a020","b530e4dc-8c4e-4705-aa0e-eda5d1de2b36"],"distinct_cost_pairs":1},
     {"artifact_digest":"3c7a96be3bd0f4cc00f2269b5ed325d7f41c939e45f7667e1e97b9dca4c02dac","submission_ids":["ebd961e9-86be-44e2-a740-d61ed718b572","ff4ece14-0e0f-466b-808e-71708af6d872"],"distinct_cost_pairs":1},
     {"artifact_digest":"3d2a27c971b186a964722c3a3c41f60ea3659839b95a75c6a57285d99a2a3800","submission_ids":["15c2b8f6-d37a-43ca-a6cd-62e7a4f15da8","2843d508-0b79-469b-a584-830459f12891","2e9939e5-492f-415b-b2c1-6c87d959b79a"],"distinct_cost_pairs":1},
     {"artifact_digest":"3df81cfd6c6e4c3e9f984abba350da9123a0948049b8c6222ee8c655f93c165e","submission_ids":["33c05aaf-7d37-494b-a799-b628075c4e67","3433fdc8-7b49-439c-9319-081e7f13d17a"],"distinct_cost_pairs":1},
@@ -464,6 +486,7 @@
     {"artifact_digest":"8236acbfe29dd325258bb3f091b4439baaa4f024221b5520a304347c8021ae8b","submission_ids":["2037d2ea-088c-43a8-93d5-e11ef32928fa","a081ef94-92a4-4c8e-a6f5-0cd15aaef003"],"distinct_cost_pairs":1},
     {"artifact_digest":"84103191b2955cb16a8d79a18c300ac28c96ad58c3ce2cf0987fd18ee4796071","submission_ids":["45a3e161-478d-4916-9b38-f34849a0a318","d117ded3-220e-48a1-beb8-168cbd2040b7"],"distinct_cost_pairs":1},
     {"artifact_digest":"851912aef43c2fd4951b45e4b61f703ee2b84bd049e5d474c5b48f45327f753b","submission_ids":["b2a0e62d-f2ac-48d7-84c9-ebedc8fbc40e","cb6e5f27-4e5b-4ee8-8e70-965a42053be4"],"distinct_cost_pairs":2},
+    {"artifact_digest":"8c4aa59a1d0be19c394a12b763d1b5e407fe2a5cad571c89a5ffc7e8b9f15824","submission_ids":["75481426-0a93-4bf5-aecc-7b35b333ac7b","aec42bb9-b5a5-4c50-8e57-d0e6bdd87eb0"],"distinct_cost_pairs":1},
     {"artifact_digest":"8dfd12d48838f7477d9b3b7cf3b76947f81c0a44e6e687bca5a69726549c7390","submission_ids":["09a38554-3324-4024-b686-a750c3e95313","a6edf5e9-9f60-407c-bd58-fd9d4af168ef"],"distinct_cost_pairs":1},
     {"artifact_digest":"9571aa1887ace0d2e93af3a6711779d7cee84fcb37880e435ae762e10be8232a","submission_ids":["1ed9f67f-3d2d-46f9-a757-06d30455efba","d6135ef6-011c-4b8a-adbd-ba545aeeb1fe"],"distinct_cost_pairs":1},
     {"artifact_digest":"9adbf6af361ebd78e16749ac1c70618340a179ab5f17060e0ba1e9ba7cd49f17","submission_ids":["9aa81c72-61b0-42dd-a536-1740c65a015e","c702df53-bd45-4e1a-839d-ef94e64d8a04","f437e584-e771-4120-a361-fa943ec33a44"],"distinct_cost_pairs":1},
@@ -479,7 +502,7 @@
     {"artifact_digest":"b86e483b39bee30e83bc9e02fdfe9b2c5f60c334a34ebafa57a0182f1e8fcbad","submission_ids":["0211b63c-c16c-47a8-95d7-52ce4364b410","278f21c5-c43e-4340-9ba7-9c0e1125070a"],"distinct_cost_pairs":1},
     {"artifact_digest":"bab3f0231b073c012ce6f7fe84ad9df6fd4cb611553a306c7c71c36cd73aaf29","submission_ids":["a7d35280-c53f-40e6-8c1d-71765d19bf8b","e7e18f2b-d0c5-410e-adf8-41be33d50af0"],"distinct_cost_pairs":2},
     {"artifact_digest":"bf1be02da65129776b8cf1c43dcf90f0c03fb121b93112cbac69314a1ff70fc8","submission_ids":["6feae4d7-d421-4f41-aca7-814844197d1f","b12d2bd0-dab7-466c-8030-a29ee9f6c254"],"distinct_cost_pairs":1},
-    {"artifact_digest":"c2b20e253ef5ddc5dee224dc9aca91d103e0ada6388aa8441a87316967e753b6","submission_ids":["4a71bd4e-7f16-4fd1-9098-6d5d74120419","980a684d-4747-4ead-84ce-6d9b5e00cc92"],"distinct_cost_pairs":1},
+    {"artifact_digest":"c2b20e253ef5ddc5dee224dc9aca91d103e0ada6388aa8441a87316967e753b6","submission_ids":["4a71bd4e-7f16-4fd1-9098-6d5d74120419","980a684d-4747-4ead-84ce-6d9b5e00cc92","ab88fa91-28c8-4928-b3ee-bd710f9a1a1b"],"distinct_cost_pairs":2},
     {"artifact_digest":"c3aa3050d0bc7b772c18cbaec1dac2355d4edf0fc6d49c60f591965b06bf3160","submission_ids":["20182e74-9879-4c56-a5d1-7a65b83f03aa","9ac73e55-9fb6-4a80-89bc-0af462b98ca6","b0f4b564-a239-400c-92fb-482f0eaa06e1"],"distinct_cost_pairs":1},
     {"artifact_digest":"c447ba9d015317c4ae9eae921ad23713b2f731b3a432fadd67a59e2176fde30b","submission_ids":["7c494600-66d0-40dd-876b-92f29b8af512","a43cf634-ae4e-46e2-b79e-9f4f0b10571b"],"distinct_cost_pairs":1},
     {"artifact_digest":"c5c5dc215cf95fc608cc785331757046cbbbc2b840dffc7caa6518de1f1bb778","submission_ids":["87b10c69-7e1e-45d4-91a5-0395082cd3b4","a508d365-db30-4a7e-b5e9-5ad069f69e14"],"distinct_cost_pairs":1},
@@ -498,12 +521,14 @@
     {"artifact_digest":"db40fd39cab0319752a5e2b01b004b8fff6e261cb90cbe8be02149e93cf4f677","submission_ids":["a9919a93-83a9-4d83-b965-977e2eb474aa","f4dc16a0-c158-406d-8c49-bd4c0e2ebbfc"],"distinct_cost_pairs":1},
     {"artifact_digest":"dbeaf0bb63dc50db7969fa5aa52a6c64e3c32253c949f7eb7f881c27ba1e58ce","submission_ids":["7b8e23f4-aecd-4b09-b2af-c7e22421e0d4","cb751ea0-1fe1-401d-91fc-a49d0d13360e"],"distinct_cost_pairs":1},
     {"artifact_digest":"dcd61d69033c852a949c2ee4d2168f806a3d1b84dbe28d267ef42717c0fbd890","submission_ids":["0763d717-98fc-4d5c-a24c-f325c7ebc92c","aaa807ca-a84b-4458-ba51-c9fae066bbc3"],"distinct_cost_pairs":1},
+    {"artifact_digest":"de85f6e6f6dfd76b5995ef69436cf4727890bfe3bf59c180811fdab45880f7fe","submission_ids":["2f0c6b9a-20a1-460b-8788-cf3cc0352217","4a98e16f-00f5-461d-8970-487a61ebf511"],"distinct_cost_pairs":1},
     {"artifact_digest":"decfcb63e7462a19ff6a0083335c18236b109b73a99f59d5e70ab70d58f46d91","submission_ids":["5836ed17-d058-49ce-97ab-875d75a536b0","5d0c1c31-f9d4-4e39-9a63-6b5387230752"],"distinct_cost_pairs":1},
     {"artifact_digest":"df02bd113225eebdc68cdafda0e7628c0b0ccb11b6b67fb4f6eff0252135c26c","submission_ids":["40911a08-50c5-4828-92c4-96472f05cf74","efd031d2-cc71-4e79-af9a-61dd789e86ec"],"distinct_cost_pairs":1},
     {"artifact_digest":"e1e2ab521b2759c880aa5177f19fc9b750596367a322e832b3d68447bf6de85a","submission_ids":["b640bb5b-f925-4e3d-93f1-92072281f553","e4dba477-2eb4-4b8c-80a2-4776815355e0"],"distinct_cost_pairs":1},
     {"artifact_digest":"e5690bd8a7b9cf16ed40bee1cb666d4350b8d7115e6856c431e629c66724ba76","submission_ids":["9a81dd4e-a24d-48d2-8f4e-c0e41c32577a","b8ed800f-a11a-412c-9cf8-d2ae253e6d1f","e475b682-1f76-47ab-a207-6fbe42bb5aa8"],"distinct_cost_pairs":1},
     {"artifact_digest":"ee0b75d64300ae98e3ff35c3ea3a4c88d71712f58506926665908aac422680fe","submission_ids":["24f6f7fb-a42a-4b81-a9d8-2c79df9fd90e","5c2a4aa2-7aff-45ce-8d19-3521b53425ad"],"distinct_cost_pairs":1},
     {"artifact_digest":"ee6beb4934006878879a617b89f0445b84bcd8f863a2bbca9bcd0b6d9abc142d","submission_ids":["19cb7f2a-4e26-493c-a60b-c3d63a35e8d6","b5239750-d517-4813-8573-43ba34d8c86d"],"distinct_cost_pairs":1},
+    {"artifact_digest":"eee5ce110fbb9d3556d2b99d247834c0a3b05f4da537bbb0e93fbdfba870703d","submission_ids":["256c73b2-e560-4655-b905-1807afedbd68","a8cd3a5d-ebc7-4409-b672-01e9e81bbf4a"],"distinct_cost_pairs":1},
     {"artifact_digest":"f507bef7c4fb7d7f77300f46a0e5619f5fe4d0e1faebb8e0625318455c1d7b05","submission_ids":["33bdbed6-b605-43fc-b808-348ea3c87e3b","a6b5adf3-8bdb-4a6c-a8fd-873990a4bf20","b54a578c-2e6e-4481-b17b-8bb477be1f60"],"distinct_cost_pairs":1},
     {"artifact_digest":"f609d602d264cf2fa809f53b1bb4b89ffcbd24caf85973c219571e413c247c28","submission_ids":["6e64934d-7aff-4431-a569-dc0a2187f7cf","8a3eeaf7-2898-4087-98db-22a1d1f1314d"],"distinct_cost_pairs":1},
     {"artifact_digest":"f698f52ef19879fe40dd3f3c1b149abed56aee23c1931ebe4d9f2cf9fde4ca00","submission_ids":["33d39481-6c31-44c4-afbf-048ad1cbbd2e","45edb6f8-b4d0-490b-bd78-840f2a1f88bb"],"distinct_cost_pairs":1},

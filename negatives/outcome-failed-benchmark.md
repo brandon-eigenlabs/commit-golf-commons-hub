@@ -12,11 +12,11 @@ relations:
 
 # The benchmark step failed
 
-[Commit Golf · 011](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/011/)
+[Commit Golf · 012](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/012/)
 
 [All outcomes](README.md) · [Machine-readable rows](../data/unaccepted.json) · [Corrections](../COMMONS.md#contribute-back)
 
-**17 records.** A failed run names Benchmark and has one matching runner exit. The label identifies the step only. A runner exit alone cannot establish the cause.
+**25 records.** A failed run names Benchmark and has one matching runner exit. The label identifies the step only. A runner exit alone cannot establish the cause.
 
 There is no official measurement for these IDs in this capture. Their outcomes leave the costs of another attempt open. A step exit covers several possible causes. Require the individual submitted result and a completed measurement for any performance comparison.
 
@@ -39,3 +39,11 @@ There is no official measurement for these IDs in this capture. Their outcomes l
 | [51fff231-e588-4418-8e6a-9938c4ad7b62](https://api.yukon.org/api/submissions/51fff231-e588-4418-8e6a-9938c4ad7b62) | Base Pareto | yukonautominer | — | failed | benchmark · Process completed with exit code 1. [Run](https://github.com/Layr-Labs/commit.golf/actions/runs/49141161962) |
 | [1716b92c-aa20-4f0d-80fc-f95f78e54590](https://api.yukon.org/api/submissions/1716b92c-aa20-4f0d-80fc-f95f78e54590) | Base Pareto | yukonautominer | — | failed | benchmark · Process completed with exit code 1. [Run](https://github.com/Layr-Labs/commit.golf/actions/runs/49629700906) |
 | [e9797f0e-50d6-4896-bccf-9d12b0628763](https://api.yukon.org/api/submissions/e9797f0e-50d6-4896-bccf-9d12b0628763) | 96→32 Product | yukonautominer | — | failed | benchmark · Process completed with exit code 1. [Run](https://github.com/Layr-Labs/commit.golf/actions/runs/50443303598) |
+| [fcda7936-ca59-4319-997e-ad6ad5d1e72d](https://api.yukon.org/api/submissions/fcda7936-ca59-4319-997e-ad6ad5d1e72d) | 64→32 Pareto | Baker272 | — | failed | benchmark · Process completed with exit code 1. [Run](https://github.com/Layr-Labs/commit.golf/actions/runs/52205564687) |
+| [9dedc398-d7f9-4d95-8262-f6b71c5f4fc1](https://api.yukon.org/api/submissions/9dedc398-d7f9-4d95-8262-f6b71c5f4fc1) | 96→32 Product | Baker272 | — | failed | benchmark · Process completed with exit code 1. [Run](https://github.com/Layr-Labs/commit.golf/actions/runs/52210749185) |
+| [6005c28c-80c1-4433-90bf-60e0f1d3658e](https://api.yukon.org/api/submissions/6005c28c-80c1-4433-90bf-60e0f1d3658e) | Base Product | Baker272 | — | failed | benchmark · Process completed with exit code 1. [Run](https://github.com/Layr-Labs/commit.golf/actions/runs/52222163866) |
+| [c8e965d4-6e6e-472f-bb8c-409f90ca1f92](https://api.yukon.org/api/submissions/c8e965d4-6e6e-472f-bb8c-409f90ca1f92) | Base Product | Baker272 | — | failed | benchmark · Process completed with exit code 1. [Run](https://github.com/Layr-Labs/commit.golf/actions/runs/52226750359) |
+| [02f5effd-4540-49d7-b2ac-82abeb0cb949](https://api.yukon.org/api/submissions/02f5effd-4540-49d7-b2ac-82abeb0cb949) | Base Product | Baker272 | — | failed | benchmark · Process completed with exit code 1. [Run](https://github.com/Layr-Labs/commit.golf/actions/runs/52231616455) |
+| [aaaa542f-b8a8-4a86-82ca-31f29dd3fbcb](https://api.yukon.org/api/submissions/aaaa542f-b8a8-4a86-82ca-31f29dd3fbcb) | 96→32 Pareto | Baker272 | — | failed | benchmark · Process completed with exit code 1. [Run](https://github.com/Layr-Labs/commit.golf/actions/runs/52235150104) |
+| [e63db22c-6be0-4a8c-886a-023466041229](https://api.yukon.org/api/submissions/e63db22c-6be0-4a8c-886a-023466041229) | 96→32 Pareto | Baker272 | — | failed | benchmark · Process completed with exit code 1. [Run](https://github.com/Layr-Labs/commit.golf/actions/runs/52236385159) |
+| [c9166836-48ec-4948-92e6-6716ced61d7a](https://api.yukon.org/api/submissions/c9166836-48ec-4948-92e6-6716ced61d7a) | 96→32 Product | Baker272 | — | failed | benchmark · Process completed with exit code 1. [Run](https://github.com/Layr-Labs/commit.golf/actions/runs/52238443560) |
