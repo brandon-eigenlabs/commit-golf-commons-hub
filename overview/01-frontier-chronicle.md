@@ -12,16 +12,16 @@ relations:
 
 # Six tracks, six separate comparisons
 
-[Commit Golf · 014](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/014/)
+[Commit Golf · 015](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/015/)
 
-Open a Product track for its accepted steps by publication time. Open a Pareto track for the tradeoff between cycles and bytes. These are reconstructed from the accepted records under the [track rules](../overview/00-contract-and-thresholds.md). Submissions created before **2026-12-29T07:59:57Z**. Statuses read through **2026-12-29T08:08:59Z**. Later submissions belong to a later edition.
+Open a Product track for its accepted steps by publication time. Open a Pareto track for the tradeoff between cycles and bytes. These are reconstructed from the accepted records under the [track rules](../overview/00-contract-and-thresholds.md). Submissions created before **2026-12-29T14:05:01Z**. Statuses read through **2026-12-29T14:14:16Z**. Later submissions belong to a later edition.
 
 | Track | Submitted | Accepted | Other | Result |
 |---|---:|---:|---:|---|
 | [Base Product](../overview/product.md) | 142 | 106 | 36 | 36,297,367,215,294 cycle-bytes |
 | [Base Pareto](../overview/pareto.md) | 473 | 446 | 27 | 34 nondominated IDs |
-| [64→32 Product](../overview/64-32-product.md) | 73 | 64 | 9 | 79,798,183,090,368 cycle-bytes |
-| [64→32 Pareto](../overview/64-32-pareto.md) | 97 | 95 | 2 | 10 nondominated IDs |
+| [64→32 Product](../overview/64-32-product.md) | 74 | 65 | 9 | 79,798,126,031,088 cycle-bytes |
+| [64→32 Pareto](../overview/64-32-pareto.md) | 98 | 96 | 2 | 10 nondominated IDs |
 | [96→32 Product](../overview/96-32-product.md) | 90 | 83 | 7 | 57,984,651,315,937 cycle-bytes |
 | [96→32 Pareto](../overview/96-32-pareto.md) | 121 | 110 | 11 | 24 nondominated IDs |
 

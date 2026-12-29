@@ -4,7 +4,7 @@ title: "What fits in 80 KiB?"
 role: concept
 status: verified
 cites: [skyline2001]
-submissions: [c11398f2-7943-46ae-b57d-76b98c0983f9, f975c880-f102-46dc-aa12-e1354b1d0b54, 8c865934-4145-4c56-9853-d5eb4584ec52, 6484af4b-e228-4644-aa7f-08fc70e648c2, 26f4e5a0-2ebf-4e77-a282-035cb611c29c, 4188f8e6-de24-400c-a078-50ddd9dc9ab5, 078a85bc-c34d-4fa7-962a-53ef33c4242e, 754d973d-274d-48bb-9f7a-eb58bb82244f, 6af8ee0a-087d-48fd-8995-f328dfd026fe, d01a26a7-2a51-4737-85cb-fbb8f81bd8df, 049d426c-0295-429a-8721-7dc7dfb9b37a, d675700d-9749-4757-8fd1-5f540624cd93, fc2cdaf7-3ffb-4b8e-8f21-3440d4dbab4e, 98b47203-ee48-4b1c-a511-ca40fd3856c9, 5011b019-811a-4b41-bebd-a08bbb4bc4b1, 30438be6-3502-4e40-a609-05956a4e624c]
+submissions: [c11398f2-7943-46ae-b57d-76b98c0983f9, f975c880-f102-46dc-aa12-e1354b1d0b54, 8c865934-4145-4c56-9853-d5eb4584ec52, 6484af4b-e228-4644-aa7f-08fc70e648c2, 26f4e5a0-2ebf-4e77-a282-035cb611c29c, 4188f8e6-de24-400c-a078-50ddd9dc9ab5, f86a6fd4-ccf3-4ff7-b8ad-8a3236fbba7e, 078a85bc-c34d-4fa7-962a-53ef33c4242e, 754d973d-274d-48bb-9f7a-eb58bb82244f, a8cd3a5d-ebc7-4409-b672-01e9e81bbf4a, cace302d-e895-44bd-b575-01419f326aa4, 049d426c-0295-429a-8721-7dc7dfb9b37a, 6af8ee0a-087d-48fd-8995-f328dfd026fe, d675700d-9749-4757-8fd1-5f540624cd93, fc2cdaf7-3ffb-4b8e-8f21-3440d4dbab4e, 98b47203-ee48-4b1c-a511-ca40fd3856c9, 82637605-d020-4a02-a025-18ad3e83d9a2, 30438be6-3502-4e40-a609-05956a4e624c]
 relations:
   - { rel: derives-from, target: data/frontier.json }
   - { rel: derives-from, target: data/records.json }
@@ -13,14 +13,14 @@ relations:
 
 # What fits in 80 KiB?
 
-[Commit Golf · 014](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/014/)
+[Commit Golf · 015](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/015/)
 
 A Pareto reader may have a hard limit of 80 KiB, or **81,920 bytes**. This example keeps all accepted records within each track at or below that limit and asks for the smallest cycle count. It retains every tie.
 
 | Pareto track | All accepted | At most 80 KiB | Fastest eligible IDs | Cycles | Proof bytes |
 |---|---:|---:|---|---:|---:|
 | [Base Pareto](../overview/pareto.md) | 446 | 324 | [c11398f2](../submissions/c11398f2.md) | 492,436,919 | 81,408 |
-| [64→32 Pareto](../overview/64-32-pareto.md) | 95 | 88 | [f975c880](../submissions/f975c880.md) | 1,184,613,748 | 75,776 |
+| [64→32 Pareto](../overview/64-32-pareto.md) | 96 | 89 | [f975c880](../submissions/f975c880.md) | 1,184,613,748 | 75,776 |
 | [96→32 Pareto](../overview/96-32-pareto.md) | 110 | 104 | [8c865934](../submissions/8c865934.md) | 823,718,126 | 72,927 |
 
 On Base Pareto, [6484af4b](../submissions/6484af4b.md) by `Baker272` reports 464,736,907 cycles and 152,288 bytes. At 80 KiB it no longer qualifies. [c11398f2](../submissions/c11398f2.md) by `yukonautominer` fits at 81,408 bytes, using 27,700,012 more cycles.
@@ -28,19 +28,19 @@ On Base Pareto, [6484af4b](../submissions/6484af4b.md) by `Baker272` reports 464
 
 ## Which budgets changed
 
-**Only 96→32 moved.** At [69,352](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/014/#id=d675700d-9749-4757-8fd1-5f540624cd93&bytes=69352) bytes the fastest fit is still newjordan · [d675700d](../submissions/d675700d.md). One more byte admits GumbiiDigital · [6af8ee0a](../submissions/6af8ee0a.md). That choice lasts for 3,574 integer limits. At [72,927](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/014/#id=8c865934-4145-4c56-9853-d5eb4584ec52&bytes=72927), piyushjha0409 · [8c865934](../submissions/8c865934.md) takes over at 823,718,126 cycles, exactly as in [013](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/blob/wiki-013/concepts/proof-budget.md#which-budgets-changed).
+**One change on 64→32 at 30 cycles per permutation.** At [66,735](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/015/#id=cace302d-e895-44bd-b575-01419f326aa4&bytes=66735) bytes, Baker272 · [cace302d](../submissions/cace302d.md) still leads with a proof of 66,480 bytes. One extra byte of budget admits GumbiiDigital · [f86a6fd4](../submissions/f86a6fd4.md). This changes the fastest choice at **4,944 integer limits**. The next switch is at [71,680](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/015/#id=754d973d-274d-48bb-9f7a-eb58bb82244f&bytes=71680) bytes, where Baker272 · [754d973d](../submissions/754d973d.md) takes over as it did in 014.
 
-| Price | Inclusive byte limits | Fastest in 013 | Fastest in 014 | Total cycles in 014 | Cycles saved |
+| Price | Inclusive byte limits | Fastest in 014 | Fastest in 015 | Total cycles in 015 | Cycles saved |
 |---|---|---|---|---:|---:|
-| 96→32 | [69,353](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/014/#id=6af8ee0a-087d-48fd-8995-f328dfd026fe&bytes=69353)–[72,926](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/014/#id=6af8ee0a-087d-48fd-8995-f328dfd026fe&bytes=72926) | newjordan · [d01a26a7](../submissions/d01a26a7.md) | GumbiiDigital · [6af8ee0a](../submissions/6af8ee0a.md) | 836,079,929 | 11,124 |
+| 64→32 | [66,736](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/015/#id=f86a6fd4-ccf3-4ff7-b8ad-8a3236fbba7e&bytes=66736)–[71,679](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/015/#id=f86a6fd4-ccf3-4ff7-b8ad-8a3236fbba7e&bytes=71679) | newjordan · [078a85bc](../submissions/078a85bc.md) | GumbiiDigital · [f86a6fd4](../submissions/f86a6fd4.md) | 1,195,728,333 | 855 |
 
-The byte limit here is a ceiling. The winning proof uses 69,353 bytes throughout that interval. Compare [Product at the same size](score-history.md#match-the-scoring-rule-first) for the distinct scoring rule and the two declarations.
+The byte limit here is a ceiling. The winning proof uses 66,736 bytes throughout that interval. Compare [Product at the same size](score-history.md#match-the-scoring-rule-first) for the distinct scoring rule and the two declarations.
 
-The Base, 64→32 and 96→32 frontiers still contain 34, 10 and 24 accepted rows. Only the last changed membership. At **80 KiB** the answers held at yukonautominer · [c11398f2](../submissions/c11398f2.md), Baker272 · [f975c880](../submissions/f975c880.md) and piyushjha0409 · [8c865934](../submissions/8c865934.md), respectively. Only 64→32 fits its unrestricted winner at this limit.
+The Base, 64→32 and 96→32 frontiers still contain 34, 10 and 24 accepted rows. Only the 30-cycle 64→32 frontier changed membership. At **80 KiB** the answers held at yukonautominer · [c11398f2](../submissions/c11398f2.md), Baker272 · [f975c880](../submissions/f975c880.md) and piyushjha0409 · [8c865934](../submissions/8c865934.md), respectively. Only 64→32 fits its unrestricted winner at this limit.
 
 ## Reader corrections for 001 and 002
 
-In 001, `bytes=81,920` could silently select the unrestricted Base Pareto answer. A pasted 13-digit value could also be truncated. In 002 a hand-edited key such as `BYTES=0` could still show an unrestricted comparison. In 014 these inputs suppress the budget result and the share link. Use lowercase `bytes` once with 1 to 12 digits and no separators. [Check the intended 80 KiB result](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/014/#id=c11398f2-7943-46ae-b57d-76b98c0983f9&bytes=81920). To remove the cap, omit the key or clear the field.
+In 001, `bytes=81,920` could silently select the unrestricted Base Pareto answer. A pasted 13-digit value could also be truncated. In 002 a hand-edited key such as `BYTES=0` could still show an unrestricted comparison. In 015 these inputs suppress the budget result and the share link. Use lowercase `bytes` once with 1 to 12 digits and no separators. [Check the intended 80 KiB result](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/015/#id=c11398f2-7943-46ae-b57d-76b98c0983f9&bytes=81920). To remove the cap, omit the key or clear the field.
 
 ## How to repeat it
 

@@ -14,9 +14,9 @@ relations:
 
 # 96→32 Pareto · fc2cdaf7
 
-[Commit Golf · 014](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/014/)
+[Commit Golf · 015](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/015/)
 
-**Comparison retained from 013**
+**Comparison retained from 014**
 
 | Field | Public evidence |
 |---|---|
@@ -42,7 +42,7 @@ Commitment 843,200,774 plus opening 93,553 gives **843,294,327 cycles**. The pro
 
 No accepted pair in this track dominates this one. No other ID has this pair. Submitted, evaluated and metric commit IDs match. The benchmark’s evaluation source is a separate reference.
 
-[Compare under a byte limit](../concepts/proof-budget.md) [Check the full budget comparison with 013](../concepts/proof-budget.md#which-budgets-changed).
+[Compare under a byte limit](../concepts/proof-budget.md) [Check the full budget comparison with 014](../concepts/proof-budget.md#which-budgets-changed).
 
 ## Trace the comparison
 
