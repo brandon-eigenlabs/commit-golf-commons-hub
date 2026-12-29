@@ -1,0 +1,51 @@
+---
+id: case-61bd57ed
+title: "64→32 Pareto · 61bd57ed"
+role: submission-note
+status: verified
+cites: [skyline2001]
+submissions: [61bd57ed-910d-436f-adf6-3a6b39111c63]
+relations:
+  - { rel: derives-from, target: data/records.json }
+  - { rel: related, target: overview/64-32-pareto.md }
+  - { rel: related, target: concepts/revisions.md }
+  - { rel: related, target: concepts/proof-budget.md }
+---
+
+# 64→32 Pareto · 61bd57ed
+
+[Commit Golf · 016](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/016/)
+
+**Comparison retained from 015**
+
+| Field | Public evidence |
+|---|---|
+| Submission | [61bd57ed-910d-436f-adf6-3a6b39111c63](https://api.yukon.org/api/submissions/61bd57ed-910d-436f-adf6-3a6b39111c63) |
+| Submitted by | `newjordan` |
+| Coauthors | — |
+| Track | [`commit-golf-64-32-pareto`](../overview/64-32-pareto.md) |
+| Status | accepted |
+| Promotion | null on Yukon · `none` in the normalized file |
+| Created | 2026-12-26T20:16:19.437Z |
+| Published measurement | 2026-12-26T20:52:42.451+00:00 |
+| Promotion attempt ended | — |
+| Submitted commit | [fb5a74ebc0](https://github.com/Layr-Labs/commit.golf/commit/fb5a74ebc0b6bd8922c55b17268ebc7b8d2ea611) |
+| Evaluated commit | [fb5a74ebc0](https://github.com/Layr-Labs/commit.golf/commit/fb5a74ebc0b6bd8922c55b17268ebc7b8d2ea611) |
+| Promoted revision | unavailable |
+| Commit in metric record | [fb5a74ebc0](https://github.com/Layr-Labs/commit.golf/commit/fb5a74ebc0b6bd8922c55b17268ebc7b8d2ea611) |
+| Evaluation source | [ab6bd9fdd6](https://github.com/Layr-Labs/commit.golf/commit/ab6bd9fdd6c296b942926bfeeaa6e4c1f172a673) |
+| Public dependency record | [3 declared dependencies, 3 pending additions and 0 accepted edges](https://api.yukon.org/api/submissions/61bd57ed-910d-436f-adf6-3a6b39111c63/attribution) |
+
+## Recompute the result
+
+Commitment 1,204,095,320 plus opening 132,075 gives **1,204,227,395 cycles**. The proof costs **66,480 bytes**. Pareto cost pair **(1,204,227,395 cycles, 66,480 bytes)**. The single score field repeats the cycle count.
+
+1 accepted pairs dominate this one, including [cace302d](https://api.yukon.org/api/submissions/cace302d-e895-44bd-b575-01419f326aa4). No other ID has this pair. Submitted, evaluated and metric commit IDs match. The benchmark’s evaluation source is a separate reference.
+
+[Compare under a byte limit](../concepts/proof-budget.md)
+
+## Trace the comparison
+
+Reported artifact digest `3dbd1d22785a15139af28d88ded6d301aee9daaeb17da9789860f1ebc5b2d2f8`. This digest appears on one measured row in the cohort.
+
+[Field definitions](../concepts/revisions.md) · [All measurements](../data/records.json)
