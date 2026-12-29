@@ -14,9 +14,9 @@ relations:
 
 # 64→32 Pareto · a8cd3a5d
 
-[Commit Golf · 015](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/015/)
+[Commit Golf · 016](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/016/)
 
-**Comparison retained from 014**
+**Comparison retained from 015**
 
 | Field | Public evidence |
 |---|---|
@@ -42,7 +42,7 @@ Commitment 1,195,641,267 plus opening 89,096 gives **1,195,730,363 cycles**. The
 
 2 accepted pairs dominate this one, including [078a85bc](https://api.yukon.org/api/submissions/078a85bc-c34d-4fa7-962a-53ef33c4242e). No other ID has this pair. Submitted, evaluated and metric commit IDs match. The benchmark’s evaluation source is a separate reference.
 
-[Compare under a byte limit](../concepts/proof-budget.md) [Compare the promotion history, matching costs and strict limits in 015](../concepts/score-history.md#three-records-at-unchanged-sizes). [Check the full budget comparison with 014](../concepts/proof-budget.md#which-budgets-changed).
+[Compare under a byte limit](../concepts/proof-budget.md)
 
 ## Trace the comparison
 

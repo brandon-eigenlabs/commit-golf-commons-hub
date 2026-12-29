@@ -4,7 +4,7 @@ title: "Base Product results"
 role: overview
 status: verified
 cites: []
-submissions: [98b47203-ee48-4b1c-a511-ca40fd3856c9]
+submissions: [91dc2980-8134-41be-a6e3-bf79a1ba2b24, 98b47203-ee48-4b1c-a511-ca40fd3856c9, 0edaa4ff-7b51-4550-853c-417bbde96e32, 452095ec-df52-4465-a709-873c34fa7dbb, 4e9c1170-1d16-48c1-9679-f306536fdd9c, 94c3aad6-9c34-4e14-a8bd-af382f426080, c4400d18-88de-458e-a055-edf176c67424]
 relations:
   - { rel: derives-from, target: data/frontier.json }
   - { rel: related, target: concepts/score-history.md }
@@ -12,16 +12,16 @@ relations:
 
 # Base Product results
 
-[Commit Golf · 015](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/015/)
+[Commit Golf · 016](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/016/)
 
-[All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/f992f5d3da4eeb92e7ad29fabcf78efc03cb0cfa/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/b469bf0b-606b-4b74-a219-af3b5bbe3c6f/submissions)
+[All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/ddde390d246261794987e6be29d84d7dd16943b8/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/b469bf0b-606b-4b74-a219-af3b5bbe3c6f/submissions)
 
-`product` · 64 → 32 bytes · 8 cycles per permutation. Submissions created before **2026-12-29T14:05:01Z**. Statuses read through **2026-12-29T14:14:16Z**. Later submissions belong to a later edition.
+`product` · 64 → 32 bytes · 8 cycles per permutation. Submissions created before **2026-12-29T19:59:04Z**. Statuses read through **2026-12-29T20:47:15Z**. Later submissions belong to a later edition.
 
-142 rows, including 106 accepted, 16 rejected, 8 failed and 12 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
+143 rows, including 107 accepted, 16 rejected, 8 failed and 12 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
 
-**Since 014.** The 8-cycle price still gives a 72,159-byte record. Keep that price separate from the 30-cycle track with the same input width. [Check the strict cycle limits](../concepts/score-history.md#strict-limits-at-the-new-records).
-**[98b47203](../submissions/98b47203.md) by `newjordan`** has the lowest accepted Product score, **36,297,367,215,294 cycle-bytes**. Relative to the recorded baseline of 405,449,900,236,800, this is a 91.05% reduction. The smallest accepted decrease was 72,159 cycle-bytes.
+**Since 015.** At the Base price of 8 cycles per permutation, GumbiiDigital cut commitment by 1,448 cycles. Opening and size held. Adding one byte would require a further 6,971 cycles of savings to beat the new record. [Check the strict cycle limits](../concepts/score-history.md#strict-limits-at-the-new-records).
+**[91dc2980](../submissions/91dc2980.md) by `GumbiiDigital`** has the lowest accepted Product score, **36,297,262,729,062 cycle-bytes**. Relative to the recorded baseline of 405,449,900,236,800, this is a 91.05% reduction. The smallest accepted decrease was 72,159 cycle-bytes.
 
 ### Accepted steps in score publication order
 
@@ -135,3 +135,4 @@ Start with the baseline and read down. The decrease column subtracts the new sco
 | 2026-12-28T04:09:26.231Z | [c4400d18](../submissions/c4400d18.md) | `Baker272` | 503,020,151 | 72,159 | 36,297,431,076,009 | 1,052,871,969 | promoted |
 | 2026-12-28T07:15:52.456Z | [94c3aad6](../submissions/94c3aad6.md) | `Baker272` | 503,019,641 | 72,159 | 36,297,394,274,919 | 36,801,090 | promoted |
 | 2026-12-29T01:13:23.492Z | [98b47203](../submissions/98b47203.md) | `newjordan` | 503,019,266 | 72,159 | 36,297,367,215,294 | 27,059,625 | promoted |
+| 2026-12-29T20:31:52.160Z | [91dc2980](../submissions/91dc2980.md) | `GumbiiDigital` | 503,017,818 | 72,159 | 36,297,262,729,062 | 104,486,232 | promoted |

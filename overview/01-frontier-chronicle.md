@@ -12,14 +12,14 @@ relations:
 
 # Six tracks, six separate comparisons
 
-[Commit Golf · 015](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/015/)
+[Commit Golf · 016](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/016/)
 
-Open a Product track for its accepted steps by publication time. Open a Pareto track for the tradeoff between cycles and bytes. These are reconstructed from the accepted records under the [track rules](../overview/00-contract-and-thresholds.md). Submissions created before **2026-12-29T14:05:01Z**. Statuses read through **2026-12-29T14:14:16Z**. Later submissions belong to a later edition.
+Open a Product track for its accepted steps by publication time. Open a Pareto track for the tradeoff between cycles and bytes. These are reconstructed from the accepted records under the [track rules](../overview/00-contract-and-thresholds.md). Submissions created before **2026-12-29T19:59:04Z**. Statuses read through **2026-12-29T20:47:15Z**. Later submissions belong to a later edition.
 
 | Track | Submitted | Accepted | Other | Result |
 |---|---:|---:|---:|---|
-| [Base Product](../overview/product.md) | 142 | 106 | 36 | 36,297,367,215,294 cycle-bytes |
-| [Base Pareto](../overview/pareto.md) | 473 | 446 | 27 | 34 nondominated IDs |
+| [Base Product](../overview/product.md) | 143 | 107 | 36 | 36,297,262,729,062 cycle-bytes |
+| [Base Pareto](../overview/pareto.md) | 474 | 447 | 27 | 34 nondominated IDs |
 | [64→32 Product](../overview/64-32-product.md) | 74 | 65 | 9 | 79,798,126,031,088 cycle-bytes |
 | [64→32 Pareto](../overview/64-32-pareto.md) | 98 | 96 | 2 | 10 nondominated IDs |
 | [96→32 Product](../overview/96-32-product.md) | 90 | 83 | 7 | 57,984,651,315,937 cycle-bytes |

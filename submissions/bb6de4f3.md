@@ -14,9 +14,9 @@ relations:
 
 # Base Pareto · bb6de4f3
 
-[Commit Golf · 015](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/015/)
+[Commit Golf · 016](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/016/)
 
-**Comparison retained from 014**
+**Comparison retained from 015**
 
 | Field | Public evidence |
 |---|---|
@@ -40,7 +40,7 @@ relations:
 
 Commitment 502,898,817 plus opening 144,879 gives **503,043,696 cycles**. The proof costs **72,159 bytes**. Pareto cost pair **(503,043,696 cycles, 72,159 bytes)**. The single score field repeats the cycle count.
 
-3 accepted pairs dominate this one, including [2ed8b13f](https://api.yukon.org/api/submissions/2ed8b13f-9fca-4eda-b90b-45ac37537545). No other ID has this pair. Submitted, evaluated and metric commit IDs match. The benchmark’s evaluation source is a separate reference.
+4 accepted pairs dominate this one, including [281c6de3](https://api.yukon.org/api/submissions/281c6de3-2256-46e2-a3a8-2d02ca216545). No other ID has this pair. Submitted, evaluated and metric commit IDs match. The benchmark’s evaluation source is a separate reference.
 
 [Compare under a byte limit](../concepts/proof-budget.md)
 
