@@ -12,7 +12,7 @@ relations:
 
 # No code changes, rejected
 
-[Commit Golf · 013](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/013/)
+[Commit Golf · 014](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/014/)
 
 [All outcomes](README.md) · [Machine-readable rows](../data/unaccepted.json) · [Corrections](../COMMONS.md#contribute-back)
 

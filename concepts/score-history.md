@@ -4,7 +4,7 @@ title: "Which score was in force?"
 role: concept
 status: verified
 cites: []
-submissions: [e4dba477-2eb4-4b8c-80a2-4776815355e0, 1ed9f67f-3d2d-46f9-a757-06d30455efba, 873129e3-e77d-48a6-bc20-cb3646f2bf49, f2d41ee4-0519-4b7d-8ec5-e718d835440c, 804b758d-c744-4801-8f08-5ba4dd906977, 4fc1fdc6-26fd-4076-b7ed-b26c811d222f, cfff5595-2e68-4bde-a1fd-196b03e609e7, 98b47203-ee48-4b1c-a511-ca40fd3856c9, 94c3aad6-9c34-4e14-a8bd-af382f426080, 5011b019-811a-4b41-bebd-a08bbb4bc4b1, 9c1109cf-a9eb-4b50-aef9-2144d39615b7, b103cf1e-34c8-4d9b-abb5-ed25d4e7633d, cf25be73-1b3f-4ef1-94ca-3fc4dab63cec, 2b262138-372e-4b0a-b505-f80019116911, 4188f8e6-de24-400c-a078-50ddd9dc9ab5, 078a85bc-c34d-4fa7-962a-53ef33c4242e, d84b2b2b-0061-432f-b767-a255efa94801, d01a26a7-2a51-4737-85cb-fbb8f81bd8df, a8cd3a5d-ebc7-4409-b672-01e9e81bbf4a]
+submissions: [e4dba477-2eb4-4b8c-80a2-4776815355e0, 1ed9f67f-3d2d-46f9-a757-06d30455efba, 873129e3-e77d-48a6-bc20-cb3646f2bf49, f2d41ee4-0519-4b7d-8ec5-e718d835440c, 804b758d-c744-4801-8f08-5ba4dd906977, 4fc1fdc6-26fd-4076-b7ed-b26c811d222f, cfff5595-2e68-4bde-a1fd-196b03e609e7, 98b47203-ee48-4b1c-a511-ca40fd3856c9, 5011b019-811a-4b41-bebd-a08bbb4bc4b1, 30438be6-3502-4e40-a609-05956a4e624c, cf25be73-1b3f-4ef1-94ca-3fc4dab63cec, 4188f8e6-de24-400c-a078-50ddd9dc9ab5, 078a85bc-c34d-4fa7-962a-53ef33c4242e, 6af8ee0a-087d-48fd-8995-f328dfd026fe, d01a26a7-2a51-4737-85cb-fbb8f81bd8df]
 relations:
   - { rel: derives-from, target: data/records.json }
   - { rel: related, target: concepts/revisions.md }
@@ -12,17 +12,13 @@ relations:
 
 # Which score was in force?
 
-[Commit Golf · 013](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/013/)
+[Commit Golf · 014](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/014/)
 
 A Product submission can spend long enough in the queue for the reference score to move. A claimed cost, an official cost, acceptance and promotion are separate observations.
 
 ## Three records at unchanged sizes
 
-Compare the records at the end of [012](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/blob/wiki-012/concepts/score-history.md#strict-limits-at-the-new-records) with those in 013. Each gain comes entirely from fewer cycles. At these fixed sizes, multiply the cycle saving by the proof size to find the Product improvement in cycle-bytes.
-
-* **Base**, from Baker272 · [94c3aad6](../submissions/94c3aad6.md) to newjordan · [98b47203](../submissions/98b47203.md). Opening fell by 375 cycles, saving 27,059,625 cycle-bytes.
-* **64→32**, from Baker272 · [9c1109cf](../submissions/9c1109cf.md) to newjordan · [5011b019](../submissions/5011b019.md). Opening fell by 256 cycles, saving 17,084,416 cycle-bytes.
-* **96→32**, from GumbiiDigital · [2b262138](../submissions/2b262138.md) to newjordan · [cf25be73](../submissions/cf25be73.md). Opening fell by one and commitment by 8,321 cycles, saving 577,155,666 cycle-bytes.
+Only 96→32 moved. Compare newjordan · [cf25be73](../submissions/cf25be73.md) with GumbiiDigital · [30438be6](../submissions/30438be6.md) at 69,353 bytes. Commitment went from 835,999,769 to 835,988,645 cycles. Opening stayed at 91,284. The 11,124-cycle difference saves exactly **771,482,772 cycle-bytes**. Both the Base and 64→32 Product records held. [See 013 at the same sizes](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/blob/wiki-013/concepts/score-history.md#strict-limits-at-the-new-records).
 
 ### Strict limits at the new records
 
@@ -32,22 +28,17 @@ To beat a Product score `S` with a positive whole byte count `b`, the largest pe
 |---|---|---:|---:|---:|---:|---:|
 | Base | newjordan · [98b47203](../submissions/98b47203.md) | 72,159 | 36,297,367,215,294 | 503,026,237 | 503,019,265 | 503,012,295 |
 | 64→32 | newjordan · [5011b019](../submissions/5011b019.md) | 66,736 | 79,798,183,090,368 | 1,195,747,105 | 1,195,729,187 | 1,195,711,270 |
-| 96→32 | newjordan · [cf25be73](../submissions/cf25be73.md) | 69,353 | 57,985,422,798,709 | 836,103,108 | 836,091,052 | 836,078,997 |
+| 96→32 | GumbiiDigital · [30438be6](../submissions/30438be6.md) | 69,353 | 57,984,651,315,937 | 836,091,984 | 836,079,928 | 836,067,873 |
 
-At 69,353 bytes, 836,091,053 cycles ties the new 96→32 record. With one more byte, breaking that record requires at least **12,056 fewer cycles**. Repeating the full 8,322-cycle saving of this edition would fall short by 3,734. With one byte less, even 836,103,108 cycles beats the same record.
+At 69,353 bytes the 96→32 total is **836,079,929 cycles**. With the same number of bytes, a one-cycle reduction suffices. One fewer byte leaves room for 12,055 extra cycles. One extra byte requires saving 12,056 cycles. Subtracting the measured 11,124 again gives 836,068,805 cycles, **932 over** the strict ceiling at 69,354 bytes. This is arithmetic on the recorded costs. It says nothing about how costs would respond to an edit.
 
-### Four promotions by price
+### One new promotion
 
-The prior result in each row is the best accepted score published on that track before the new score. In each case it also led at filing and was the last completed promotion before the new one. On 96→32 the first change is entirely in opening, the second entirely in commitment. The earlier [Base exception](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/blob/wiki-011/submissions/d5a586e3.md) remains accepted without a completed promotion.
+The prior score led at filing, at publication of the new score and among promotions completed before that score. Times below are UTC on 29 December. The score appeared at 05:58:08.807 and promotion finished at 05:58:11.294. The [submitted commit](https://github.com/Layr-Labs/commit.golf/commit/5ce418c914d5de13481ee0c6c03685936984bbe8) is also the recorded promotion and measured revision. The [previous Product source](https://github.com/Layr-Labs/commit.golf/commit/24857ee76735266c40c1d66402e54167b6c628c1) changed only under `submission-commit-golf-96-32-product/`. The three pricing and rules files held.
 
 | Price | Promoted | Prior | Commit | Opening | Total cycles | Saved |
 |---|---|---|---:|---:|---:|---:|
-| Base | newjordan · [98b47203](../submissions/98b47203.md) | Baker272 · [94c3aad6](../submissions/94c3aad6.md) | 502,898,823 | 120,443 | 503,019,266 | 375 |
-| 64→32 | newjordan · [5011b019](../submissions/5011b019.md) | Baker272 · [9c1109cf](../submissions/9c1109cf.md) | 1,195,641,244 | 87,944 | 1,195,729,188 | 256 |
-| 96→32 | newjordan · [b103cf1e](../submissions/b103cf1e.md) | GumbiiDigital · [2b262138](../submissions/2b262138.md) | 836,008,090 | 91,284 | 836,099,374 | 1 |
-| 96→32 | newjordan · [cf25be73](../submissions/cf25be73.md) | newjordan · [b103cf1e](../submissions/b103cf1e.md) | 835,999,769 | 91,284 | 836,091,053 | 8,321 |
-
-The four promotions moved the shared Product source from [70de6c5c](https://github.com/Layr-Labs/commit.golf/commit/70de6c5ce4f358ad7e5b01c4d25acac4c8094101) to [24857ee7](https://github.com/Layr-Labs/commit.golf/commit/24857ee76735266c40c1d66402e54167b6c628c1). The benchmark manifest, README and rules stayed identical. The metric and promoted commits differ in three cases. In all four, the editable directory tree was unchanged from measurement to promotion. Where no evaluator revision is reported it remains unknown.
+| 96→32 | GumbiiDigital · [30438be6](../submissions/30438be6.md) | newjordan · [cf25be73](../submissions/cf25be73.md) | 835,988,645 | 91,284 | 836,079,929 | 11,124 |
 
 ### Match the scoring rule first
 
@@ -57,12 +48,11 @@ At the Product record size, which Pareto result has the fewest cycles among all 
 |---|---:|---|---:|---|---:|---:|
 | Base | 72,159 | newjordan · [98b47203](../submissions/98b47203.md) | 503,019,266 | newjordan · [4188f8e6](../submissions/4188f8e6.md) | 503,019,266 | 0 |
 | 64→32 | 66,736 | newjordan · [5011b019](../submissions/5011b019.md) | 1,195,729,188 | newjordan · [078a85bc](../submissions/078a85bc.md) | 1,195,729,188 | 0 |
-| 96→32 | 69,353 | newjordan · [cf25be73](../submissions/cf25be73.md) | 836,091,053 | newjordan · [d01a26a7](../submissions/d01a26a7.md) | 836,091,053 | 0 |
+| 96→32 | 69,353 | GumbiiDigital · [30438be6](../submissions/30438be6.md) | 836,079,929 | GumbiiDigital · [6af8ee0a](../submissions/6af8ee0a.md) | 836,079,929 | 0 |
 
-**Same costs under two rules.** At each of these three sizes the Pareto fit now matches the Product record. On 64→32, the old Pareto fit Baker272 · [a8cd3a5d](../submissions/a8cd3a5d.md) cost 919 cycles more than the old Product record. This explains why that Pareto interval improved by 1,175 cycles while Product improved by 256.
+**One set of editable files, two declarations.** Each pair above matches on total, size, commitment, opening, artifact digest and the editable Git tree at the two metric commits. [The new Product tree](https://github.com/Layr-Labs/commit.golf/tree/5ce418c914d5de13481ee0c6c03685936984bbe8/submission-commit-golf-96-32-product) and [its Pareto counterpart](https://github.com/Layr-Labs/commit.golf/tree/7c63ad903e2124f37e5db87e6e95921e38b67993/submission-commit-golf-96-32-pareto) share tree ID `b296638805e720158d5ec5e3ef40c604606fdaea`. Compare those directories, since the two repository commits differ. Count this as one implementation at two scoring rules. No independent reproduction is demonstrated.
 
-There is also an earlier 96→32 pair, newjordan · [b103cf1e](../submissions/b103cf1e.md) and newjordan · [d84b2b2b](../submissions/d84b2b2b.md). Each cost 836,099,374 cycles at 69,353 bytes. Across all four pairs, compare the Git trees of the respective editable directories at the metric commits. Each pair has distinct submission IDs and commits but the same public submitter, artifact digest, commitment and opening counts, byte count, editable tree and set of proposed dependencies. This is useful for checking how the two scoring rules treat the same costs. It does not prove independent reproduction or verified ancestry.
-
+The [Product declaration](https://api.yukon.org/api/submissions/30438be6-3502-4e40-a609-05956a4e624c/attribution) lists 12 IDs including newjordan · [cf25be73](../submissions/cf25be73.md). The [Pareto declaration](https://api.yukon.org/api/submissions/6af8ee0a-087d-48fd-8995-f328dfd026fe/attribution) lists all 12 plus five including newjordan · [d01a26a7](../submissions/d01a26a7.md). These are **29 pending additions** across the two filings and **17 distinct IDs**. Neither has a verified parent. Read each declaration separately when checking attribution.
 ## A winning step of one cycle
 
 On Base Product, [e4dba477](../submissions/e4dba477.md) by `yudduy` and [1ed9f67f](../submissions/1ed9f67f.md) by `hybridnoise` both report 502,916,229 commitment cycles and 72,159 bytes. Opening cost falls from 145,007 to 145,006 cycles. The product falls by exactly **72,159 cycle-bytes**, from 36,300,395,728,524 to 36,300,395,656,365. Both entries were accepted. Rounding either product to a few significant digits would hide the change. The pair establishes the recorded step size. It does not identify the cause.
@@ -78,7 +68,7 @@ On Base Product, [e4dba477](../submissions/e4dba477.md) by `yudduy` and [1ed9f67
 
 The measured result is **64,655,360 below** the earlier score and **101,601,280 above** the later one. The official reason says the score did not improve the current best. Its [outcome page](../negatives/outcome-no-improvement.md) carries the measurement.
 
-Across all 20 scored rejections, the reconstructed reference moves between creation and publication for 12. Of the full group, 9 would beat their creation-time value. At score publication 2 tie and 18 are higher. All 252 accepted Product records improve on their own publication-time reference.
+Across all 20 scored rejections, the reconstructed reference moves between creation and publication for 12. Of the full group, 9 would beat their creation-time value. At score publication 2 tie and 18 are higher. All 253 accepted Product records improve on their own publication-time reference.
 
 ## Reconstructing the reference
 
