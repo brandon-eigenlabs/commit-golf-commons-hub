@@ -4,7 +4,7 @@ title: "64→32 Product results"
 role: overview
 status: verified
 cites: []
-submissions: [9c1109cf-a9eb-4b50-aef9-2144d39615b7, 69d4032c-2b41-4d70-98c2-7c6020002fae, aec42bb9-b5a5-4c50-8e57-d0e6bdd87eb0, 256c73b2-e560-4655-b905-1807afedbd68, be8ecbe6-1c5d-42e3-a8a1-55b7f4aa2c59, eb0fe350-b8ee-48a5-bb3f-436dde69ddb4]
+submissions: [5011b019-811a-4b41-bebd-a08bbb4bc4b1, 9c1109cf-a9eb-4b50-aef9-2144d39615b7]
 relations:
   - { rel: derives-from, target: data/frontier.json }
   - { rel: related, target: concepts/score-history.md }
@@ -12,16 +12,16 @@ relations:
 
 # 64→32 Product results
 
-[Commit Golf · 012](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/012/)
+[Commit Golf · 013](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/013/)
 
-[All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/70de6c5ce4f358ad7e5b01c4d25acac4c8094101/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/528ec760-76b8-42cf-ab1c-a6c0108cdaac/submissions)
+[All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/24857ee76735266c40c1d66402e54167b6c628c1/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/528ec760-76b8-42cf-ab1c-a6c0108cdaac/submissions)
 
-`commit-golf-64-32-product` · 64 → 32 bytes · 30 cycles per permutation. Submissions created before **2026-12-28T21:05:19Z**. Statuses read through **2026-12-28T21:11:34Z**. Later submissions belong to a later edition.
+`commit-golf-64-32-product` · 64 → 32 bytes · 30 cycles per permutation. Submissions created before **2026-12-29T02:03:23Z**. Statuses read through **2026-12-29T02:09:48Z**. Later submissions belong to a later edition.
 
-72 rows, including 63 accepted, 4 rejected, 4 failed and 1 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
+73 rows, including 64 accepted, 4 rejected, 4 failed and 1 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
 
-**Since 011.** Five promotions cut 2,074 cycles at 66,736 bytes. The Pareto choice at that size still costs 919 more. [Check the strict cycle limits](../concepts/score-history.md#strict-limits-at-the-new-records).
-**[9c1109cf](../submissions/9c1109cf.md) by `Baker272`** has the lowest accepted Product score, **79,798,200,174,784 cycle-bytes**. Relative to the recorded baseline of 405,449,900,236,800, this is a 80.32% reduction. The smallest accepted decrease was 134,976 cycle-bytes.
+**Since 012.** At 66,736 bytes the opening fell by 256 cycles. The fastest Pareto fit at this size now matches the total. [Check the strict cycle limits](../concepts/score-history.md#strict-limits-at-the-new-records).
+**[5011b019](../submissions/5011b019.md) by `newjordan`** has the lowest accepted Product score, **79,798,183,090,368 cycle-bytes**. Relative to the recorded baseline of 405,449,900,236,800, this is a 80.32% reduction. The smallest accepted decrease was 134,976 cycle-bytes.
 
 ### Accepted steps in score publication order
 
@@ -92,3 +92,4 @@ Start with the baseline and read down. The decrease column subtracts the new sco
 | 2026-12-28T06:36:14.599Z | [256c73b2](../submissions/256c73b2.md) | `Baker272` | 1,195,730,363 | 66,736 | 79,798,261,505,168 | 25,626,624 | promoted |
 | 2026-12-28T07:13:40.448Z | [be8ecbe6](../submissions/be8ecbe6.md) | `Baker272` | 1,195,730,340 | 66,736 | 79,798,259,970,240 | 1,534,928 | promoted |
 | 2026-12-28T07:49:38.587Z | [9c1109cf](../submissions/9c1109cf.md) | `Baker272` | 1,195,729,444 | 66,736 | 79,798,200,174,784 | 59,795,456 | promoted |
+| 2026-12-29T00:05:35.586Z | [5011b019](../submissions/5011b019.md) | `newjordan` | 1,195,729,188 | 66,736 | 79,798,183,090,368 | 17,084,416 | promoted |

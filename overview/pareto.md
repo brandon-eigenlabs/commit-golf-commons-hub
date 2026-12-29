@@ -4,7 +4,7 @@ title: "Base Pareto results"
 role: overview
 status: verified
 cites: []
-submissions: [6484af4b-e228-4644-aa7f-08fc70e648c2, 2ea797fe-58df-4074-aeb7-db9b24de5702, 808e69eb-41bc-4dc5-8645-33c41e3a2a2d, c7f8991d-e4d9-4ae9-a025-afc5c6476809, 0bd01f9a-e0c4-4c37-b37d-7f3512f9d865, 3dcb2e50-7873-4a72-964a-505cbf7d1ea2, 636a99d5-fea2-43bd-aba8-be04f96ffd1e, 980a684d-4747-4ead-84ce-6d9b5e00cc92, 02ef31db-fd1c-43bd-aa90-4e372ecc1134, 538580d0-2640-49c6-a771-866357a23312, 86f3faa5-83a5-4c2d-a863-1de466a23f6c, 9e9704ee-8bb8-4344-b0ca-6dfe1be5c382, c11398f2-7943-46ae-b57d-76b98c0983f9, da46883c-9e0c-474e-b44b-8adbb8abf657]
+submissions: [6484af4b-e228-4644-aa7f-08fc70e648c2, 4188f8e6-de24-400c-a078-50ddd9dc9ab5, 86f3faa5-83a5-4c2d-a863-1de466a23f6c, 26f4e5a0-2ebf-4e77-a282-035cb611c29c, c11398f2-7943-46ae-b57d-76b98c0983f9]
 relations:
   - { rel: derives-from, target: data/frontier.json }
   - { rel: related, target: concepts/proof-budget.md }
@@ -12,15 +12,15 @@ relations:
 
 # Base Pareto results
 
-[Commit Golf · 012](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/012/)
+[Commit Golf · 013](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/013/)
 
 [All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/0585bfb7ab74cad0be5d213dcdb20b433dffebb2/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/64c0960b-a466-4bde-99d1-d084728fb2da/submissions)
 
-`pareto` · 64 → 32 bytes · 8 cycles per permutation. Submissions created before **2026-12-28T21:05:19Z**. Statuses read through **2026-12-28T21:11:34Z**. Later submissions belong to a later edition.
+`pareto` · 64 → 32 bytes · 8 cycles per permutation. Submissions created before **2026-12-29T02:03:23Z**. Statuses read through **2026-12-29T02:09:48Z**. Later submissions belong to a later edition.
 
-472 rows, including 445 accepted, 0 rejected, 23 failed and 4 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
+473 rows, including 446 accepted, 0 rejected, 23 failed and 4 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
 
-**Since 011.** The smallest proof now fits at 65,207 bytes. This changes both sides of the former 65,273-byte tie. [Check byte limits and ties](../concepts/proof-budget.md#which-budgets-changed).
+**Since 012.** For 72,159 through 76,799 bytes, the new fastest fit saves 15,603 cycles. [Check byte limits and ties](../concepts/proof-budget.md#which-budgets-changed).
 The **34 nondominated IDs** run from [6484af4b](../submissions/6484af4b.md) by `Baker272` at 464,736,907 cycles to [c7f8991d](../submissions/c7f8991d.md) by `lucasan123` at 65,207 bytes. At [80 KiB](../concepts/proof-budget.md) the fewest cycles come from [c11398f2](../submissions/c11398f2.md).
 
 ### Accepted boundary in cycle order
@@ -33,7 +33,7 @@ Read down to exchange more cycles for fewer proof bytes. Both columns are minimi
 | [d6adfabf](https://api.yukon.org/api/submissions/d6adfabf-f3bb-4c09-8eb2-1c13cb6f5b21) | `yukonautominer` | 469,782,286 | 89,216 | no |
 | [c11398f2](../submissions/c11398f2.md) | `yukonautominer` | 492,436,919 | 81,408 | yes |
 | [26f4e5a0](../submissions/26f4e5a0.md) | `yukonautominer` | 498,462,471 | 76,800 | yes |
-| [86f3faa5](../submissions/86f3faa5.md) | `newjordan` | 503,034,869 | 72,159 | yes |
+| [4188f8e6](../submissions/4188f8e6.md) | `newjordan` | 503,019,266 | 72,159 | yes |
 | [538580d0](../submissions/538580d0.md) | `newjordan` | 505,151,677 | 71,903 | yes |
 | [2ea797fe](../submissions/2ea797fe.md) | `Baker272` | 598,074,524 | 71,424 | yes |
 | [02ef31db](../submissions/02ef31db.md) | `yukonautominer` | 598,089,928 | 70,400 | yes |
