@@ -4,7 +4,7 @@ title: "96→32 Product results"
 role: overview
 status: verified
 cites: []
-submissions: [30438be6-3502-4e40-a609-05956a4e624c]
+submissions: [d3ae78e2-bc07-4e53-b36d-c89bdc3cab46, cc9efaaa-219a-4598-b3fd-69917601f107, 8c581cf4-8bd2-4ef7-8dfc-61f1dcc2c384, 30438be6-3502-4e40-a609-05956a4e624c]
 relations:
   - { rel: derives-from, target: data/frontier.json }
   - { rel: related, target: concepts/score-history.md }
@@ -12,16 +12,16 @@ relations:
 
 # 96→32 Product results
 
-[Commit Golf · 016](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/016/)
+[Commit Golf · 017](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/017/)
 
-[All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/ddde390d246261794987e6be29d84d7dd16943b8/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/62350845-d2f2-4cc6-be40-dbad59447b6a/submissions)
+[All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/0f1f825922b5f36cab696f1e6b088c07ee9421d0/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/62350845-d2f2-4cc6-be40-dbad59447b6a/submissions)
 
-`commit-golf-96-32-product` · 96 → 32 bytes · 30 cycles per permutation. Submissions created before **2026-12-29T19:59:04Z**. Statuses read through **2026-12-29T20:47:15Z**. Later submissions belong to a later edition.
+`commit-golf-96-32-product` · 96 → 32 bytes · 30 cycles per permutation. Submissions created before **2026-12-30T01:56:40Z**. Statuses read through **2026-12-30T02:26:18Z**. Later submissions belong to a later edition.
 
-90 rows, including 83 accepted, 4 rejected, 3 failed and 0 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
+93 rows, including 86 accepted, 4 rejected, 3 failed and 0 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
 
-**Since 015.** The record at 69,353 bytes held. One cycle less at that size would beat it. [Check the strict cycle limits](../concepts/score-history.md#strict-limits-at-the-new-records).
-**[30438be6](../submissions/30438be6.md) by `GumbiiDigital`** has the lowest accepted Product score, **57,984,651,315,937 cycle-bytes**. Relative to the recorded baseline of 652,840,014,848,000, this is a 91.12% reduction. The smallest accepted decrease was 69,353 cycle-bytes.
+**Since 016.** The three promotions saved 6,733 cycles at 69,353 bytes. All 893 cycles of the last improvement came from opening. [Check the strict cycle limits](../concepts/score-history.md#strict-limits-at-the-new-records).
+**[d3ae78e2](../submissions/d3ae78e2.md) by `GumbiiDigital`** has the lowest accepted Product score, **57,984,184,362,188 cycle-bytes**. Relative to the recorded baseline of 652,840,014,848,000, this is a 91.12% reduction. The smallest accepted decrease was 69,353 cycle-bytes.
 
 ### Accepted steps in score publication order
 
@@ -112,3 +112,6 @@ Start with the baseline and read down. The decrease column subtracts the new sco
 | 2026-12-28T23:43:24.446Z | [b103cf1e](../submissions/b103cf1e.md) | `newjordan` | 836,099,374 | 69,353 | 57,985,999,885,022 | 69,353 | promoted |
 | 2026-12-29T00:40:15.724Z | [cf25be73](../submissions/cf25be73.md) | `newjordan` | 836,091,053 | 69,353 | 57,985,422,798,709 | 577,086,313 | promoted |
 | 2026-12-29T05:58:08.807Z | [30438be6](../submissions/30438be6.md) | `GumbiiDigital` | 836,079,929 | 69,353 | 57,984,651,315,937 | 771,482,772 | promoted |
+| 2026-12-29T21:23:02.356Z | [cc9efaaa](../submissions/cc9efaaa.md) | `newjordan` | 836,079,637 | 69,353 | 57,984,631,064,861 | 20,251,076 | promoted |
+| 2026-12-29T23:36:58.560Z | [8c581cf4](../submissions/8c581cf4.md) | `newjordan` | 836,074,089 | 69,353 | 57,984,246,294,417 | 384,770,444 | promoted |
+| 2026-12-30T02:08:10.316Z | [d3ae78e2](../submissions/d3ae78e2.md) | `GumbiiDigital` | 836,073,196 | 69,353 | 57,984,184,362,188 | 61,932,229 | promoted |
