@@ -13,9 +13,9 @@ relations:
 
 # Reproduce the tables offline
 
-[Commit Golf · 018](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/018/)
+[Commit Golf · 019](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/019/)
 
-Start at the root of the verified [wiki-018](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/tree/wiki-018) tree. Save the following example outside the tree and run it from that root with Python 3.11 or newer. It reads [one local data file](../data/records.json) and uses integer arithmetic.
+Start at the root of the verified [wiki-019](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/tree/wiki-019) tree. Save the following example outside the tree and run it from that root with Python 3.11 or newer. It reads [one local data file](../data/records.json) and uses integer arithmetic.
 
 ```python
 import json
@@ -76,12 +76,12 @@ for track, rules in data["track_contracts"].items():
 ## Expected output
 
 ```text
-Outcomes [('accepted', 929), ('cancelled', 17), ('failed', 51), ('rejected', 24)]
-product 110 36296514656709 14
+Outcomes [('accepted', 934), ('cancelled', 17), ('failed', 51), ('rejected', 24)]
+product 111 36296514440232 14
 pareto 450 34 492436919 ['c11398f2']
-commit-golf-64-32-product 68 79798092062464 3
-commit-golf-64-32-pareto 99 10 1184613748 ['f975c880']
-commit-golf-96-32-product 86 57984184362188 3
+commit-golf-64-32-product 70 79798057893632 3
+commit-golf-64-32-pareto 100 10 1184613748 ['f975c880']
+commit-golf-96-32-product 87 57984184292835 3
 commit-golf-96-32-pareto 116 23 823718126 ['8c865934']
 ```
 

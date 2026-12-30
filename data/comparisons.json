@@ -2,14 +2,14 @@
   "schema": "commit-golf-comparisons/1",
   "challenge": "eigenlabs/commit-golf",
   "licence": "CC0-1.0",
-  "captured_at": "2026-12-30T08:18:25.039017Z",
-  "created_before": "2026-12-30T08:03:12Z",
+  "captured_at": "2026-12-30T20:19:37.814820Z",
+  "created_before": "2026-12-30T19:58:49Z",
   "tracks": {
     "product": {
-      "accepted": 110,
+      "accepted": 111,
       "mode": "scalar",
       "selected": [
-        "28db920a-79f6-43ed-a8a9-f8b15fb14cc9"
+        "ac703078-b48c-4c74-b8b3-34afe0a2bd84"
       ],
       "scored_history": [
         "c283c35a-98fc-4898-a64d-f586abfcee44",
@@ -135,7 +135,8 @@
         "91dc2980-8134-41be-a6e3-bf79a1ba2b24",
         "ed6b7c15-fefa-4ce7-b660-9233f79f5037",
         "701885d1-71e5-4f3f-897a-bcc8416d0a81",
-        "28db920a-79f6-43ed-a8a9-f8b15fb14cc9"
+        "28db920a-79f6-43ed-a8a9-f8b15fb14cc9",
+        "ac703078-b48c-4c74-b8b3-34afe0a2bd84"
       ],
       "fastest_at_81920": null
     },
@@ -184,10 +185,10 @@
       ]
     },
     "commit-golf-64-32-product": {
-      "accepted": 68,
+      "accepted": 70,
       "mode": "scalar",
       "selected": [
-        "685d0335-7974-44af-959d-64dfdb0853e3"
+        "4cabec7f-d70c-4164-b2fe-7ff7cf780abe"
       ],
       "scored_history": [
         "94cf09fa-fc8d-43a0-a06b-c90cbccf16d6",
@@ -260,17 +261,19 @@
         "82637605-d020-4a02-a025-18ad3e83d9a2",
         "9f617512-a6a5-4f28-89a8-c9fda852e439",
         "8a82be08-c700-4ae8-9395-205f2a29591a",
-        "685d0335-7974-44af-959d-64dfdb0853e3"
+        "685d0335-7974-44af-959d-64dfdb0853e3",
+        "9e727556-eded-4095-bd96-7f1675dcb501",
+        "4cabec7f-d70c-4164-b2fe-7ff7cf780abe"
       ],
       "fastest_at_81920": null
     },
     "commit-golf-64-32-pareto": {
-      "accepted": 99,
+      "accepted": 100,
       "mode": "pareto",
       "selected": [
         "f975c880-f102-46dc-aa12-e1354b1d0b54",
         "754d973d-274d-48bb-9f7a-eb58bb82244f",
-        "a11a3771-d080-4db9-8834-3034b8dc046d",
+        "66f1706d-cd22-4378-9c9c-cef5a1fcc8c9",
         "cace302d-e895-44bd-b575-01419f326aa4",
         "25bf89af-d279-46ba-9cef-6778129c7a4f",
         "825aa6bb-a5e7-4f6d-bbd1-eb5d587c8a05",
@@ -285,10 +288,10 @@
       ]
     },
     "commit-golf-96-32-product": {
-      "accepted": 86,
+      "accepted": 87,
       "mode": "scalar",
       "selected": [
-        "d3ae78e2-bc07-4e53-b36d-c89bdc3cab46"
+        "58610826-1c5f-4c1d-8016-66026eb9a008"
       ],
       "scored_history": [
         "5bdec54a-8989-4807-9a7d-dd4d0e2c610c",
@@ -379,7 +382,8 @@
         "30438be6-3502-4e40-a609-05956a4e624c",
         "cc9efaaa-219a-4598-b3fd-69917601f107",
         "8c581cf4-8bd2-4ef7-8dfc-61f1dcc2c384",
-        "d3ae78e2-bc07-4e53-b36d-c89bdc3cab46"
+        "d3ae78e2-bc07-4e53-b36d-c89bdc3cab46",
+        "58610826-1c5f-4c1d-8016-66026eb9a008"
       ],
       "fastest_at_81920": null
     },
@@ -535,6 +539,7 @@
     {"artifact_digest":"c447ba9d015317c4ae9eae921ad23713b2f731b3a432fadd67a59e2176fde30b","submission_ids":["7c494600-66d0-40dd-876b-92f29b8af512","a43cf634-ae4e-46e2-b79e-9f4f0b10571b"],"distinct_cost_pairs":1},
     {"artifact_digest":"c5c5dc215cf95fc608cc785331757046cbbbc2b840dffc7caa6518de1f1bb778","submission_ids":["87b10c69-7e1e-45d4-91a5-0395082cd3b4","a508d365-db30-4a7e-b5e9-5ad069f69e14"],"distinct_cost_pairs":1},
     {"artifact_digest":"c6d7920b8b99ca3dadfc1f629c7a73d768c103d307e07fdf7a9b249b719aa070","submission_ids":["1c5437e3-e0a9-4f60-8d55-7032d45dadec","e0006d33-2e55-44fb-801b-068565bf7c09"],"distinct_cost_pairs":1},
+    {"artifact_digest":"c774962855d87ac1b135919d63d7c81cb1b105fd2cac3dfac813fa175ac68824","submission_ids":["4cabec7f-d70c-4164-b2fe-7ff7cf780abe","66f1706d-cd22-4378-9c9c-cef5a1fcc8c9"],"distinct_cost_pairs":1},
     {"artifact_digest":"ca46c281981bce0a1cf039c1a4cf32b5439096fc9b2e41831dec3f67beaed4b3","submission_ids":["6d36a5c6-973a-48ed-a44e-de5ac1d41e5f","e678839b-4ac1-47a1-8f58-b74f0f3884c5"],"distinct_cost_pairs":1},
     {"artifact_digest":"caaca8d7631819019d75805a8f30214f665d06cc30206bd83fe1d7514332f13c","submission_ids":["97fc9f3f-2041-42b7-afcc-b6b102ed566f","ef783611-8ae8-42c2-b62e-9be10ecf3ef0"],"distinct_cost_pairs":1},
     {"artifact_digest":"cc89c738356be41bd85a01f4def9d25fbe80ae6b3096ff7f8ec14eee818786a3","submission_ids":["121f372c-0221-45e9-a17a-7ba47afb343a","cc9efaaa-219a-4598-b3fd-69917601f107"],"distinct_cost_pairs":1},

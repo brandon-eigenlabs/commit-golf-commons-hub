@@ -4,7 +4,7 @@ title: "64→32 Product results"
 role: overview
 status: verified
 cites: []
-submissions: [685d0335-7974-44af-959d-64dfdb0853e3]
+submissions: [4cabec7f-d70c-4164-b2fe-7ff7cf780abe, 685d0335-7974-44af-959d-64dfdb0853e3, 9e727556-eded-4095-bd96-7f1675dcb501]
 relations:
   - { rel: derives-from, target: data/frontier.json }
   - { rel: related, target: concepts/score-history.md }
@@ -12,16 +12,16 @@ relations:
 
 # 64→32 Product results
 
-[Commit Golf · 018](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/018/)
+[Commit Golf · 019](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/019/)
 
-[All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/9b73c28540d725f4409ca783563e22e1a27e7be4/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/528ec760-76b8-42cf-ab1c-a6c0108cdaac/submissions)
+[All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/3b06a34de0db813d972ce74d7d899af340555bbd/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/528ec760-76b8-42cf-ab1c-a6c0108cdaac/submissions)
 
-`commit-golf-64-32-product` · 64 → 32 bytes · 30 cycles per permutation. Submissions created before **2026-12-30T08:03:12Z**. Statuses read through **2026-12-30T08:18:25Z**. Later submissions belong to a later edition.
+`commit-golf-64-32-product` · 64 → 32 bytes · 30 cycles per permutation. Submissions created before **2026-12-30T19:58:49Z**. Statuses read through **2026-12-30T20:19:37Z**. Later submissions belong to a later edition.
 
-77 rows, including 68 accepted, 4 rejected, 4 failed and 1 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
+79 rows, including 70 accepted, 4 rejected, 4 failed and 1 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
 
-**Since 017.** The 66,736-byte record held. Use the 30-cycle price for this comparison. [Check the strict cycle limits](../concepts/score-history.md#strict-limits-at-the-new-records).
-**[685d0335](../submissions/685d0335.md) by `GumbiiDigital`** has the lowest accepted Product score, **79,798,092,062,464 cycle-bytes**. Relative to the recorded baseline of 405,449,900,236,800, this is a 80.32% reduction. The smallest accepted decrease was 134,976 cycle-bytes.
+**Since 018.** At 30 cycles per permutation, staccDOTsol saved 384 opening cycles and rajdeep-singha saved a further 128. All three results use 66,736 bytes. [Check the strict cycle limits](../concepts/score-history.md#strict-limits-at-the-new-records).
+**[4cabec7f](../submissions/4cabec7f.md) by `rajdeep-singha`** has the lowest accepted Product score, **79,798,057,893,632 cycle-bytes**. Relative to the recorded baseline of 405,449,900,236,800, this is a 80.32% reduction. The smallest accepted decrease was 134,976 cycle-bytes.
 
 ### Accepted steps in score publication order
 
@@ -97,3 +97,5 @@ Start with the baseline and read down. The decrease column subtracts the new sco
 | 2026-12-29T22:15:22.577Z | [9f617512](../submissions/9f617512.md) | `newjordan` | 1,195,728,204 | 66,736 | 79,798,117,422,144 | 8,608,944 | promoted |
 | 2026-12-29T23:04:31.220Z | [8a82be08](../submissions/8a82be08.md) | `newjordan` | 1,195,727,950 | 66,736 | 79,798,100,471,200 | 16,950,944 | promoted |
 | 2026-12-30T01:36:48.493Z | [685d0335](../submissions/685d0335.md) | `GumbiiDigital` | 1,195,727,824 | 66,736 | 79,798,092,062,464 | 8,408,736 | promoted |
+| 2026-12-30T15:04:38.058Z | [9e727556](../submissions/9e727556.md) | `staccDOTsol` | 1,195,727,440 | 66,736 | 79,798,066,435,840 | 25,626,624 | promoted |
+| 2026-12-30T18:15:55.928Z | [4cabec7f](../submissions/4cabec7f.md) | `rajdeep-singha` | 1,195,727,312 | 66,736 | 79,798,057,893,632 | 8,542,208 | promoted |

@@ -4,7 +4,7 @@ title: "Base Product results"
 role: overview
 status: verified
 cites: []
-submissions: [28db920a-79f6-43ed-a8a9-f8b15fb14cc9, 701885d1-71e5-4f3f-897a-bcc8416d0a81, 91dc2980-8134-41be-a6e3-bf79a1ba2b24]
+submissions: [ac703078-b48c-4c74-b8b3-34afe0a2bd84, 28db920a-79f6-43ed-a8a9-f8b15fb14cc9]
 relations:
   - { rel: derives-from, target: data/frontier.json }
   - { rel: related, target: concepts/score-history.md }
@@ -12,16 +12,16 @@ relations:
 
 # Base Product results
 
-[Commit Golf · 018](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/018/)
+[Commit Golf · 019](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/019/)
 
-[All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/9b73c28540d725f4409ca783563e22e1a27e7be4/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/b469bf0b-606b-4b74-a219-af3b5bbe3c6f/submissions)
+[All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/3b06a34de0db813d972ce74d7d899af340555bbd/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/b469bf0b-606b-4b74-a219-af3b5bbe3c6f/submissions)
 
-`product` · 64 → 32 bytes · 8 cycles per permutation. Submissions created before **2026-12-30T08:03:12Z**. Statuses read through **2026-12-30T08:18:25Z**. Later submissions belong to a later edition.
+`product` · 64 → 32 bytes · 8 cycles per permutation. Submissions created before **2026-12-30T19:58:49Z**. Statuses read through **2026-12-30T20:19:37Z**. Later submissions belong to a later edition.
 
-146 rows, including 110 accepted, 16 rejected, 8 failed and 12 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
+147 rows, including 111 accepted, 16 rejected, 8 failed and 12 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
 
-**Since 017.** At 8 cycles per permutation, GumbiiDigital’s new Base record saves 255 opening cycles at unchanged size and commitment cost. At one extra byte it would need a further 6,971 cycles of savings to win. [Check the strict cycle limits](../concepts/score-history.md#strict-limits-at-the-new-records).
-**[28db920a](../submissions/28db920a.md) by `GumbiiDigital`** has the lowest accepted Product score, **36,296,514,656,709 cycle-bytes**. Relative to the recorded baseline of 405,449,900,236,800, this is a 91.05% reduction. The smallest accepted decrease was 72,159 cycle-bytes.
+**Since 018.** At 8 cycles per permutation, staccDOTsol saved three opening cycles at the previous record size. The fastest Base Pareto result at this budget still costs three more cycles. [Check the strict cycle limits](../concepts/score-history.md#strict-limits-at-the-new-records).
+**[ac703078](../submissions/ac703078.md) by `staccDOTsol`** has the lowest accepted Product score, **36,296,514,440,232 cycle-bytes**. Relative to the recorded baseline of 405,449,900,236,800, this is a 91.05% reduction. The smallest accepted decrease was 72,159 cycle-bytes.
 
 ### Accepted steps in score publication order
 
@@ -139,3 +139,4 @@ Start with the baseline and read down. The decrease column subtracts the new sco
 | 2026-12-29T23:10:06.976Z | [ed6b7c15](../submissions/ed6b7c15.md) | `newjordan` | 503,017,817 | 72,159 | 36,297,262,656,903 | 72,159 | promoted |
 | 2026-12-30T01:13:01.170Z | [701885d1](../submissions/701885d1.md) | `newjordan` | 503,007,706 | 72,159 | 36,296,533,057,254 | 729,599,649 | promoted |
 | 2026-12-30T04:20:25.601Z | [28db920a](../submissions/28db920a.md) | `GumbiiDigital` | 503,007,451 | 72,159 | 36,296,514,656,709 | 18,400,545 | promoted |
+| 2026-12-30T15:22:51.175Z | [ac703078](../submissions/ac703078.md) | `staccDOTsol` | 503,007,448 | 72,159 | 36,296,514,440,232 | 216,477 | promoted |
