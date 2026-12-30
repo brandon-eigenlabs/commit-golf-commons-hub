@@ -4,7 +4,7 @@ title: "Base Pareto results"
 role: overview
 status: verified
 cites: []
-submissions: [6484af4b-e228-4644-aa7f-08fc70e648c2, ad83d0f4-f87c-434b-be3a-06cb90f640d6, 672cc0a6-d218-409c-95ea-97fd15b4eb75, 281c6de3-2256-46e2-a3a8-2d02ca216545, 26f4e5a0-2ebf-4e77-a282-035cb611c29c, 538580d0-2640-49c6-a771-866357a23312, c11398f2-7943-46ae-b57d-76b98c0983f9]
+submissions: [6484af4b-e228-4644-aa7f-08fc70e648c2, 65851e95-ff3c-44cf-b5ce-18a82d84b47a, 672cc0a6-d218-409c-95ea-97fd15b4eb75, 281c6de3-2256-46e2-a3a8-2d02ca216545, 26f4e5a0-2ebf-4e77-a282-035cb611c29c, 538580d0-2640-49c6-a771-866357a23312, c11398f2-7943-46ae-b57d-76b98c0983f9]
 relations:
   - { rel: derives-from, target: data/frontier.json }
   - { rel: related, target: concepts/proof-budget.md }
@@ -12,15 +12,15 @@ relations:
 
 # Base Pareto results
 
-[Commit Golf · 017](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/017/)
+[Commit Golf · 018](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/018/)
 
 [All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/0585bfb7ab74cad0be5d213dcdb20b433dffebb2/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/64c0960b-a466-4bde-99d1-d084728fb2da/submissions)
 
-`pareto` · 64 → 32 bytes · 8 cycles per permutation. Submissions created before **2026-12-30T01:56:40Z**. Statuses read through **2026-12-30T02:26:18Z**. Later submissions belong to a later edition.
+`pareto` · 64 → 32 bytes · 8 cycles per permutation. Submissions created before **2026-12-30T08:03:12Z**. Statuses read through **2026-12-30T08:18:25Z**. Later submissions belong to a later edition.
 
-476 rows, including 449 accepted, 0 rejected, 23 failed and 4 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
+477 rows, including 450 accepted, 0 rejected, 23 failed and 4 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
 
-**Since 016.** At 72,159 through 76,799 bytes, newjordan’s latest result saves 10,112 cycles over the prior choice. Neither neighbor changed. [Check byte limits and ties](../concepts/proof-budget.md#which-budgets-changed).
+**Since 017.** At 72,159 through 76,799 bytes, GumbiiDigital’s new filing saves 255 cycles over the previous fastest fit. Both neighboring choices held. [Check byte limits and ties](../concepts/proof-budget.md#which-budgets-changed).
 The **34 nondominated IDs** run from [6484af4b](../submissions/6484af4b.md) by `Baker272` at 464,736,907 cycles to [c7f8991d](../submissions/c7f8991d.md) by `lucasan123` at 65,207 bytes. At [80 KiB](../concepts/proof-budget.md) the fewest cycles come from [c11398f2](../submissions/c11398f2.md).
 
 ### Accepted boundary in cycle order
@@ -33,7 +33,7 @@ Read down to exchange more cycles for fewer proof bytes. Both columns are minimi
 | [d6adfabf](https://api.yukon.org/api/submissions/d6adfabf-f3bb-4c09-8eb2-1c13cb6f5b21) | `yukonautominer` | 469,782,286 | 89,216 | no |
 | [c11398f2](../submissions/c11398f2.md) | `yukonautominer` | 492,436,919 | 81,408 | yes |
 | [26f4e5a0](../submissions/26f4e5a0.md) | `yukonautominer` | 498,462,471 | 76,800 | yes |
-| [672cc0a6](../submissions/672cc0a6.md) | `newjordan` | 503,007,706 | 72,159 | yes |
+| [65851e95](../submissions/65851e95.md) | `GumbiiDigital` | 503,007,451 | 72,159 | yes |
 | [538580d0](../submissions/538580d0.md) | `newjordan` | 505,151,677 | 71,903 | yes |
 | [2ea797fe](../submissions/2ea797fe.md) | `Baker272` | 598,074,524 | 71,424 | yes |
 | [02ef31db](../submissions/02ef31db.md) | `yukonautominer` | 598,089,928 | 70,400 | yes |

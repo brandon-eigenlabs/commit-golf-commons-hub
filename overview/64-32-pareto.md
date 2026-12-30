@@ -4,7 +4,7 @@ title: "64→32 Pareto results"
 role: overview
 status: verified
 cites: []
-submissions: [f975c880-f102-46dc-aa12-e1354b1d0b54, 86885787-f808-48d8-82d7-011e21a6c2a1, 8915e1fe-0826-447c-886b-9787109a8d8a, a11a3771-d080-4db9-8834-3034b8dc046d, f86a6fd4-ccf3-4ff7-b8ad-8a3236fbba7e, 754d973d-274d-48bb-9f7a-eb58bb82244f, cace302d-e895-44bd-b575-01419f326aa4]
+submissions: [f975c880-f102-46dc-aa12-e1354b1d0b54, a11a3771-d080-4db9-8834-3034b8dc046d]
 relations:
   - { rel: derives-from, target: data/frontier.json }
   - { rel: related, target: concepts/proof-budget.md }
@@ -12,15 +12,15 @@ relations:
 
 # 64→32 Pareto results
 
-[Commit Golf · 017](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/017/)
+[Commit Golf · 018](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/018/)
 
 [All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/ab6bd9fdd6c296b942926bfeeaa6e4c1f172a673/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/b704b411-fba9-490e-8405-acdbee3e8ed4/submissions)
 
-`commit-golf-64-32-pareto` · 64 → 32 bytes · 30 cycles per permutation. Submissions created before **2026-12-30T01:56:40Z**. Statuses read through **2026-12-30T02:26:18Z**. Later submissions belong to a later edition.
+`commit-golf-64-32-pareto` · 64 → 32 bytes · 30 cycles per permutation. Submissions created before **2026-12-30T08:03:12Z**. Statuses read through **2026-12-30T08:18:25Z**. Later submissions belong to a later edition.
 
 101 rows, including 99 accepted, 0 rejected, 2 failed and 0 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
 
-**Since 016.** From 66,736 through 71,679 bytes the new minimum saves 509 cycles. At 71,680, the choice in 016 still wins. [Check byte limits and ties](../concepts/proof-budget.md#which-budgets-changed).
+**Since 017.** Every choice held. The unrestricted winner fits in 80 KiB. [Check byte limits and ties](../concepts/proof-budget.md#which-budgets-changed).
 The **10 nondominated IDs** run from [f975c880](../submissions/f975c880.md) by `Baker272` at 1,184,613,748 cycles to [ab88fa91](../submissions/ab88fa91.md) by `Baker272` at 65,267 bytes. At [80 KiB](../concepts/proof-budget.md) the fewest cycles come from [f975c880](../submissions/f975c880.md).
 
 ### Accepted boundary in cycle order

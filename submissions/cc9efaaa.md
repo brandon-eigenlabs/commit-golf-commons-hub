@@ -15,9 +15,9 @@ relations:
 
 # 96→32 Product · cc9efaaa
 
-[Commit Golf · 017](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/017/)
+[Commit Golf · 018](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/018/)
 
-**Promoted. Saved 292 cycles at the same size against 30438be6.**
+**Comparison retained from 017**
 
 | Field | Public evidence |
 |---|---|
@@ -45,7 +45,7 @@ The last lower-is-better reference before publication was [30438be6](https://api
 
 The submitted and promoted revision IDs match. Yukon supplies no evaluated commit field value here. The commit in the metric record matches the submitted revision.
 
-[How the reference was chosen](../concepts/score-history.md) [Compare the promotion history, matching costs and strict limits in 017](../concepts/score-history.md#three-records-at-unchanged-sizes). [Check the full budget comparison with 016](../concepts/proof-budget.md#which-budgets-changed).
+[How the reference was chosen](../concepts/score-history.md)
 
 ## Trace the comparison
 
