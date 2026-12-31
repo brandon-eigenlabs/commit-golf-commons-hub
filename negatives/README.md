@@ -2,18 +2,18 @@
 
 [Home](../README.md) · [Evidence and coverage](../COMMONS.md) · [Contribute back](../COMMONS.md#contribute-back)
 
-Submissions created before **2026-12-31T14:00:00Z**. Statuses read through **2026-12-31T14:17:12Z**. Later submissions belong to a later edition.
+Submissions created before **2026-12-31T20:00:00Z**. Statuses read through **2026-12-31T20:15:53Z**. Later submissions belong to a later edition.
 
-**99 outside the accepted set.** 27 rejected, 55 failed and 17 cancelled. No row is pending in this cohort. Of the 99 unaccepted submissions, 23 have an official measurement. The other 76 have none.
+**100 outside the accepted set.** 27 rejected, 56 failed and 17 cancelled. No row is pending in this cohort. Of the 100 unaccepted submissions, 23 have an official measurement. The other 77 have none.
 
 **A result can improve on an earlier score and still lose.** Of 23 measured rejections, 12 beat the reconstructed Product reference at creation. By score publication, 3 tied the reference and 20 were worse across the entire measured group. Inspect [the timeline](../concepts/score-history.md) before treating the first comparison as decisive. These rows remain outside accepted standings.
 
-**A different kind of evidence.** Of 55 failed runs, 42 yielded one named step and a checked exit line. For the remainder the correct reading is “no verdict recorded” for the step. The platform status remains `failed`. Read the individual reason on an unchanged submission. The same reason also occurs under `rejected`.
+**A different kind of evidence.** Of 56 failed runs, 43 yielded one named step and a checked exit line. For the remainder the correct reading is “no verdict recorded” for the step. The platform status remains `failed`. Read the individual reason on an unchanged submission. The same reason also occurs under `rejected`.
 
 | Evidence | Status | Scope |
 |---|---|---|
 | [Cancelled submissions](../negatives/outcome-cancelled.md) | `unaccepted-lead` | 17 rows |
-| [The benchmark step failed](../negatives/outcome-failed-benchmark.md) | `unaccepted-lead` | 25 rows |
+| [The benchmark step failed](../negatives/outcome-failed-benchmark.md) | `unaccepted-lead` | 26 rows |
 | [Verifier setup failed](../negatives/outcome-failed-setup.md) | `unaccepted-lead` | 7 rows |
 | [The verifier VM did not start successfully](../negatives/outcome-failed-startup.md) | `unaccepted-lead` | 10 rows |
 | [No code changes, failed](../negatives/outcome-failed-unchanged.md) | `unaccepted-lead` | 7 rows |

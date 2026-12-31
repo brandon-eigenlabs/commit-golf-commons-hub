@@ -15,9 +15,9 @@ relations:
 
 # 64→32 Product · e19deeb7
 
-[Commit Golf · 022](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/022/)
+[Commit Golf · 023](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/023/)
 
-**Comparison retained from 021**
+**Comparison retained from 022**
 
 | Field | Public evidence |
 |---|---|

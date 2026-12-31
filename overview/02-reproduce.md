@@ -13,9 +13,9 @@ relations:
 
 # Reproduce the tables offline
 
-[Commit Golf · 022](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/022/)
+[Commit Golf · 023](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/023/)
 
-Start at the root of the verified [wiki-022](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/tree/wiki-022) tree. Save the following example outside the tree and run it from that root with Python 3.11 or newer. It reads [one local data file](../data/records.json) and uses integer arithmetic.
+Start at the root of the verified [wiki-023](https://github.com/brandon-eigenlabs/commit-golf-commons-hub/tree/wiki-023) tree. Save the following example outside the tree and run it from that root with Python 3.11 or newer. It reads [one local data file](../data/records.json) and uses integer arithmetic.
 
 ```python
 import json
@@ -76,13 +76,13 @@ for track, rules in data["track_contracts"].items():
 ## Expected output
 
 ```text
-Outcomes [('accepted', 973), ('cancelled', 17), ('failed', 55), ('rejected', 27)]
+Outcomes [('accepted', 982), ('cancelled', 17), ('failed', 56), ('rejected', 27)]
 product 115 36067846674024 14
 pareto 452 34 492436919 ['c11398f2']
-commit-golf-64-32-product 83 79797886582320 5
-commit-golf-64-32-pareto 109 10 1184613748 ['f975c880']
-commit-golf-96-32-product 94 57984176178534 4
-commit-golf-96-32-pareto 120 23 823718126 ['8c865934']
+commit-golf-64-32-product 87 79797819312432 5
+commit-golf-64-32-pareto 112 10 1184613748 ['f975c880']
+commit-golf-96-32-product 95 57984175346298 4
+commit-golf-96-32-pareto 121 23 823718126 ['8c865934']
 ```
 
 Product output shows accepted count, final score and measured rejection count. Pareto output shows accepted count, nondominated IDs, fewest cycles under the 81,920-byte limit and the matching prefixes. Use full IDs from the data for joins. The prefixes are unique within this edition.
