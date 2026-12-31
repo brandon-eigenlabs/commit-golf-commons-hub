@@ -4,7 +4,7 @@ title: "96→32 Product results"
 role: overview
 status: verified
 cites: []
-submissions: [58610826-1c5f-4c1d-8016-66026eb9a008, d3ae78e2-bc07-4e53-b36d-c89bdc3cab46]
+submissions: [ea22dba2-1fa6-4691-b76d-ef92c547e5c4, 58610826-1c5f-4c1d-8016-66026eb9a008, 829a4668-5dcb-4e05-836f-8664b41725a7, a8204587-85a0-4426-ba25-702fe8b56066, fc22e48f-2575-44cd-810b-8b2f667d12c3, 30437511-d3e2-49ca-b708-ae637df2400a, 50b33925-a4bb-44ba-88b0-837f34dbe429, 783175e8-f763-40bb-a566-58a4a672e631]
 relations:
   - { rel: derives-from, target: data/frontier.json }
   - { rel: related, target: concepts/score-history.md }
@@ -12,20 +12,20 @@ relations:
 
 # 96→32 Product results
 
-[Commit Golf · 019](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/019/)
+[Commit Golf · 020](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/020/)
 
-[All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/3b06a34de0db813d972ce74d7d899af340555bbd/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/62350845-d2f2-4cc6-be40-dbad59447b6a/submissions)
+[All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/40f7d3a2a428ba6fb2d86c4e7dab975be5039b74/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/62350845-d2f2-4cc6-be40-dbad59447b6a/submissions)
 
-`commit-golf-96-32-product` · 96 → 32 bytes · 30 cycles per permutation. Submissions created before **2026-12-30T19:58:49Z**. Statuses read through **2026-12-30T20:19:37Z**. Later submissions belong to a later edition.
+`commit-golf-96-32-product` · 96 → 32 bytes · 30 cycles per permutation. Submissions created before **2026-12-31T02:15:00Z**. Statuses read through **2026-12-31T02:34:34Z**. Later submissions belong to a later edition.
 
-94 rows, including 87 accepted, 4 rejected, 3 failed and 0 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
+101 rows, including 93 accepted, 5 rejected, 3 failed and 0 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
 
-**Since 018.** At 30 cycles per permutation, staccDOTsol improved the product by 69,353 cycle-bytes. One opening cycle accounts for the whole difference. [Check the strict cycle limits](../concepts/score-history.md#strict-limits-at-the-new-records).
-**[58610826](../submissions/58610826.md) by `staccDOTsol`** has the lowest accepted Product score, **57,984,184,292,835 cycle-bytes**. Relative to the recorded baseline of 652,840,014,848,000, this is a 91.12% reduction. The smallest accepted decrease was 69,353 cycle-bytes.
+**Since 019.** At 30 cycles per permutation, six promotions saved a total of 114 cycles at 69,353 bytes. The last two scores appeared 90.256 seconds apart. [Check the strict cycle limits](../concepts/score-history.md#strict-limits-at-the-new-records).
+**[ea22dba2](../submissions/ea22dba2.md) by `staccDOTsol`** has the lowest accepted Product score, **57,984,176,386,593 cycle-bytes**. Relative to the recorded baseline of 652,840,014,848,000, this is a 91.12% reduction. The smallest accepted decrease was 69,353 cycle-bytes.
 
 ### Accepted steps in score publication order
 
-Start with the baseline and read down. The decrease column subtracts the new score from the prior reference. The 3 scored rejections remain in [the rejection register](../negatives/outcome-no-improvement.md). [Compare publication and promotion times](../concepts/score-history.md).
+Start with the baseline and read down. The decrease column subtracts the new score from the prior reference. The 4 scored rejections remain in [the rejection register](../negatives/outcome-no-improvement.md). [Compare publication and promotion times](../concepts/score-history.md).
 
 | Published UTC | ID | Credit | Cycles | Bytes | Product | Decrease | Promotion |
 |---|---|---|---:|---:|---:|---:|---|
@@ -116,3 +116,9 @@ Start with the baseline and read down. The decrease column subtracts the new sco
 | 2026-12-29T23:36:58.560Z | [8c581cf4](../submissions/8c581cf4.md) | `newjordan` | 836,074,089 | 69,353 | 57,984,246,294,417 | 384,770,444 | promoted |
 | 2026-12-30T02:08:10.316Z | [d3ae78e2](../submissions/d3ae78e2.md) | `GumbiiDigital` | 836,073,196 | 69,353 | 57,984,184,362,188 | 61,932,229 | promoted |
 | 2026-12-30T15:05:16.991Z | [58610826](../submissions/58610826.md) | `staccDOTsol` | 836,073,195 | 69,353 | 57,984,184,292,835 | 69,353 | promoted |
+| 2026-12-30T21:19:40.030Z | [829a4668](../submissions/829a4668.md) | `GumbiiDigital` | 836,073,193 | 69,353 | 57,984,184,154,129 | 138,706 | promoted |
+| 2026-12-30T22:54:47.694Z | [a8204587](../submissions/a8204587.md) | `staccDOTsol` | 836,073,190 | 69,353 | 57,984,183,946,070 | 208,059 | promoted |
+| 2026-12-30T23:55:40.246Z | [fc22e48f](../submissions/fc22e48f.md) | `staccDOTsol` | 836,073,116 | 69,353 | 57,984,178,813,948 | 5,132,122 | promoted |
+| 2026-12-31T01:06:43.421Z | [30437511](../submissions/30437511.md) | `staccDOTsol` | 836,073,100 | 69,353 | 57,984,177,704,300 | 1,109,648 | promoted |
+| 2026-12-31T02:12:15.864Z | [783175e8](../submissions/783175e8.md) | `GumbiiDigital` | 836,073,097 | 69,353 | 57,984,177,496,241 | 208,059 | promoted |
+| 2026-12-31T02:13:46.120Z | [ea22dba2](../submissions/ea22dba2.md) | `staccDOTsol` | 836,073,081 | 69,353 | 57,984,176,386,593 | 1,109,648 | promoted |

@@ -12,11 +12,11 @@ relations:
 
 # A measured score did not improve the standing
 
-[Commit Golf · 019](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/019/)
+[Commit Golf · 020](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/020/)
 
 [All outcomes](README.md) · [Machine-readable rows](../data/unaccepted.json) · [Corrections](../COMMONS.md#contribute-back)
 
-**20 records.** Yukon rejected this Product entry with an official score and the reason “score did not improve current best”. The prior score is the last better incumbent reconstructed from accepted score publications strictly before this row’s score time. A zero gap is a tie.
+**23 records.** Yukon rejected this Product entry with an official score and the reason “score did not improve current best”. The prior score is the last better incumbent reconstructed from accepted score publications strictly before this row’s score time. A zero gap is a tie.
 
 These measured submissions did not improve the best Product score on their respective tracks when judged. Recheck the published reference at the score time before comparing a separate attempt. The verdict settles only whether this result improved its own track at that decision.
 
@@ -42,3 +42,6 @@ These measured submissions did not improve the best Product score on their respe
 | [4e471f20-40d0-4672-adf2-4d5368b1e136](https://api.yukon.org/api/submissions/4e471f20-40d0-4672-adf2-4d5368b1e136) | 96→32 Product | benbuschmann | — | rejected | Score 652,840,014,848,000 · prior 81,525,939,191,808 · gap +571,314,075,656,192 · [History](../concepts/score-history.md) |
 | [914a5a16-28d8-44be-a18e-48ed0805fae5](https://api.yukon.org/api/submissions/914a5a16-28d8-44be-a18e-48ed0805fae5) | 96→32 Product | zereraz | — | rejected | Score 59,686,778,228,220 · prior 59,457,468,352,320 · gap +229,309,875,900 · [History](../concepts/score-history.md) |
 | [5b57e66e-6b18-4747-918d-9a8ff8b2bad6](https://api.yukon.org/api/submissions/5b57e66e-6b18-4747-918d-9a8ff8b2bad6) | 64→32 Product | yukonautominer | — | rejected | Score 82,156,149,207,960 · prior 82,151,013,561,440 · gap +5,135,646,520 · [History](../concepts/score-history.md) |
+| [01756885-ce8f-4e9a-8049-ab5156c4a8ea](https://api.yukon.org/api/submissions/01756885-ce8f-4e9a-8049-ab5156c4a8ea) | 64→32 Product | GumbiiDigital | — | rejected | Score 79,798,049,351,424 · prior 79,798,049,351,424 · gap +0 · [History](../concepts/score-history.md) |
+| [4cda44d8-2a75-4940-b43f-627cfa1cf1ef](https://api.yukon.org/api/submissions/4cda44d8-2a75-4940-b43f-627cfa1cf1ef) | 64→32 Product | GumbiiDigital | — | rejected | Score 79,798,040,809,216 · prior 79,798,006,640,384 · gap +34,168,832 · [History](../concepts/score-history.md) |
+| [50b33925-a4bb-44ba-88b0-837f34dbe429](https://api.yukon.org/api/submissions/50b33925-a4bb-44ba-88b0-837f34dbe429) | 96→32 Product | GumbiiDigital | — | rejected | Score 57,984,178,467,183 · prior 57,984,177,704,300 · gap +762,883 · [History](../concepts/score-history.md) |
