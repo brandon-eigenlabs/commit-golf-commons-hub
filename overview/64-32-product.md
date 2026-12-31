@@ -4,7 +4,7 @@ title: "64→32 Product results"
 role: overview
 status: verified
 cites: []
-submissions: [945a0978-fbfa-48c6-bf91-d092735c9c62, 49cbd3ae-7abd-4a67-8e11-af5c0557b45f, 2e434e40-5821-4341-8dad-c8ecacc5cef6, 172ea7eb-08ff-44c7-b76b-54d2d693bc22, 1e39d0aa-9ff1-46a7-a47c-b8a012a075d2]
+submissions: [54d9f462-5e9c-4a7e-8d8a-df533ccbee6b, 945a0978-fbfa-48c6-bf91-d092735c9c62, cac822f0-fa48-404c-85d1-9cae1d237d12, 8de989dc-7b19-4c17-adf8-89bbd7aeb274, 6e8907f8-7ad0-4753-987b-0db804b61f8f]
 relations:
   - { rel: derives-from, target: data/frontier.json }
   - { rel: related, target: concepts/score-history.md }
@@ -12,16 +12,16 @@ relations:
 
 # 64→32 Product results
 
-[Commit Golf · 021](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/021/)
+[Commit Golf · 022](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/022/)
 
-[All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/8a72c3fa504fab932de129b877968b142d0738d9/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/528ec760-76b8-42cf-ab1c-a6c0108cdaac/submissions)
+[All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/23e0b0292dc964c938f20462b96ddf5abd5fab05/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/528ec760-76b8-42cf-ab1c-a6c0108cdaac/submissions)
 
-`commit-golf-64-32-product` · 64 → 32 bytes · 30 cycles per permutation. Submissions created before **2026-12-31T08:00:00Z**. Statuses read through **2026-12-31T08:16:52Z**. Later submissions belong to a later edition.
+`commit-golf-64-32-product` · 64 → 32 bytes · 30 cycles per permutation. Submissions created before **2026-12-31T14:00:00Z**. Statuses read through **2026-12-31T14:17:12Z**. Later submissions belong to a later edition.
 
-91 rows, including 79 accepted, 6 rejected, 5 failed and 1 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
+95 rows, including 83 accepted, 6 rejected, 5 failed and 1 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
 
-**Since 020.** Three promotions cut the record by 665 cycles at 66,736 bytes. The first reduced the commit count and the next two reduced opening costs. [Check the strict cycle limits](../concepts/score-history.md#strict-limits-at-the-new-records).
-**[945a0978](../submissions/945a0978.md) by `rajdeep-singha`** has the lowest accepted Product score, **79,797,919,549,904 cycle-bytes**. Relative to the recorded baseline of 405,449,900,236,800, this is a 80.32% reduction. The smallest accepted decrease was 134,976 cycle-bytes.
+**Since 021.** Four promotions saved 494 opening cycles at 66,736 bytes. The last result beat the record at filing by 256 cycles and the record at scoring by 128. [Check the strict cycle limits](../concepts/score-history.md#strict-limits-at-the-new-records).
+**[54d9f462](../submissions/54d9f462.md) by `staccDOTsol`** has the lowest accepted Product score, **79,797,886,582,320 cycle-bytes**. Relative to the recorded baseline of 405,449,900,236,800, this is a 80.32% reduction. The smallest accepted decrease was 134,976 cycle-bytes.
 
 ### Accepted steps in score publication order
 
@@ -108,3 +108,7 @@ Start with the baseline and read down. The decrease column subtracts the new sco
 | 2026-12-31T03:19:25.684Z | [2e434e40](../submissions/2e434e40.md) | `GumbiiDigital` | 1,195,725,623 | 66,736 | 79,797,945,176,528 | 18,752,816 | promoted |
 | 2026-12-31T06:36:19.513Z | [172ea7eb](../submissions/172ea7eb.md) | `rajdeep-singha` | 1,195,725,367 | 66,736 | 79,797,928,092,112 | 17,084,416 | promoted |
 | 2026-12-31T07:45:05.367Z | [945a0978](../submissions/945a0978.md) | `rajdeep-singha` | 1,195,725,239 | 66,736 | 79,797,919,549,904 | 8,542,208 | promoted |
+| 2026-12-31T08:53:47.093Z | [cac822f0](../submissions/cac822f0.md) | `rajdeep-singha` | 1,195,725,111 | 66,736 | 79,797,911,007,696 | 8,542,208 | promoted |
+| 2026-12-31T11:30:51.761Z | [8de989dc](../submissions/8de989dc.md) | `GumbiiDigital` | 1,195,725,001 | 66,736 | 79,797,903,666,736 | 7,340,960 | promoted |
+| 2026-12-31T13:41:15.785Z | [6e8907f8](../submissions/6e8907f8.md) | `rajdeep-singha` | 1,195,724,873 | 66,736 | 79,797,895,124,528 | 8,542,208 | promoted |
+| 2026-12-31T13:57:48.591Z | [54d9f462](../submissions/54d9f462.md) | `staccDOTsol` | 1,195,724,745 | 66,736 | 79,797,886,582,320 | 8,542,208 | promoted |

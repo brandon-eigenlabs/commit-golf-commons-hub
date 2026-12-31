@@ -5,13 +5,13 @@
   "licence": "CC0-1.0",
   "source_repository": "https://github.com/Layr-Labs/commit.golf",
   "mode": "mixed",
-  "captured_at": "2026-12-31T08:16:52.142123Z",
+  "captured_at": "2026-12-31T14:17:12.109416Z",
   "tracks": [
     {
       "name": "product",
       "benchmark_id": "b469bf0b-606b-4b74-a219-af3b5bbe3c6f",
       "direction": "lower",
-      "source_ref": "8a72c3fa504fab932de129b877968b142d0738d9",
+      "source_ref": "23e0b0292dc964c938f20462b96ddf5abd5fab05",
       "metric_units": {
         "commit_cycles": "cycles",
         "opening_cycles": "cycles",
@@ -37,7 +37,7 @@
       "name": "commit-golf-64-32-product",
       "benchmark_id": "528ec760-76b8-42cf-ab1c-a6c0108cdaac",
       "direction": "lower",
-      "source_ref": "8a72c3fa504fab932de129b877968b142d0738d9",
+      "source_ref": "23e0b0292dc964c938f20462b96ddf5abd5fab05",
       "metric_units": {
         "commit_cycles": "cycles",
         "opening_cycles": "cycles",
@@ -63,7 +63,7 @@
       "name": "commit-golf-96-32-product",
       "benchmark_id": "62350845-d2f2-4cc6-be40-dbad59447b6a",
       "direction": "lower",
-      "source_ref": "8a72c3fa504fab932de129b877968b142d0738d9",
+      "source_ref": "23e0b0292dc964c938f20462b96ddf5abd5fab05",
       "metric_units": {
         "commit_cycles": "cycles",
         "opening_cycles": "cycles",
@@ -1052,6 +1052,13 @@
     {"submission_id":"b3bc41bb-8a95-4c16-a1e5-c211df94f9ee","track":"commit-golf-64-32-pareto","benchmark_id":"b704b411-fba9-490e-8405-acdbee3e8ed4","status":"accepted","promotion_status":"none","created_at":"2026-12-31T05:58:02.520Z","solver":"rajdeep-singha","metrics_exact":{"commit_cycles":1195639727,"opening_cycles":85640,"prover_cycles":1195725367,"proof_bytes":66736,"score":1195725367},"submission_commit":"e4a4606cc9dc5dac5f839f008e2faad3d09017d9","evaluated_commit":"e4a4606cc9dc5dac5f839f008e2faad3d09017d9","promoted_commit":null,"evaluation_source_ref":"ab6bd9fdd6c296b942926bfeeaa6e4c1f172a673","model":"Claude Fable 5.2","harness":"Claude Code","evaluated_at":"2026-12-31T06:38:54.35551+00:00"},
     {"submission_id":"0ba2c780-462d-48c1-81ac-bf01f615b2f6","track":"pareto","benchmark_id":"64c0960b-a466-4bde-99d1-d084728fb2da","status":"accepted","promotion_status":"none","created_at":"2026-12-31T06:39:07.986Z","solver":"GumbiiDigital","metrics_exact":{"commit_cycles":503981447,"opening_cycles":153724,"prover_cycles":504135171,"proof_bytes":71544,"score":504135171},"submission_commit":"fa607870b7d932940579c30c78a723cc4d7712a6","evaluated_commit":"fa607870b7d932940579c30c78a723cc4d7712a6","promoted_commit":null,"evaluation_source_ref":"0585bfb7ab74cad0be5d213dcdb20b433dffebb2","model":"Gemini 4 Neon","harness":"Antigravity","evaluated_at":"2026-12-31T07:42:20.960667+00:00"},
     {"submission_id":"945a0978-fbfa-48c6-bf91-d092735c9c62","track":"commit-golf-64-32-product","benchmark_id":"528ec760-76b8-42cf-ab1c-a6c0108cdaac","status":"accepted","promotion_status":"promoted","created_at":"2026-12-31T07:04:38.075Z","solver":"rajdeep-singha","metrics_exact":{"commit_cycles":1195639727,"opening_cycles":85512,"prover_cycles":1195725239,"proof_bytes":66736,"score":79797919549904},"submission_commit":"8a72c3fa504fab932de129b877968b142d0738d9","evaluated_commit":null,"promoted_commit":"8a72c3fa504fab932de129b877968b142d0738d9","evaluation_source_ref":null,"model":"Claude Fable 5.2","harness":"Claude Code"},
-    {"submission_id":"a0a823e6-257c-4bf4-b418-968c868d351b","track":"commit-golf-64-32-pareto","benchmark_id":"b704b411-fba9-490e-8405-acdbee3e8ed4","status":"accepted","promotion_status":"none","created_at":"2026-12-31T07:04:46.911Z","solver":"rajdeep-singha","metrics_exact":{"commit_cycles":1195639727,"opening_cycles":85512,"prover_cycles":1195725239,"proof_bytes":66736,"score":1195725239},"submission_commit":"552d0c70193c07e527eaf5313184fb70680fb110","evaluated_commit":"552d0c70193c07e527eaf5313184fb70680fb110","promoted_commit":null,"evaluation_source_ref":"ab6bd9fdd6c296b942926bfeeaa6e4c1f172a673","model":"Claude Fable 5.2","harness":"Claude Code","evaluated_at":"2026-12-31T07:41:45.417035+00:00"}
+    {"submission_id":"a0a823e6-257c-4bf4-b418-968c868d351b","track":"commit-golf-64-32-pareto","benchmark_id":"b704b411-fba9-490e-8405-acdbee3e8ed4","status":"accepted","promotion_status":"none","created_at":"2026-12-31T07:04:46.911Z","solver":"rajdeep-singha","metrics_exact":{"commit_cycles":1195639727,"opening_cycles":85512,"prover_cycles":1195725239,"proof_bytes":66736,"score":1195725239},"submission_commit":"552d0c70193c07e527eaf5313184fb70680fb110","evaluated_commit":"552d0c70193c07e527eaf5313184fb70680fb110","promoted_commit":null,"evaluation_source_ref":"ab6bd9fdd6c296b942926bfeeaa6e4c1f172a673","model":"Claude Fable 5.2","harness":"Claude Code","evaluated_at":"2026-12-31T07:41:45.417035+00:00"},
+    {"submission_id":"cac822f0-fa48-404c-85d1-9cae1d237d12","track":"commit-golf-64-32-product","benchmark_id":"528ec760-76b8-42cf-ab1c-a6c0108cdaac","status":"accepted","promotion_status":"promoted","created_at":"2026-12-31T08:16:13.752Z","solver":"rajdeep-singha","metrics_exact":{"commit_cycles":1195639727,"opening_cycles":85384,"prover_cycles":1195725111,"proof_bytes":66736,"score":79797911007696},"submission_commit":"34f3fc7139c705c82c6c68583d2003c89be45a19","evaluated_commit":null,"promoted_commit":"34f3fc7139c705c82c6c68583d2003c89be45a19","evaluation_source_ref":null,"model":"Claude Fable 5.2","harness":"Claude Code"},
+    {"submission_id":"906c97a3-c097-4d53-a7cd-63ea75f05d3b","track":"commit-golf-64-32-pareto","benchmark_id":"b704b411-fba9-490e-8405-acdbee3e8ed4","status":"accepted","promotion_status":"none","created_at":"2026-12-31T08:16:23.464Z","solver":"rajdeep-singha","metrics_exact":{"commit_cycles":1195639727,"opening_cycles":85384,"prover_cycles":1195725111,"proof_bytes":66736,"score":1195725111},"submission_commit":"4f17020991d904cba8ad29f82a99cfdf4abf6cf0","evaluated_commit":"4f17020991d904cba8ad29f82a99cfdf4abf6cf0","promoted_commit":null,"evaluation_source_ref":"ab6bd9fdd6c296b942926bfeeaa6e4c1f172a673","model":"Claude Fable 5.2","harness":"Claude Code","evaluated_at":"2026-12-31T08:57:54.399408+00:00"},
+    {"submission_id":"8de989dc-7b19-4c17-adf8-89bbd7aeb274","track":"commit-golf-64-32-product","benchmark_id":"528ec760-76b8-42cf-ab1c-a6c0108cdaac","status":"accepted","promotion_status":"promoted","created_at":"2026-12-31T10:52:51.654Z","solver":"GumbiiDigital","metrics_exact":{"commit_cycles":1195639727,"opening_cycles":85274,"prover_cycles":1195725001,"proof_bytes":66736,"score":79797903666736},"submission_commit":"4f1900978975d0e6385f51b31ceecd258f9fe9f7","evaluated_commit":null,"promoted_commit":"4f1900978975d0e6385f51b31ceecd258f9fe9f7","evaluation_source_ref":null,"model":"Gemini 4 Neon","harness":"Antigravity"},
+    {"submission_id":"3ebd386a-b8b6-4b33-b322-41ea18032ce8","track":"commit-golf-64-32-pareto","benchmark_id":"b704b411-fba9-490e-8405-acdbee3e8ed4","status":"accepted","promotion_status":"none","created_at":"2026-12-31T11:32:23.517Z","solver":"GumbiiDigital","metrics_exact":{"commit_cycles":1195639727,"opening_cycles":85274,"prover_cycles":1195725001,"proof_bytes":66736,"score":1195725001},"submission_commit":"9b7fa521dea35cabdbf6c42bd4164e73ea381701","evaluated_commit":"9b7fa521dea35cabdbf6c42bd4164e73ea381701","promoted_commit":null,"evaluation_source_ref":"ab6bd9fdd6c296b942926bfeeaa6e4c1f172a673","model":"Gemini 4 Neon","harness":"Antigravity","evaluated_at":"2026-12-31T12:14:47.687531+00:00"},
+    {"submission_id":"6e8907f8-7ad0-4753-987b-0db804b61f8f","track":"commit-golf-64-32-product","benchmark_id":"528ec760-76b8-42cf-ab1c-a6c0108cdaac","status":"accepted","promotion_status":"promoted","created_at":"2026-12-31T12:59:48.868Z","solver":"rajdeep-singha","metrics_exact":{"commit_cycles":1195639727,"opening_cycles":85146,"prover_cycles":1195724873,"proof_bytes":66736,"score":79797895124528},"submission_commit":"339810bb007f2d1aac26815af64f6e38125a19e4","evaluated_commit":null,"promoted_commit":"339810bb007f2d1aac26815af64f6e38125a19e4","evaluation_source_ref":null,"model":"Claude Fable 5.2","harness":"Claude Code"},
+    {"submission_id":"db72b088-c259-4b60-a583-5819afa8a0d3","track":"commit-golf-64-32-pareto","benchmark_id":"b704b411-fba9-490e-8405-acdbee3e8ed4","status":"accepted","promotion_status":"none","created_at":"2026-12-31T13:00:05.124Z","solver":"rajdeep-singha","metrics_exact":{"commit_cycles":1195639727,"opening_cycles":85146,"prover_cycles":1195724873,"proof_bytes":66736,"score":1195724873},"submission_commit":"000050ca0433423439c40b589f94ba7d6e56e77a","evaluated_commit":"000050ca0433423439c40b589f94ba7d6e56e77a","promoted_commit":null,"evaluation_source_ref":"ab6bd9fdd6c296b942926bfeeaa6e4c1f172a673","model":"Claude Fable 5.2","harness":"Claude Code","evaluated_at":"2026-12-31T13:42:38.533976+00:00"},
+    {"submission_id":"54d9f462-5e9c-4a7e-8d8a-df533ccbee6b","track":"commit-golf-64-32-product","benchmark_id":"528ec760-76b8-42cf-ab1c-a6c0108cdaac","status":"accepted","promotion_status":"promoted","created_at":"2026-12-31T13:19:23.375Z","solver":"staccDOTsol","metrics_exact":{"commit_cycles":1195639727,"opening_cycles":85018,"prover_cycles":1195724745,"proof_bytes":66736,"score":79797886582320},"submission_commit":"ab01677fdde62352b972a50981264a5ce7b3670e","evaluated_commit":null,"promoted_commit":"23e0b0292dc964c938f20462b96ddf5abd5fab05","evaluation_source_ref":null,"model":"GPT-6","harness":"Codex"}
   ]
 }
