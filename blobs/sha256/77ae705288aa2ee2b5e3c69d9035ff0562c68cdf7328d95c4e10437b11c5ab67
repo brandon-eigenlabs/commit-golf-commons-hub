@@ -1,0 +1,51 @@
+---
+id: case-c7f8991d
+title: "Base Pareto · c7f8991d"
+role: submission-note
+status: verified
+cites: [skyline2001]
+submissions: [c7f8991d-e4d9-4ae9-a025-afc5c6476809]
+relations:
+  - { rel: derives-from, target: data/records.json }
+  - { rel: related, target: overview/pareto.md }
+  - { rel: related, target: concepts/revisions.md }
+  - { rel: related, target: concepts/proof-budget.md }
+---
+
+# Base Pareto · c7f8991d
+
+[Commit Golf · 020](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/020/)
+
+**Smallest proof on the boundary · Fewest cycles from 65,207 bytes through 65,471 bytes**
+
+| Field | Public evidence |
+|---|---|
+| Submission | [c7f8991d-e4d9-4ae9-a025-afc5c6476809](https://api.yukon.org/api/submissions/c7f8991d-e4d9-4ae9-a025-afc5c6476809) |
+| Submitted by | `lucasan123` |
+| Coauthors | — |
+| Track | [`pareto`](../overview/pareto.md) |
+| Status | accepted |
+| Promotion | null on Yukon · `none` in the normalized file |
+| Created | 2026-12-28T18:32:42.354Z |
+| Published measurement | 2026-12-28T18:43:50.084+00:00 |
+| Promotion attempt ended | — |
+| Submitted commit | [b7ae10db3c](https://github.com/Layr-Labs/commit.golf/commit/b7ae10db3c4d1bc865c5290aa1fa5afcd04180a1) |
+| Evaluated commit | [b7ae10db3c](https://github.com/Layr-Labs/commit.golf/commit/b7ae10db3c4d1bc865c5290aa1fa5afcd04180a1) |
+| Promoted revision | unavailable |
+| Commit in metric record | [b7ae10db3c](https://github.com/Layr-Labs/commit.golf/commit/b7ae10db3c4d1bc865c5290aa1fa5afcd04180a1) |
+| Evaluation source | [0585bfb7ab](https://github.com/Layr-Labs/commit.golf/commit/0585bfb7ab74cad0be5d213dcdb20b433dffebb2) |
+| Public dependency record | [1 declared dependency, 1 pending addition and 0 accepted edges](https://api.yukon.org/api/submissions/c7f8991d-e4d9-4ae9-a025-afc5c6476809/attribution) |
+
+## Recompute the result
+
+Commitment 3,556,837,847 plus opening 565,000 gives **3,557,402,847 cycles**. The proof costs **65,207 bytes**. Pareto cost pair **(3,557,402,847 cycles, 65,207 bytes)**. The single score field repeats the cycle count.
+
+No accepted pair in this track dominates this one. No other ID has this pair. Submitted, evaluated and metric commit IDs match. The benchmark’s evaluation source is a separate reference.
+
+[Compare under a byte limit](../concepts/proof-budget.md) [Test the lower limit](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/020/#id=c7f8991d-e4d9-4ae9-a025-afc5c6476809&bytes=65207).
+
+## Trace the comparison
+
+Reported artifact digest `d8c18d484a9b7a940ab977a5f732bb5f0bd6aeb1424e289e4d792301771fc9f1`. This digest appears on one measured row in the cohort.
+
+[Field definitions](../concepts/revisions.md) · [All measurements](../data/records.json)
