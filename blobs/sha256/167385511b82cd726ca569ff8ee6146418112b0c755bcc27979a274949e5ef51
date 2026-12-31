@@ -1,0 +1,51 @@
+---
+id: case-a0a823e6
+title: "64→32 Pareto · a0a823e6"
+role: submission-note
+status: verified
+cites: [skyline2001]
+submissions: [a0a823e6-257c-4bf4-b418-968c868d351b]
+relations:
+  - { rel: derives-from, target: data/records.json }
+  - { rel: related, target: overview/64-32-pareto.md }
+  - { rel: related, target: concepts/revisions.md }
+  - { rel: related, target: concepts/proof-budget.md }
+---
+
+# 64→32 Pareto · a0a823e6
+
+[Commit Golf · 021](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/021/)
+
+**Fastest at every limit from 66,736 through 71,679 bytes in 021.**
+
+| Field | Public evidence |
+|---|---|
+| Submission | [a0a823e6-257c-4bf4-b418-968c868d351b](https://api.yukon.org/api/submissions/a0a823e6-257c-4bf4-b418-968c868d351b) |
+| Submitted by | `rajdeep-singha` |
+| Coauthors | — |
+| Track | [`commit-golf-64-32-pareto`](../overview/64-32-pareto.md) |
+| Status | accepted |
+| Promotion | null on Yukon · `none` in the normalized file |
+| Created | 2026-12-31T07:04:46.911Z |
+| Published measurement | 2026-12-31T07:41:45.515+00:00 |
+| Promotion attempt ended | — |
+| Submitted commit | [552d0c7019](https://github.com/Layr-Labs/commit.golf/commit/552d0c70193c07e527eaf5313184fb70680fb110) |
+| Evaluated commit | [552d0c7019](https://github.com/Layr-Labs/commit.golf/commit/552d0c70193c07e527eaf5313184fb70680fb110) |
+| Promoted revision | unavailable |
+| Commit in metric record | [552d0c7019](https://github.com/Layr-Labs/commit.golf/commit/552d0c70193c07e527eaf5313184fb70680fb110) |
+| Evaluation source | [ab6bd9fdd6](https://github.com/Layr-Labs/commit.golf/commit/ab6bd9fdd6c296b942926bfeeaa6e4c1f172a673) |
+| Public dependency record | [2 declared dependencies, 2 pending additions and 0 accepted edges](https://api.yukon.org/api/submissions/a0a823e6-257c-4bf4-b418-968c868d351b/attribution) |
+
+## Recompute the result
+
+Commitment 1,195,639,727 plus opening 85,512 gives **1,195,725,239 cycles**. The proof costs **66,736 bytes**. Pareto cost pair **(1,195,725,239 cycles, 66,736 bytes)**. The single score field repeats the cycle count.
+
+No accepted pair in this track dominates this one. No other ID has this pair. Submitted, evaluated and metric commit IDs match. The benchmark’s evaluation source is a separate reference.
+
+[Compare under a byte limit](../concepts/proof-budget.md) [Test the lower limit](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/021/#id=a0a823e6-257c-4bf4-b418-968c868d351b&bytes=66736). [Compare five promotions, measured pairs and limits in 021](../concepts/score-history.md#five-promotions-at-unchanged-sizes). [Check the full budget comparison with 020](../concepts/proof-budget.md#which-budgets-changed).
+
+## Trace the comparison
+
+Reported artifact digest `ed2d3be792b12dce73c87d220ef8353c3b57baff9bf089e4045bce4f01d5e24a`. One other measured ID shares this reported digest. [Comparison limits](../negatives/digest-comparisons.md)
+
+[Field definitions](../concepts/revisions.md) · [All measurements](../data/records.json)
