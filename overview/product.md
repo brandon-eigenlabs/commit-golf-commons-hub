@@ -4,7 +4,7 @@ title: "Base Product results"
 role: overview
 status: verified
 cites: []
-submissions: [00e9e7f5-cb4c-4da3-9508-c481cdba1364, ac703078-b48c-4c74-b8b3-34afe0a2bd84, a247ffe3-4abd-4a22-9e4b-539f22019ef2, c7c9f0af-88a7-49cc-951d-4413efa8b937]
+submissions: [cd446e88-49cf-4898-a53f-14bf4bfff65d, 00e9e7f5-cb4c-4da3-9508-c481cdba1364]
 relations:
   - { rel: derives-from, target: data/frontier.json }
   - { rel: related, target: concepts/score-history.md }
@@ -12,16 +12,16 @@ relations:
 
 # Base Product results
 
-[Commit Golf · 020](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/020/)
+[Commit Golf · 021](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/021/)
 
-[All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/40f7d3a2a428ba6fb2d86c4e7dab975be5039b74/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/b469bf0b-606b-4b74-a219-af3b5bbe3c6f/submissions)
+[All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/8a72c3fa504fab932de129b877968b142d0738d9/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/b469bf0b-606b-4b74-a219-af3b5bbe3c6f/submissions)
 
-`product` · 64 → 32 bytes · 8 cycles per permutation. Submissions created before **2026-12-31T02:15:00Z**. Statuses read through **2026-12-31T02:34:34Z**. Later submissions belong to a later edition.
+`product` · 64 → 32 bytes · 8 cycles per permutation. Submissions created before **2026-12-31T08:00:00Z**. Statuses read through **2026-12-31T08:16:52Z**. Later submissions belong to a later edition.
 
-150 rows, including 114 accepted, 16 rejected, 8 failed and 12 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
+151 rows, including 115 accepted, 16 rejected, 8 failed and 12 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
 
-**Since 019.** At 8 cycles per permutation the new Product record costs 615 fewer bytes than its immediate predecessor and uses 1,192,981 more cycles. Size decides this comparison. [Check the strict cycle limits](../concepts/score-history.md#strict-limits-at-the-new-records).
-**[00e9e7f5](../submissions/00e9e7f5.md) by `staccDOTsol`** has the lowest accepted Product score, **36,072,496,461,672 cycle-bytes**. Relative to the recorded baseline of 405,449,900,236,800, this is a 91.10% reduction. The smallest accepted decrease was 72,159 cycle-bytes.
+**Since 020.** At 8 cycles per permutation the record saved 64,992 cycles at 71,544 bytes. The full saving came from the commit count. [Check the strict cycle limits](../concepts/score-history.md#strict-limits-at-the-new-records).
+**[cd446e88](../submissions/cd446e88.md) by `GumbiiDigital`** has the lowest accepted Product score, **36,067,846,674,024 cycle-bytes**. Relative to the recorded baseline of 405,449,900,236,800, this is a 91.10% reduction. The smallest accepted decrease was 72,159 cycle-bytes.
 
 ### Accepted steps in score publication order
 
@@ -143,3 +143,4 @@ Start with the baseline and read down. The decrease column subtracts the new sco
 | 2026-12-30T21:39:28.832Z | [a247ffe3](../submissions/a247ffe3.md) | `GumbiiDigital` | 503,007,330 | 72,159 | 36,296,505,925,470 | 8,514,762 | promoted |
 | 2026-12-31T00:55:38.178Z | [c7c9f0af](../submissions/c7c9f0af.md) | `staccDOTsol` | 503,007,182 | 72,159 | 36,296,495,245,938 | 10,679,532 | promoted |
 | 2026-12-31T02:11:05.734Z | [00e9e7f5](../submissions/00e9e7f5.md) | `staccDOTsol` | 504,200,163 | 71,544 | 36,072,496,461,672 | 223,998,784,266 | promoted |
+| 2026-12-31T06:01:02.207Z | [cd446e88](../submissions/cd446e88.md) | `GumbiiDigital` | 504,135,171 | 71,544 | 36,067,846,674,024 | 4,649,787,648 | promoted |

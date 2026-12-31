@@ -13,23 +13,23 @@ relations:
 
 # How to audit a row
 
-[Commit Golf · 020](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/020/)
+[Commit Golf · 021](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/021/)
 
 Find the full `submission_id` in [records](../data/records.json). Open `https://api.yukon.org/api/submissions/<submission-id>` and check the UUID, benchmark and status. Check the four [revision fields](../concepts/revisions.md) against that response. Follow its `attributionUrl` at the same host.
 
 ## Coverage
 
-Two complete production reads cover all 1051 IDs created before 2026-12-31T02:15:00Z. Listing reads finished at 2026-12-31T02:23:12.444942Z and 2026-12-31T02:34:34.494396Z. Each read checked the signed-out listings, submission responses, public note fields, paginated attribution and matched failure evidence. The curator compared the full rows by ID and checked the benchmark source pins, including 1054 distinct candidate, metric and promotion revisions. No candidate code was executed.
+Two complete production reads cover all 1065 IDs created before 2026-12-31T08:00:00Z. Listing reads finished at 2026-12-31T08:06:57.598243Z and 2026-12-31T08:16:52.142123Z. Each read checked the signed-out listings, submission responses, public note fields, paginated attribution and matched failure evidence. The curator compared the full rows by ID and checked the benchmark source pins, including 1066 distinct candidate, metric and promotion revisions. No candidate code was executed.
 
 ## Follow the credit
 
-957 rows supplied at least one dependency, 30 explicitly supplied an empty list, and 7 did not supply a list in a successful response. We could not retrieve 57 histories (17 cancelled, 36 failed, 4 rejected). Each returned an unavailable first page on a separate CLI check too. Credit stays on the submission. A null list and an explicit empty list mean different things.
+968 rows supplied at least one dependency, 30 explicitly supplied an empty list, and 7 did not supply a list in a successful response. We could not retrieve 60 histories (17 cancelled, 39 failed, 4 rejected). Each returned an unavailable first page on a separate CLI check too. Credit stays on the submission. A null list and an explicit empty list mean different things.
 
-Of 4,426 pending additions, 1,047 connect different tracks. No accepted edges were returned. A dependency listed in a proposal remains provisional. The [lineage table](../data/submissions.json) includes accepted submissions and editorial links to other accepted IDs with the same reported digest. [What that comparison can establish](../negatives/digest-comparisons.md).
+Of 4,475 pending additions, 1,072 connect different tracks. No accepted edges were returned. A dependency listed in a proposal remains provisional. The [lineage table](../data/submissions.json) includes accepted submissions and editorial links to other accepted IDs with the same reported digest. [What that comparison can establish](../negatives/digest-comparisons.md).
 
 ## Measurements and failures
 
-979 entries have official metrics. Among measured records with a claim, 2 claims differ from the public scalar score. The [contract](../overview/00-contract-and-thresholds.md) explains why a Pareto scalar alone cannot represent both coordinates. The Hub preserves claims separately.
+989 entries have official metrics. Among measured records with a claim, 2 claims differ from the public scalar score. The [contract](../overview/00-contract-and-thresholds.md) explains why a Pareto scalar alone cannot represent both coordinates. The Hub preserves claims separately.
 
 ### Check the unit on a claim
 
@@ -42,6 +42,6 @@ The claimed value in each row below equals the product of the reported cycles an
 
 ### Failure evidence
 
-Of 51 failed entries, 44 link a run. To label a step the curator matched the run, failed job, step name, interval and a runner exit. A startup and subsequent collection failure can share a timestamp. In those cases the exit sequence, ordered failed steps and intervening job log group distinguish them. Only the startup exit is retained. Other steps require one unique exit. Full logs stay outside the Hub. A missing label supports no inference about cause.
+Of 55 failed entries, 48 link a run. To label a step the curator matched the run, failed job, step name, interval and a runner exit. A startup and subsequent collection failure can share a timestamp. In those cases the exit sequence, ordered failed steps and intervening job log group distinguish them. Only the startup exit is retained. Other steps require one unique exit. Full logs stay outside the Hub. A missing label supports no inference about cause.
 
 [All outcomes](../negatives/README.md) · [Terms and reporting](../COMMONS.md)

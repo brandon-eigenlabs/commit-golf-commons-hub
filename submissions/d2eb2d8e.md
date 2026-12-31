@@ -14,9 +14,9 @@ relations:
 
 # 64→32 Pareto · d2eb2d8e
 
-[Commit Golf · 020](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/020/)
+[Commit Golf · 021](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/021/)
 
-**Comparison retained from 019**
+**Comparison retained from 020**
 
 | Field | Public evidence |
 |---|---|
