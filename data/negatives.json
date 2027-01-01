@@ -2,7 +2,7 @@
   "schema": "yukon-commons-negatives/1",
   "challenge": "eigenlabs/commit-golf",
   "licence": "CC0-1.0",
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "rights_notice": "CC0 1.0 covers the Hub’s normalized data. Code, notes, workflow logs, separate contributions and papers retain their authors’ terms.",
   "negatives": [
     {
@@ -155,18 +155,13 @@
         "4fc1fdc6-26fd-4076-b7ed-b26c811d222f",
         "cfff5595-2e68-4bde-a1fd-196b03e609e7",
         "cd446e88-49cf-4898-a53f-14bf4bfff65d",
-        "54d9f462-5e9c-4a7e-8d8a-df533ccbee6b",
-        "6bf45d01-5463-4e96-baec-83b31b1db217",
-        "93501225-f125-43e3-90ce-3de182171b4e",
-        "bd2c6bb3-2a73-4e2c-9ba7-a1cd07a92628",
         "9d870318-21da-43fb-a1f8-c7135b6fd3d6",
-        "d256fb03-d372-4f4f-9556-0dd165b5412c",
+        "9358f3d0-4fa0-4c47-ba7f-9fd385354c1b",
         "337dbd19-f6e7-4ecc-aca4-0a61a035a70f",
-        "18f2ace6-17c0-41bc-a315-7ddd99a18663",
-        "daff765a-678a-4dcd-9b55-e776241458c3",
-        "480f55ba-00ac-4f2f-8c3d-f3eb892ba992",
-        "9a45115a-51d7-4ee3-b291-ef10e59ce8e7",
-        "9abb765b-678d-4a3d-b808-2a88a194fe69"
+        "b90a1424-3a81-476a-828e-f466e8c0a0b6",
+        "0ba2c780-462d-48c1-81ac-bf01f615b2f6",
+        "65e2f90b-e1f8-4b6c-acab-7d2040334a33",
+        "9a45115a-51d7-4ee3-b291-ef10e59ce8e7"
       ]
     },
     {
@@ -188,21 +183,18 @@
         "f975c880-f102-46dc-aa12-e1354b1d0b54",
         "876aef01-419d-4bf5-81dc-47c90a227688",
         "0ba2c780-462d-48c1-81ac-bf01f615b2f6",
+        "2ea797fe-58df-4074-aeb7-db9b24de5702",
         "c11398f2-7943-46ae-b57d-76b98c0983f9",
-        "1efade92-a1a8-47f0-acda-37d7b71ac09b",
-        "db72b088-c259-4b60-a583-5819afa8a0d3",
-        "18f2ace6-17c0-41bc-a315-7ddd99a18663",
-        "daff765a-678a-4dcd-9b55-e776241458c3",
         "480f55ba-00ac-4f2f-8c3d-f3eb892ba992",
+        "65e2f90b-e1f8-4b6c-acab-7d2040334a33",
         "cace302d-e895-44bd-b575-01419f326aa4",
         "754d973d-274d-48bb-9f7a-eb58bb82244f",
-        "82b74ce3-2a30-4685-8f3e-ce0b2eec35cf",
         "9a45115a-51d7-4ee3-b291-ef10e59ce8e7",
         "d675700d-9749-4757-8fd1-5f540624cd93",
         "8c865934-4145-4c56-9853-d5eb4584ec52",
         "cd446e88-49cf-4898-a53f-14bf4bfff65d",
-        "9d870318-21da-43fb-a1f8-c7135b6fd3d6",
-        "337dbd19-f6e7-4ecc-aca4-0a61a035a70f"
+        "9358f3d0-4fa0-4c47-ba7f-9fd385354c1b",
+        "b90a1424-3a81-476a-828e-f466e8c0a0b6"
       ]
     },
     {

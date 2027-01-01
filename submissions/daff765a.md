@@ -14,9 +14,9 @@ relations:
 
 # 64→32 Pareto · daff765a
 
-[Commit Golf · 023](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/023/)
+[Commit Golf · 024](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/024/)
 
-**Accepted. At this size 480f55ba uses 128 fewer cycles.**
+**Comparison retained from 023**
 
 | Field | Public evidence |
 |---|---|
@@ -40,9 +40,9 @@ relations:
 
 Commitment 1,195,639,487 plus opening 84,378 gives **1,195,723,865 cycles**. The proof costs **66,736 bytes**. Pareto cost pair **(1,195,723,865 cycles, 66,736 bytes)**. The single score field repeats the cycle count.
 
-1 accepted pairs dominate this one, including [480f55ba](https://api.yukon.org/api/submissions/480f55ba-00ac-4f2f-8c3d-f3eb892ba992). No other ID has this pair. Submitted, evaluated and metric commit IDs match. The benchmark’s evaluation source is a separate reference.
+2 accepted pairs dominate this one, including [480f55ba](https://api.yukon.org/api/submissions/480f55ba-00ac-4f2f-8c3d-f3eb892ba992). No other ID has this pair. Submitted, evaluated and metric commit IDs match. The benchmark’s evaluation source is a separate reference.
 
-[Compare under a byte limit](../concepts/proof-budget.md) [Compare the promotions at both prices in 023](../concepts/score-history.md#five-promotions-across-two-prices). [Check the full budget comparison with 022](../concepts/proof-budget.md#which-budgets-changed).
+[Compare under a byte limit](../concepts/proof-budget.md)
 
 ## Trace the comparison
 
