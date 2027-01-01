@@ -2,13 +2,13 @@
 
 [Home](../README.md) · [Evidence and coverage](../COMMONS.md) · [Contribute back](../COMMONS.md#contribute-back)
 
-Submissions created before **2027-01-01T14:00:00Z**. Statuses read through **2027-01-01T14:12:07Z**. Later submissions belong to a later edition.
+Submissions created before **2027-01-01T20:00:00Z**. Statuses read through **2027-01-01T20:21:47Z**. Later submissions belong to a later edition.
 
-**100 outside the accepted set.** 27 rejected, 56 failed and 17 cancelled. No row is pending in this cohort. Of the 100 unaccepted submissions, 23 have an official measurement. The other 77 have none.
+**102 outside the accepted set.** 28 rejected, 57 failed and 17 cancelled. No row is pending in this cohort. Of the 102 unaccepted submissions, 24 have an official measurement. The other 78 have none.
 
-**A result can improve on an earlier score and still lose.** Of 23 measured rejections, 12 beat the reconstructed Product reference at creation. By score publication, 3 tied the reference and 20 were worse across the entire measured group. Inspect [the timeline](../concepts/score-history.md) before treating the first comparison as decisive. These rows remain outside accepted standings.
+**A result can improve on an earlier score and still lose.** Of 24 measured rejections, 13 beat the reconstructed Product reference at creation. By score publication, 3 tied the reference and 21 were worse across the entire measured group. Inspect [the timeline](../concepts/score-history.md) before treating the first comparison as decisive. These rows remain outside accepted standings.
 
-**A different kind of evidence.** Of 56 failed runs, 43 yielded one named step and a checked exit line. For the remainder the correct reading is “no verdict recorded” for the step. The platform status remains `failed`. Read the individual reason on an unchanged submission. The same reason also occurs under `rejected`.
+**A different kind of evidence.** Of 57 failed runs, 43 yielded one named step and a checked exit line. For the remainder the correct reading is “no verdict recorded” for the step. The platform status remains `failed`. Read the individual reason on an unchanged submission. The same reason also occurs under `rejected`.
 
 | Evidence | Status | Scope |
 |---|---|---|
@@ -16,9 +16,9 @@ Submissions created before **2027-01-01T14:00:00Z**. Statuses read through **202
 | [The benchmark step failed](../negatives/outcome-failed-benchmark.md) | `unaccepted-lead` | 26 rows |
 | [Verifier setup failed](../negatives/outcome-failed-setup.md) | `unaccepted-lead` | 7 rows |
 | [The verifier VM did not start successfully](../negatives/outcome-failed-startup.md) | `unaccepted-lead` | 10 rows |
-| [No code changes, failed](../negatives/outcome-failed-unchanged.md) | `unaccepted-lead` | 7 rows |
+| [No code changes, failed](../negatives/outcome-failed-unchanged.md) | `unaccepted-lead` | 8 rows |
 | [Failed workflows without a unique exit match](../negatives/outcome-failed-unresolved.md) | `unaccepted-lead` | 6 rows |
-| [A measured score did not improve the standing](../negatives/outcome-no-improvement.md) | `refuted-negative` | 23 rows |
+| [A measured score did not improve the standing](../negatives/outcome-no-improvement.md) | `refuted-negative` | 24 rows |
 | [No code changes, rejected](../negatives/outcome-rejected-unchanged.md) | `unaccepted-lead` | 4 rows |
 | [One digest does not predict one cost pair](../negatives/digest-comparisons.md) | `refuted-negative` | counterexample |
 | [Check a moving Product reference](../leads/replay-product.md) | `benchmark-ready` | lead-limit |

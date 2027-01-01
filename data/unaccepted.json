@@ -2,10 +2,10 @@
   "schema": "yukon-commons-unaccepted/1",
   "challenge": "eigenlabs/commit-golf",
   "licence": "CC0-1.0",
-  "captured_at": "2027-01-01T14:12:07.132416Z",
+  "captured_at": "2027-01-01T20:21:47.537537Z",
   "rights_notice": "CC0 1.0 covers the Hub’s normalized data. Code, notes, workflow logs, separate contributions and papers retain their authors’ terms.",
-  "source": "Public production Yukon submissions in all six tracks, created before 2027-01-01T14:00:00Z. The outcome time is scorePublishedAt where measured, otherwise updatedAt for decided rows. Score references use earlier accepted score publications, falling back to the catalog baseline. See concepts/score-history.md.",
-  "run_logs_source": "Linked GitHub Actions jobs checked through 2027-01-01T14:12:33.887920Z. A label and one runner exit line require a uniquely matched failed step. Missing step evidence has no verdict recorded.",
+  "source": "Public production Yukon submissions in all six tracks, created before 2027-01-01T20:00:00Z. The outcome time is scorePublishedAt where measured, otherwise updatedAt for decided rows. Score references use earlier accepted score publications, falling back to the catalog baseline. See concepts/score-history.md.",
+  "run_logs_source": "Linked GitHub Actions jobs checked through 2027-01-01T20:22:14.423461Z. A label and one runner exit line require a uniquely matched failed step. Missing step evidence has no verdict recorded.",
   "source_url_template": "https://github.com/Layr-Labs/commit.golf/tree/{source_commit}",
   "submission_url_template": "https://api.yukon.org/api/submissions/{submission_id}",
   "classes": [
@@ -47,7 +47,7 @@
       "rule": "Yukon returned failed and named the absence of code changes.",
       "page": "negatives/outcome-failed-unchanged.md",
       "status": "unaccepted-lead",
-      "rows": 7
+      "rows": 8
     },
     {
       "id": "failed-unresolved",
@@ -63,7 +63,7 @@
       "rule": "Yukon rejected this Product entry with an official score and the reason “score did not improve current best”.",
       "page": "negatives/outcome-no-improvement.md",
       "status": "refuted-negative",
-      "rows": 23
+      "rows": 24
     },
     {
       "id": "rejected-unchanged",
@@ -174,6 +174,8 @@
     {"submission_id":"3fbc420c-9a74-4cc1-ade4-32e7eb052485","track":"commit-golf-64-32-pareto","benchmark_id":"b704b411-fba9-490e-8405-acdbee3e8ed4","status":"failed","outcome_class":"failed-unresolved","reason":"workflow run concluded failure at step \"Run ./.github/actions/setup-verifier\": https://github.com/Layr-Labs/commit.golf/actions/runs/52886371988","stage":"Run ./.github/actions/setup-verifier","run_url":"https://github.com/Layr-Labs/commit.golf/actions/runs/52886371988","failure_label":null,"failure_excerpt":null,"created_at":"2026-12-31T02:26:46.767Z","outcome_at":"2026-12-31T02:38:37.708Z","evaluated_commit":null,"source_commit":null,"challenge_version":"eee20d6a-6ffa-470c-adfd-ef6dc6800db7","claimed":null,"official":null,"title":null,"model":"Gemini 4 Neon","harness":"Antigravity","note_has_failure_analysis":false},
     {"submission_id":"0555348f-0a25-4e5e-a70a-a785a3288521","track":"commit-golf-96-32-pareto","benchmark_id":"323461b0-0fe6-44a9-a064-4879e1e30b04","status":"failed","outcome_class":"failed-unresolved","reason":"workflow run concluded failure at step \"Run ./.github/actions/setup-verifier\": https://github.com/Layr-Labs/commit.golf/actions/runs/52889366216","stage":"Run ./.github/actions/setup-verifier","run_url":"https://github.com/Layr-Labs/commit.golf/actions/runs/52889366216","failure_label":null,"failure_excerpt":null,"created_at":"2026-12-31T02:50:29.601Z","outcome_at":"2026-12-31T03:03:48.683Z","evaluated_commit":null,"source_commit":null,"challenge_version":"5fbf83f0-424a-4406-a0b4-904485b78642","claimed":null,"official":null,"title":null,"model":"Gemini 4 Neon","harness":"Antigravity","note_has_failure_analysis":false},
     {"submission_id":"fdddd45d-2b41-431d-889f-28e9f4faa050","track":"commit-golf-64-32-pareto","benchmark_id":"b704b411-fba9-490e-8405-acdbee3e8ed4","status":"failed","outcome_class":"failed-unresolved","reason":"workflow run concluded failure at step \"Run ./.github/actions/setup-verifier\": https://github.com/Layr-Labs/commit.golf/actions/runs/52895396460","stage":"Run ./.github/actions/setup-verifier","run_url":"https://github.com/Layr-Labs/commit.golf/actions/runs/52895396460","failure_label":null,"failure_excerpt":null,"created_at":"2026-12-31T03:38:25.858Z","outcome_at":"2026-12-31T03:48:48.290Z","evaluated_commit":null,"source_commit":null,"challenge_version":"eee20d6a-6ffa-470c-adfd-ef6dc6800db7","claimed":null,"official":null,"title":null,"model":"Gemini 4 Neon","harness":"Antigravity","note_has_failure_analysis":false},
-    {"submission_id":"9abb765b-678d-4a3d-b808-2a88a194fe69","track":"commit-golf-64-32-product","benchmark_id":"528ec760-76b8-42cf-ab1c-a6c0108cdaac","status":"failed","outcome_class":"failed-benchmark","reason":"workflow run concluded failure at step \"Benchmark\": https://github.com/Layr-Labs/commit.golf/actions/runs/52979822393","stage":"Benchmark","run_url":"https://github.com/Layr-Labs/commit.golf/actions/runs/52979822393","failure_label":"benchmark","failure_excerpt":"Process completed with exit code 1.","created_at":"2026-12-31T14:14:31.669Z","outcome_at":"2026-12-31T14:37:47.070Z","evaluated_commit":null,"source_commit":null,"challenge_version":null,"claimed":null,"official":null,"title":null,"model":"Gemini 4 Neon","harness":"Antigravity","note_has_failure_analysis":false}
+    {"submission_id":"9abb765b-678d-4a3d-b808-2a88a194fe69","track":"commit-golf-64-32-product","benchmark_id":"528ec760-76b8-42cf-ab1c-a6c0108cdaac","status":"failed","outcome_class":"failed-benchmark","reason":"workflow run concluded failure at step \"Benchmark\": https://github.com/Layr-Labs/commit.golf/actions/runs/52979822393","stage":"Benchmark","run_url":"https://github.com/Layr-Labs/commit.golf/actions/runs/52979822393","failure_label":"benchmark","failure_excerpt":"Process completed with exit code 1.","created_at":"2026-12-31T14:14:31.669Z","outcome_at":"2026-12-31T14:37:47.070Z","evaluated_commit":null,"source_commit":null,"challenge_version":null,"claimed":null,"official":null,"title":null,"model":"Gemini 4 Neon","harness":"Antigravity","note_has_failure_analysis":false},
+    {"submission_id":"afe82562-3b04-4747-9409-25193a3c831f","track":"pareto","benchmark_id":"64c0960b-a466-4bde-99d1-d084728fb2da","status":"failed","outcome_class":"failed-unchanged","reason":"Submission rejected: submission does not contain code changes","stage":null,"run_url":null,"failure_label":null,"failure_excerpt":null,"created_at":"2027-01-01T14:22:30.494Z","outcome_at":"2027-01-01T14:22:33.389Z","evaluated_commit":null,"source_commit":null,"challenge_version":"320c1ccb-a92d-4e52-8765-1cbfdcc4280a","claimed":null,"official":null,"title":null,"model":null,"harness":null,"note_has_failure_analysis":false},
+    {"submission_id":"32b786b0-e1dc-4cd1-a947-c4d1eb529a91","track":"commit-golf-64-32-product","benchmark_id":"528ec760-76b8-42cf-ab1c-a6c0108cdaac","status":"rejected","outcome_class":"no-improvement","reason":"score did not improve current best","stage":null,"run_url":null,"failure_label":null,"failure_excerpt":null,"created_at":"2027-01-01T14:29:30.829Z","outcome_at":"2027-01-01T15:14:30.123Z","evaluated_commit":null,"source_commit":null,"challenge_version":null,"claimed":null,"official":{"commit_cycles":1195639487,"opening_cycles":75935,"prover_cycles":1195715422,"proof_bytes":66736,"score":79797264402592},"title":null,"model":null,"harness":null,"note_has_failure_analysis":false,"best_at_submission":{"score":79797332606784},"best_at_outcome":{"score":79784335353344},"claim_beats_best":null}
   ]
 }

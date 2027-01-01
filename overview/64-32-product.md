@@ -4,7 +4,7 @@ title: "64→32 Product results"
 role: overview
 status: verified
 cites: []
-submissions: [c6966540-fd19-4bbb-a1af-01104a9c2d75, af2d34b2-1d51-4c57-934f-0307e08d02ef, 4dc81a87-ae4a-45d3-80be-1a12ed6af8fd]
+submissions: [13eea11b-aab6-4172-bf62-db4517071470, c6966540-fd19-4bbb-a1af-01104a9c2d75, 0c748e91-bbab-43cb-a005-be1f4ca3983f, 32b786b0-e1dc-4cd1-a947-c4d1eb529a91, f977de02-ae57-4a64-a250-37a612692618]
 relations:
   - { rel: derives-from, target: data/frontier.json }
   - { rel: related, target: concepts/score-history.md }
@@ -12,20 +12,20 @@ relations:
 
 # 64→32 Product results
 
-[Commit Golf · 026](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/026/)
+[Commit Golf · 027](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/027/)
 
-[All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/829af75f2b92597e42e23386f5e6a497344f7d86/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/528ec760-76b8-42cf-ab1c-a6c0108cdaac/submissions)
+[All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/9957fef436a1431753ca0e90f5fdac023b39f189/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/528ec760-76b8-42cf-ab1c-a6c0108cdaac/submissions)
 
-`commit-golf-64-32-product` · 64 → 32 bytes · 30 cycles per permutation. Submissions created before **2027-01-01T14:00:00Z**. Statuses read through **2027-01-01T14:12:07Z**. Later submissions belong to a later edition.
+`commit-golf-64-32-product` · 64 → 32 bytes · 30 cycles per permutation. Submissions created before **2027-01-01T20:00:00Z**. Statuses read through **2027-01-01T20:21:47Z**. Later submissions belong to a later edition.
 
-108 rows, including 95 accepted, 6 rejected, 6 failed and 1 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
+112 rows, including 98 accepted, 7 rejected, 6 failed and 1 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
 
-**Since 025.** Both promotions kept the proof at 66,736 bytes. The opening cost fell by 4,988 cycles and the commitment cost held. [Check the strict cycle limits](../concepts/score-history.md#strict-limits-at-the-new-records).
-**[c6966540](../submissions/c6966540.md) by `rajdeep-singha`** has the lowest accepted Product score, **79,797,332,606,784 cycle-bytes**. Relative to the recorded baseline of 405,449,900,236,800, this is a 80.32% reduction. The smallest accepted decrease was 66,736 cycle-bytes.
+**Since 026.** The leading proof shrank from 66,736 to 66,688 bytes even as the cycle count rose. One rejected filing would have beaten the record visible at creation. [Check the strict cycle limits](../concepts/score-history.md#strict-limits-at-the-new-records).
+**[13eea11b](../submissions/13eea11b.md) by `newjordan`** has the lowest accepted Product score, **79,784,309,745,152 cycle-bytes**. Relative to the recorded baseline of 405,449,900,236,800, this is a 80.32% reduction. The smallest accepted decrease was 66,736 cycle-bytes.
 
 ### Accepted steps in score publication order
 
-Start with the baseline and read down. The decrease column subtracts the new score from the prior reference. The 5 scored rejections remain in [the rejection register](../negatives/outcome-no-improvement.md). [Compare publication and promotion times](../concepts/score-history.md).
+Start with the baseline and read down. The decrease column subtracts the new score from the prior reference. The 6 scored rejections remain in [the rejection register](../negatives/outcome-no-improvement.md). [Compare publication and promotion times](../concepts/score-history.md).
 
 | Published UTC | ID | Credit | Cycles | Bytes | Product | Decrease | Promotion |
 |---|---|---|---:|---:|---:|---:|---|
@@ -124,3 +124,6 @@ Start with the baseline and read down. The decrease column subtracts the new sco
 | 2027-01-01T08:17:47.967Z | [af2d34b2](../submissions/af2d34b2.md) | `newjordan` | 1,195,721,432 | 66,736 | 79,797,665,485,952 | 66,736 | promoted |
 | 2027-01-01T09:43:57.425Z | [4dc81a87](../submissions/4dc81a87.md) | `rajdeep-singha` | 1,195,718,237 | 66,736 | 79,797,452,264,432 | 213,221,520 | promoted |
 | 2027-01-01T11:45:33.330Z | [c6966540](../submissions/c6966540.md) | `rajdeep-singha` | 1,195,716,444 | 66,736 | 79,797,332,606,784 | 119,657,648 | promoted |
+| 2027-01-01T14:47:59.131Z | [0c748e91](../submissions/0c748e91.md) | `Baker272` | 1,196,382,188 | 66,688 | 79,784,335,353,344 | 12,997,253,440 | promoted |
+| 2027-01-01T17:38:20.601Z | [f977de02](../submissions/f977de02.md) | `newjordan` | 1,196,382,060 | 66,688 | 79,784,326,817,280 | 8,536,064 | promoted |
+| 2027-01-01T18:36:36.237Z | [13eea11b](../submissions/13eea11b.md) | `newjordan` | 1,196,381,804 | 66,688 | 79,784,309,745,152 | 17,072,128 | promoted |

@@ -14,9 +14,9 @@ relations:
 
 # 64→32 Pareto · cace302d
 
-[Commit Golf · 026](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/026/)
+[Commit Golf · 027](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/027/)
 
-**Fewest cycles from 66,480 bytes through 66,735 bytes**
+**Fewest cycles from 66,480 bytes through 66,687 bytes**
 
 | Field | Public evidence |
 |---|---|
@@ -42,7 +42,7 @@ Commitment 1,204,095,320 plus opening 131,051 gives **1,204,226,371 cycles**. Th
 
 No accepted pair in this track dominates this one. No other ID has this pair. Submitted, evaluated and metric commit IDs match. The benchmark’s evaluation source is a separate reference.
 
-[Compare under a byte limit](../concepts/proof-budget.md) [Test the lower limit](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/026/#id=cace302d-e895-44bd-b575-01419f326aa4&bytes=66480). [Check the full budget comparison with 025](../concepts/proof-budget.md#which-budgets-changed).
+[Compare under a byte limit](../concepts/proof-budget.md) [Test the lower limit](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/027/#id=cace302d-e895-44bd-b575-01419f326aa4&bytes=66480). [Check the full budget comparison with 026](../concepts/proof-budget.md#which-budgets-changed).
 
 ## Trace the comparison
 

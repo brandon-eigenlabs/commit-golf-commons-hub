@@ -4,7 +4,7 @@ title: "Base Product results"
 role: overview
 status: verified
 cites: []
-submissions: [927ac7ec-f82a-46cf-8b11-5a4762b68a0c, 343898e8-518d-44a0-b2a4-80b73b12e058, 6cf92774-d99b-4325-8d4e-b4ff4acd98ae, 721c61e4-0ccb-421f-89af-a963b796a91b, dc34af0b-c858-4ab4-b8d0-f68a7efb8510]
+submissions: [fd15720a-153c-4322-ad27-f0c426212ea4, 927ac7ec-f82a-46cf-8b11-5a4762b68a0c, 3a4d5df8-f56c-4633-bb9b-895a27e1182f, 66ecdecf-1267-4c1c-8f66-3bbbe758ba4b]
 relations:
   - { rel: derives-from, target: data/frontier.json }
   - { rel: related, target: concepts/score-history.md }
@@ -12,16 +12,16 @@ relations:
 
 # Base Product results
 
-[Commit Golf · 026](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/026/)
+[Commit Golf · 027](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/027/)
 
-[All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/829af75f2b92597e42e23386f5e6a497344f7d86/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/b469bf0b-606b-4b74-a219-af3b5bbe3c6f/submissions)
+[All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/9957fef436a1431753ca0e90f5fdac023b39f189/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/b469bf0b-606b-4b74-a219-af3b5bbe3c6f/submissions)
 
-`product` · 64 → 32 bytes · 8 cycles per permutation. Submissions created before **2027-01-01T14:00:00Z**. Statuses read through **2027-01-01T14:12:07Z**. Later submissions belong to a later edition.
+`product` · 64 → 32 bytes · 8 cycles per permutation. Submissions created before **2027-01-01T20:00:00Z**. Statuses read through **2027-01-01T20:21:47Z**. Later submissions belong to a later edition.
 
-156 rows, including 120 accepted, 16 rejected, 8 failed and 12 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
+159 rows, including 123 accepted, 16 rejected, 8 failed and 12 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
 
-**Since 025.** Four promotions at 71,544 proof bytes saved 3,436 cycles in total. A proof one byte larger would need to save another 7,047 cycles to beat this record. [Check the strict cycle limits](../concepts/score-history.md#strict-limits-at-the-new-records).
-**[927ac7ec](../submissions/927ac7ec.md) by `newjordan`** has the lowest accepted Product score, **36,067,582,748,208 cycle-bytes**. Relative to the recorded baseline of 405,449,900,236,800, this is a 91.10% reduction. The smallest accepted decrease was 72,159 cycle-bytes.
+**Since 026.** Three promotions saved 2,871 cycles at 71,544 bytes. The opening term accounts for the full change. [Check the strict cycle limits](../concepts/score-history.md#strict-limits-at-the-new-records).
+**[fd15720a](../submissions/fd15720a.md) by `newjordan`** has the lowest accepted Product score, **36,067,377,345,384 cycle-bytes**. Relative to the recorded baseline of 405,449,900,236,800, this is a 91.10% reduction. The smallest accepted decrease was 72,159 cycle-bytes.
 
 ### Accepted steps in score publication order
 
@@ -149,3 +149,6 @@ Start with the baseline and read down. The decrease column subtracts the new sco
 | 2027-01-01T11:08:05.731Z | [721c61e4](../submissions/721c61e4.md) | `newjordan` | 504,133,395 | 71,544 | 36,067,719,611,880 | 72,760,248 | promoted |
 | 2027-01-01T12:25:46.275Z | [dc34af0b](../submissions/dc34af0b.md) | `newjordan` | 504,132,634 | 71,544 | 36,067,665,166,896 | 54,444,984 | promoted |
 | 2027-01-01T13:54:18.574Z | [927ac7ec](../submissions/927ac7ec.md) | `newjordan` | 504,131,482 | 71,544 | 36,067,582,748,208 | 82,418,688 | promoted |
+| 2027-01-01T15:25:12.749Z | [3a4d5df8](../submissions/3a4d5df8.md) | `newjordan` | 504,129,946 | 71,544 | 36,067,472,856,624 | 109,891,584 | promoted |
+| 2027-01-01T17:56:17.823Z | [66ecdecf](../submissions/66ecdecf.md) | `newjordan` | 504,128,867 | 71,544 | 36,067,395,660,648 | 77,195,976 | promoted |
+| 2027-01-01T19:24:26.841Z | [fd15720a](../submissions/fd15720a.md) | `newjordan` | 504,128,611 | 71,544 | 36,067,377,345,384 | 18,315,264 | promoted |
