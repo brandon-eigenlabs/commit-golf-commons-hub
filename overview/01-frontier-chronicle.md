@@ -12,16 +12,16 @@ relations:
 
 # Six tracks, six separate comparisons
 
-[Commit Golf · 025](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/025/)
+[Commit Golf · 026](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/026/)
 
-Open a Product track for its accepted steps by publication time. Open a Pareto track for the tradeoff between cycles and bytes. These are reconstructed from the accepted records under the [track rules](../overview/00-contract-and-thresholds.md). Submissions created before **2027-01-01T08:00:00Z**. Statuses read through **2027-01-01T08:39:09Z**. Later submissions belong to a later edition.
+Open a Product track for its accepted steps by publication time. Open a Pareto track for the tradeoff between cycles and bytes. These are reconstructed from the accepted records under the [track rules](../overview/00-contract-and-thresholds.md). Submissions created before **2027-01-01T14:00:00Z**. Statuses read through **2027-01-01T14:12:07Z**. Later submissions belong to a later edition.
 
 | Track | Submitted | Accepted | Other | Result |
 |---|---:|---:|---:|---|
-| [Base Product](../overview/product.md) | 152 | 116 | 36 | 36,067,828,573,392 cycle-bytes |
-| [Base Pareto](../overview/pareto.md) | 480 | 453 | 27 | 34 nondominated IDs |
-| [64→32 Product](../overview/64-32-product.md) | 106 | 93 | 13 | 79,797,665,485,952 cycle-bytes |
-| [64→32 Pareto](../overview/64-32-pareto.md) | 122 | 118 | 4 | 10 nondominated IDs |
+| [Base Product](../overview/product.md) | 156 | 120 | 36 | 36,067,582,748,208 cycle-bytes |
+| [Base Pareto](../overview/pareto.md) | 484 | 457 | 27 | 34 nondominated IDs |
+| [64→32 Product](../overview/64-32-product.md) | 108 | 95 | 13 | 79,797,332,606,784 cycle-bytes |
+| [64→32 Pareto](../overview/64-32-pareto.md) | 124 | 120 | 4 | 10 nondominated IDs |
 | [96→32 Product](../overview/96-32-product.md) | 105 | 97 | 8 | 57,984,140,045,621 cycle-bytes |
 | [96→32 Pareto](../overview/96-32-pareto.md) | 134 | 122 | 12 | 23 nondominated IDs |
 
