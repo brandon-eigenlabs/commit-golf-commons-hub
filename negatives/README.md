@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Evidence and coverage](../COMMONS.md) · [Contribute back](../COMMONS.md#contribute-back)
 
-Submissions created before **2027-01-01T02:00:00Z**. Statuses read through **2027-01-01T02:22:38Z**. Later submissions belong to a later edition.
+Submissions created before **2027-01-01T08:00:00Z**. Statuses read through **2027-01-01T08:39:09Z**. Later submissions belong to a later edition.
 
 **100 outside the accepted set.** 27 rejected, 56 failed and 17 cancelled. No row is pending in this cohort. Of the 100 unaccepted submissions, 23 have an official measurement. The other 77 have none.
 

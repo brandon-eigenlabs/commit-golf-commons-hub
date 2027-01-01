@@ -4,7 +4,7 @@ title: "64→32 Product results"
 role: overview
 status: verified
 cites: []
-submissions: [9358f3d0-4fa0-4c47-ba7f-9fd385354c1b, 9d870318-21da-43fb-a1f8-c7135b6fd3d6]
+submissions: [af2d34b2-1d51-4c57-934f-0307e08d02ef, 9358f3d0-4fa0-4c47-ba7f-9fd385354c1b, 341d7d98-7daa-4824-8c09-429117a95657, f5d7fc03-3e7c-4e7c-a23f-72b45b7c5eb9, 0999a9fb-aa6c-476c-9c1b-a0dc6cb7f619, 90b60c81-4832-4b69-b777-c5043c50a649]
 relations:
   - { rel: derives-from, target: data/frontier.json }
   - { rel: related, target: concepts/score-history.md }
@@ -12,16 +12,16 @@ relations:
 
 # 64→32 Product results
 
-[Commit Golf · 024](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/024/)
+[Commit Golf · 025](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/025/)
 
-[All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/5703c1dda7607b97a3a0826a027fba4eca20f6e9/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/528ec760-76b8-42cf-ab1c-a6c0108cdaac/submissions)
+[All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/72bd164a557d679722b322ec741e7f717498cde7/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/528ec760-76b8-42cf-ab1c-a6c0108cdaac/submissions)
 
-`commit-golf-64-32-product` · 64 → 32 bytes · 30 cycles per permutation. Submissions created before **2027-01-01T02:00:00Z**. Statuses read through **2027-01-01T02:22:38Z**. Later submissions belong to a later edition.
+`commit-golf-64-32-product` · 64 → 32 bytes · 30 cycles per permutation. Submissions created before **2027-01-01T08:00:00Z**. Statuses read through **2027-01-01T08:39:09Z**. Later submissions belong to a later edition.
 
-101 rows, including 88 accepted, 6 rejected, 6 failed and 1 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
+106 rows, including 93 accepted, 6 rejected, 6 failed and 1 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
 
-**Since 023.** The new record saves 256 opening cycles at 66,736 bytes. A separate Pareto filing has the same measured costs. [Check the strict cycle limits](../concepts/score-history.md#strict-limits-at-the-new-records).
-**[9358f3d0](../submissions/9358f3d0.md) by `rajdeep-singha`** has the lowest accepted Product score, **79,797,802,228,016 cycle-bytes**. Relative to the recorded baseline of 405,449,900,236,800, this is a 80.32% reduction. The smallest accepted decrease was 134,976 cycle-bytes.
+**Since 024.** Five promotions at 66,736 bytes saved 2,049 cycles in total. Twice the prior published reference changed between filing and scoring. [Check the strict cycle limits](../concepts/score-history.md#strict-limits-at-the-new-records).
+**[af2d34b2](../submissions/af2d34b2.md) by `newjordan`** has the lowest accepted Product score, **79,797,665,485,952 cycle-bytes**. Relative to the recorded baseline of 405,449,900,236,800, this is a 80.32% reduction. The smallest accepted decrease was 66,736 cycle-bytes.
 
 ### Accepted steps in score publication order
 
@@ -117,3 +117,8 @@ Start with the baseline and read down. The decrease column subtracts the new sco
 | 2026-12-31T17:20:13.516Z | [bd2c6bb3](../submissions/bd2c6bb3.md) | `GumbiiDigital` | 1,195,723,865 | 66,736 | 79,797,827,854,640 | 16,016,640 | promoted |
 | 2026-12-31T19:45:19.642Z | [9d870318](../submissions/9d870318.md) | `rajdeep-singha` | 1,195,723,737 | 66,736 | 79,797,819,312,432 | 8,542,208 | promoted |
 | 2026-12-31T20:51:35.051Z | [9358f3d0](../submissions/9358f3d0.md) | `rajdeep-singha` | 1,195,723,481 | 66,736 | 79,797,802,228,016 | 17,084,416 | promoted |
+| 2027-01-01T03:06:03.627Z | [341d7d98](../submissions/341d7d98.md) | `newjordan` | 1,195,723,353 | 66,736 | 79,797,793,685,808 | 8,542,208 | promoted |
+| 2027-01-01T03:06:34.375Z | [f5d7fc03](../submissions/f5d7fc03.md) | `rajdeep-singha` | 1,195,722,457 | 66,736 | 79,797,733,890,352 | 59,795,456 | promoted |
+| 2027-01-01T04:52:10.856Z | [0999a9fb](../submissions/0999a9fb.md) | `newjordan` | 1,195,722,329 | 66,736 | 79,797,725,348,144 | 8,542,208 | promoted |
+| 2027-01-01T05:36:05.741Z | [90b60c81](../submissions/90b60c81.md) | `GumbiiDigital` | 1,195,721,433 | 66,736 | 79,797,665,552,688 | 59,795,456 | promoted |
+| 2027-01-01T08:17:47.967Z | [af2d34b2](../submissions/af2d34b2.md) | `newjordan` | 1,195,721,432 | 66,736 | 79,797,665,485,952 | 66,736 | promoted |
