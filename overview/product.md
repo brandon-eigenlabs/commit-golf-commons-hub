@@ -4,7 +4,7 @@ title: "Base Product results"
 role: overview
 status: verified
 cites: []
-submissions: [fd15720a-153c-4322-ad27-f0c426212ea4, 927ac7ec-f82a-46cf-8b11-5a4762b68a0c, 3a4d5df8-f56c-4633-bb9b-895a27e1182f, 66ecdecf-1267-4c1c-8f66-3bbbe758ba4b]
+submissions: [fd15720a-153c-4322-ad27-f0c426212ea4]
 relations:
   - { rel: derives-from, target: data/frontier.json }
   - { rel: related, target: concepts/score-history.md }
@@ -12,15 +12,15 @@ relations:
 
 # Base Product results
 
-[Commit Golf · 027](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/027/)
+[Commit Golf · 028](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/028/)
 
-[All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/9957fef436a1431753ca0e90f5fdac023b39f189/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/b469bf0b-606b-4b74-a219-af3b5bbe3c6f/submissions)
+[All six tracks](../overview/01-frontier-chronicle.md) · [Benchmark at capture](https://github.com/Layr-Labs/commit.golf/blob/040c4f94b0536fd9aa232ff9addf391cfa2203b6/benchmark.json) · [Live submissions](https://api.yukon.org/api/benchmarks/b469bf0b-606b-4b74-a219-af3b5bbe3c6f/submissions)
 
-`product` · 64 → 32 bytes · 8 cycles per permutation. Submissions created before **2027-01-01T20:00:00Z**. Statuses read through **2027-01-01T20:21:47Z**. Later submissions belong to a later edition.
+`product` · 64 → 32 bytes · 8 cycles per permutation. Submissions created before **2027-01-02T10:00:00Z**. Statuses read through **2027-01-02T10:17:55Z**. Later submissions belong to a later edition.
 
 159 rows, including 123 accepted, 16 rejected, 8 failed and 12 cancelled. No rows are pending. Check the [outcome index](../negatives/README.md) before drawing conclusions from a missing cost.
 
-**Since 026.** Three promotions saved 2,871 cycles at 71,544 bytes. The opening term accounts for the full change. [Check the strict cycle limits](../concepts/score-history.md#strict-limits-at-the-new-records).
+**Since 027.** No new Base result. A one-byte increase from the 71,544-byte record needs a saving of at least 7,047 cycles. [Check the strict cycle limits](../concepts/score-history.md#strict-limits-at-the-new-records).
 **[fd15720a](../submissions/fd15720a.md) by `newjordan`** has the lowest accepted Product score, **36,067,377,345,384 cycle-bytes**. Relative to the recorded baseline of 405,449,900,236,800, this is a 91.10% reduction. The smallest accepted decrease was 72,159 cycle-bytes.
 
 ### Accepted steps in score publication order

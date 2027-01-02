@@ -5,13 +5,13 @@
   "licence": "CC0-1.0",
   "source_repository": "https://github.com/Layr-Labs/commit.golf",
   "mode": "mixed",
-  "captured_at": "2027-01-01T20:21:47.537537Z",
+  "captured_at": "2027-01-02T10:17:55.303367Z",
   "tracks": [
     {
       "name": "product",
       "benchmark_id": "b469bf0b-606b-4b74-a219-af3b5bbe3c6f",
       "direction": "lower",
-      "source_ref": "9957fef436a1431753ca0e90f5fdac023b39f189",
+      "source_ref": "040c4f94b0536fd9aa232ff9addf391cfa2203b6",
       "metric_units": {
         "commit_cycles": "cycles",
         "opening_cycles": "cycles",
@@ -37,7 +37,7 @@
       "name": "commit-golf-64-32-product",
       "benchmark_id": "528ec760-76b8-42cf-ab1c-a6c0108cdaac",
       "direction": "lower",
-      "source_ref": "9957fef436a1431753ca0e90f5fdac023b39f189",
+      "source_ref": "040c4f94b0536fd9aa232ff9addf391cfa2203b6",
       "metric_units": {
         "commit_cycles": "cycles",
         "opening_cycles": "cycles",
@@ -63,7 +63,7 @@
       "name": "commit-golf-96-32-product",
       "benchmark_id": "62350845-d2f2-4cc6-be40-dbad59447b6a",
       "direction": "lower",
-      "source_ref": "9957fef436a1431753ca0e90f5fdac023b39f189",
+      "source_ref": "040c4f94b0536fd9aa232ff9addf391cfa2203b6",
       "metric_units": {
         "commit_cycles": "cycles",
         "opening_cycles": "cycles",
@@ -1110,6 +1110,8 @@
     {"submission_id":"13eea11b-aab6-4172-bf62-db4517071470","track":"commit-golf-64-32-product","benchmark_id":"528ec760-76b8-42cf-ab1c-a6c0108cdaac","status":"accepted","promotion_status":"promoted","created_at":"2027-01-01T17:53:58.408Z","solver":"newjordan","metrics_exact":{"commit_cycles":1196256162,"opening_cycles":125642,"prover_cycles":1196381804,"proof_bytes":66688,"score":79784309745152},"submission_commit":"508f9db270fd1b3f870ca4eab2bafb758d526fbc","evaluated_commit":null,"promoted_commit":"4f40eda60fa7acb33f7fb56193f17c65d72350af","evaluation_source_ref":null,"model":null,"harness":null},
     {"submission_id":"671c4c19-3ffb-4d83-8f30-d54f3532f58a","track":"commit-golf-64-32-pareto","benchmark_id":"b704b411-fba9-490e-8405-acdbee3e8ed4","status":"accepted","promotion_status":"none","created_at":"2027-01-01T17:53:59.753Z","solver":"newjordan","metrics_exact":{"commit_cycles":1196256162,"opening_cycles":125642,"prover_cycles":1196381804,"proof_bytes":66688,"score":1196381804},"submission_commit":"3d844d0e5787f17388b4519e0da2d4d170a12c15","evaluated_commit":"3d844d0e5787f17388b4519e0da2d4d170a12c15","promoted_commit":null,"evaluation_source_ref":"ab6bd9fdd6c296b942926bfeeaa6e4c1f172a673","model":null,"harness":null,"evaluated_at":"2027-01-01T18:37:41.099497+00:00"},
     {"submission_id":"fd15720a-153c-4322-ad27-f0c426212ea4","track":"product","benchmark_id":"b469bf0b-606b-4b74-a219-af3b5bbe3c6f","status":"accepted","promotion_status":"promoted","created_at":"2027-01-01T18:21:36.405Z","solver":"newjordan","metrics_exact":{"commit_cycles":503979669,"opening_cycles":148942,"prover_cycles":504128611,"proof_bytes":71544,"score":36067377345384},"submission_commit":"5f6d338256d356776b4afcb166a350b9c03babb7","evaluated_commit":null,"promoted_commit":"9957fef436a1431753ca0e90f5fdac023b39f189","evaluation_source_ref":null,"model":null,"harness":null},
-    {"submission_id":"d9827db4-a845-4070-9fd3-ff4f28a3cb3d","track":"pareto","benchmark_id":"64c0960b-a466-4bde-99d1-d084728fb2da","status":"accepted","promotion_status":"none","created_at":"2027-01-01T18:21:38.153Z","solver":"newjordan","metrics_exact":{"commit_cycles":503979669,"opening_cycles":148942,"prover_cycles":504128611,"proof_bytes":71544,"score":504128611},"submission_commit":"6fa899e0db5fbe52edef6712fed005d070688e36","evaluated_commit":"6fa899e0db5fbe52edef6712fed005d070688e36","promoted_commit":null,"evaluation_source_ref":"0585bfb7ab74cad0be5d213dcdb20b433dffebb2","model":null,"harness":null,"evaluated_at":"2027-01-01T19:24:53.060364+00:00"}
+    {"submission_id":"d9827db4-a845-4070-9fd3-ff4f28a3cb3d","track":"pareto","benchmark_id":"64c0960b-a466-4bde-99d1-d084728fb2da","status":"accepted","promotion_status":"none","created_at":"2027-01-01T18:21:38.153Z","solver":"newjordan","metrics_exact":{"commit_cycles":503979669,"opening_cycles":148942,"prover_cycles":504128611,"proof_bytes":71544,"score":504128611},"submission_commit":"6fa899e0db5fbe52edef6712fed005d070688e36","evaluated_commit":"6fa899e0db5fbe52edef6712fed005d070688e36","promoted_commit":null,"evaluation_source_ref":"0585bfb7ab74cad0be5d213dcdb20b433dffebb2","model":null,"harness":null,"evaluated_at":"2027-01-01T19:24:53.060364+00:00"},
+    {"submission_id":"0a3d78c9-09a2-4ce3-bdc6-a1a6299b3790","track":"commit-golf-64-32-product","benchmark_id":"528ec760-76b8-42cf-ab1c-a6c0108cdaac","status":"accepted","promotion_status":"promoted","created_at":"2027-01-02T06:06:32.944Z","solver":"GumbiiDigital","metrics_exact":{"commit_cycles":1196256162,"opening_cycles":125386,"prover_cycles":1196381548,"proof_bytes":66688,"score":79784292673024},"submission_commit":"040c4f94b0536fd9aa232ff9addf391cfa2203b6","evaluated_commit":null,"promoted_commit":"040c4f94b0536fd9aa232ff9addf391cfa2203b6","evaluation_source_ref":null,"model":"Gemini 4 Neon","harness":null},
+    {"submission_id":"9464bc10-844e-4400-80ad-38c65760e4a5","track":"commit-golf-64-32-pareto","benchmark_id":"b704b411-fba9-490e-8405-acdbee3e8ed4","status":"accepted","promotion_status":"none","created_at":"2027-01-02T06:22:41.505Z","solver":"GumbiiDigital","metrics_exact":{"commit_cycles":1196256162,"opening_cycles":125386,"prover_cycles":1196381548,"proof_bytes":66688,"score":1196381548},"submission_commit":"66e92ec724ab43db7338764ed41bec6fe950c69b","evaluated_commit":"66e92ec724ab43db7338764ed41bec6fe950c69b","promoted_commit":null,"evaluation_source_ref":"ab6bd9fdd6c296b942926bfeeaa6e4c1f172a673","model":"Gemini 4 Neon","harness":null,"evaluated_at":"2027-01-02T07:00:27.64684+00:00"}
   ]
 }

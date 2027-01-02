@@ -14,9 +14,9 @@ relations:
 
 # 64→32 Pareto · bc6bb2d6
 
-[Commit Golf · 027](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/027/)
+[Commit Golf · 028](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/028/)
 
-**Fastest at every limit from 66,736 through 71,679 bytes in 027.**
+**Fewest cycles from 66,736 bytes through 71,679 bytes**
 
 | Field | Public evidence |
 |---|---|
@@ -42,7 +42,7 @@ Commitment 1,195,639,487 plus opening 75,935 gives **1,195,715,422 cycles**. The
 
 No accepted pair in this track dominates this one. No other ID has this pair. Submitted, evaluated and metric commit IDs match. The benchmark’s evaluation source is a separate reference.
 
-[Compare under a byte limit](../concepts/proof-budget.md) [Test the lower limit](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/027/#id=bc6bb2d6-476b-4782-a80c-658cf04dd819&bytes=66736). [Compare the changing reference in 027](../concepts/score-history.md#when-the-reference-changed). [Check the full budget comparison with 026](../concepts/proof-budget.md#which-budgets-changed).
+[Compare under a byte limit](../concepts/proof-budget.md) [Test the lower limit](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/028/#id=bc6bb2d6-476b-4782-a80c-658cf04dd819&bytes=66736). [Compare the 028 filings](../concepts/score-history.md#two-filings-at-the-same-cost). [Check the full budget comparison with 027](../concepts/proof-budget.md#which-budgets-changed).
 
 ## Trace the comparison
 

@@ -14,9 +14,9 @@ relations:
 
 # Base Pareto · 9a03dcdf
 
-[Commit Golf · 027](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/027/)
+[Commit Golf · 028](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/028/)
 
-**Accepted. At this size d9827db4 uses 1,335 fewer cycles.**
+**Comparison retained from 027**
 
 | Field | Public evidence |
 |---|---|
@@ -42,7 +42,7 @@ Commitment 503,979,669 plus opening 150,277 gives **504,129,946 cycles**. The pr
 
 2 accepted pairs dominate this one, including [d9827db4](https://api.yukon.org/api/submissions/d9827db4-a845-4070-9fd3-ff4f28a3cb3d). No other ID has this pair. Submitted, evaluated and metric commit IDs match. The benchmark’s evaluation source is a separate reference.
 
-[Compare under a byte limit](../concepts/proof-budget.md) [Compare the changing reference in 027](../concepts/score-history.md#when-the-reference-changed). [Check the full budget comparison with 026](../concepts/proof-budget.md#which-budgets-changed).
+[Compare under a byte limit](../concepts/proof-budget.md)
 
 ## Trace the comparison
 
