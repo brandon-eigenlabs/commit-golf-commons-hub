@@ -1,0 +1,93 @@
+{
+  "schema": "yukon-commons-leads/1",
+  "challenge": "eigenlabs/commit-golf",
+  "licence": "CC0-1.0",
+  "as_of": "2027-01-02",
+  "leads": [
+    {
+      "id": "replay-product",
+      "title": "Check a moving Product reference",
+      "state": "benchmark-ready",
+      "hypothesis": "The next scored Product result can be audited against both the latest published and the latest fully promoted lower score.",
+      "test_protocol": "Choose one track. Record accepted history and the baseline. At creation and score publication record the minimum strictly earlier accepted score. Separately use completed promotions. Compare the exact cost and official outcome. Preserve all three clocks and any tie.",
+      "proof_or_resource_obligation": "One complete listing, one public response per new measured ID and the matching benchmark. Repeat the comparison on the two linked records before extending it.",
+      "stop_criteria": "A timestamp is ambiguous, the benchmark changed, or either reference predicts a materially different ordering. Preserve the discrepancy and require more evidence before interpreting it.",
+      "cites": [
+        "provenance2001"
+      ],
+      "submissions": [
+        "873129e3-e77d-48a6-bc20-cb3646f2bf49",
+        "4fc1fdc6-26fd-4076-b7ed-b26c811d222f",
+        "cfff5595-2e68-4bde-a1fd-196b03e609e7",
+        "fd15720a-153c-4322-ad27-f0c426212ea4",
+        "13eea11b-aab6-4172-bf62-db4517071470",
+        "0a3d78c9-09a2-4ce3-bdc6-a1a6299b3790",
+        "32b786b0-e1dc-4cd1-a947-c4d1eb529a91",
+        "0c748e91-bbab-43cb-a005-be1f4ca3983f",
+        "f977de02-ae57-4a64-a250-37a612692618",
+        "9b1d8fb0-42d6-4ded-8994-36b7f2744a3f",
+        "d9827db4-a845-4070-9fd3-ff4f28a3cb3d",
+        "9464bc10-844e-4400-80ad-38c65760e4a5",
+        "d3d47330-94b9-4fa4-8df6-b27fb5b9b2fd",
+        "671c4c19-3ffb-4d83-8f30-d54f3532f58a",
+        "bc6bb2d6-476b-4782-a80c-658cf04dd819"
+      ],
+      "concepts": [
+        "score-history"
+      ]
+    },
+    {
+      "id": "byte-steps",
+      "title": "Measure what one more byte admits",
+      "state": "active-lead",
+      "hypothesis": "A new result could replace an earlier choice over part of the budget range while the boundary count and the fastest result at 80 KiB both hold. Check the actual IDs even when these summaries stay stable.",
+      "test_protocol": "Freeze one Pareto track and compare two complete captures. Check budgets equal to every distinct proof length and one byte below each, plus 81,920. For each budget record the minimum cycles and all tied IDs. Report every changed interval and its endpoints. Check both neighboring limits.",
+      "proof_or_resource_obligation": "Two accepted tables of the same track and comparable measurements. This is an offline comparison. The number of budget probes is at most twice the number of rows plus one.",
+      "stop_criteria": "The evaluation contract differs or either table is incomplete. Otherwise stop after all breakpoints are checked. Record equal minima with different IDs as a credit change.",
+      "cites": [
+        "skyline2001"
+      ],
+      "submissions": [
+        "6484af4b-e228-4644-aa7f-08fc70e648c2",
+        "f975c880-f102-46dc-aa12-e1354b1d0b54",
+        "876aef01-419d-4bf5-81dc-47c90a227688",
+        "2ea797fe-58df-4074-aeb7-db9b24de5702",
+        "d9827db4-a845-4070-9fd3-ff4f28a3cb3d",
+        "c11398f2-7943-46ae-b57d-76b98c0983f9",
+        "cace302d-e895-44bd-b575-01419f326aa4",
+        "9464bc10-844e-4400-80ad-38c65760e4a5",
+        "bc6bb2d6-476b-4782-a80c-658cf04dd819",
+        "754d973d-274d-48bb-9f7a-eb58bb82244f",
+        "671c4c19-3ffb-4d83-8f30-d54f3532f58a",
+        "d675700d-9749-4757-8fd1-5f540624cd93",
+        "d3d47330-94b9-4fa4-8df6-b27fb5b9b2fd",
+        "8c865934-4145-4c56-9853-d5eb4584ec52",
+        "fd15720a-153c-4322-ad27-f0c426212ea4",
+        "0a3d78c9-09a2-4ce3-bdc6-a1a6299b3790",
+        "9b1d8fb0-42d6-4ded-8994-36b7f2744a3f"
+      ],
+      "concepts": [
+        "proof-budget"
+      ]
+    },
+    {
+      "id": "promotion-scope",
+      "title": "Check the next differing promotion",
+      "state": "benchmark-ready",
+      "hypothesis": "A Product promotion with a different commit ID could preserve the editable subtree while incorporating changes elsewhere.",
+      "test_protocol": "Select a new differing pair from one official record. Resolve both full commit IDs, compare the root trees and the editable directory tree at each revision, and count all changed paths without rename inference. Match the directory with the correct benchmark pinned at capture.",
+      "proof_or_resource_obligation": "One submitted and one promoted Git commit, the two trees and one confirmed track mapping. Metadata suffices. No candidate execution is required.",
+      "stop_criteria": "An object is unavailable or the editable path or its tree changed. Keep the two identities separate and flag the row for a source review. Otherwise record the exact scope of equality.",
+      "cites": [
+        "provenance2001"
+      ],
+      "submissions": [
+        "1ed9f67f-3d2d-46f9-a757-06d30455efba",
+        "cfff5595-2e68-4bde-a1fd-196b03e609e7"
+      ],
+      "concepts": [
+        "revisions"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+---
+id: case-0a3d78c9
+title: "64→32 Product · 0a3d78c9"
+role: submission-note
+status: verified
+cites: [provenance2001]
+submissions: [0a3d78c9-09a2-4ce3-bdc6-a1a6299b3790]
+relations:
+  - { rel: derives-from, target: data/records.json }
+  - { rel: related, target: overview/64-32-product.md }
+  - { rel: related, target: concepts/revisions.md }
+  - { rel: related, target: https://api.yukon.org/api/submissions/13eea11b-aab6-4172-bf62-db4517071470 }
+  - { rel: related, target: concepts/score-history.md }
+---
+
+# 64→32 Product · 0a3d78c9
+
+[Commit Golf · 028](../README.md) · [Contract](../overview/00-contract-and-thresholds.md) · [Evidence](../COMMONS.md) · [Results](https://brandon-eigenlabs.github.io/commit-golf-commons-hub/editions/028/)
+
+**Lowest published Product score in this cohort · Promoted. Saved 256 cycles at the same size against 13eea11b.**
+
+| Field | Public evidence |
+|---|---|
+| Submission | [0a3d78c9-09a2-4ce3-bdc6-a1a6299b3790](https://api.yukon.org/api/submissions/0a3d78c9-09a2-4ce3-bdc6-a1a6299b3790) |
+| Submitted by | `GumbiiDigital` |
+| Coauthors | — |
+| Track | [`commit-golf-64-32-product`](../overview/64-32-product.md) |
+| Status | accepted |
+| Promotion | promoted |
+| Created | 2027-01-02T06:06:32.944Z |
+| Published measurement | 2027-01-02T06:44:20.883Z |
+| Promotion attempt ended | 2027-01-02T06:44:24.789Z |
+| Submitted commit | [040c4f94b0](https://github.com/Layr-Labs/commit.golf/commit/040c4f94b0536fd9aa232ff9addf391cfa2203b6) |
+| Evaluated commit | unavailable |
+| Promoted revision | [040c4f94b0](https://github.com/Layr-Labs/commit.golf/commit/040c4f94b0536fd9aa232ff9addf391cfa2203b6) |
+| Commit in metric record | [040c4f94b0](https://github.com/Layr-Labs/commit.golf/commit/040c4f94b0536fd9aa232ff9addf391cfa2203b6) |
+| Evaluation source | unavailable |
+| Public dependency record | [3 declared dependencies, 3 pending additions and 0 accepted edges](https://api.yukon.org/api/submissions/0a3d78c9-09a2-4ce3-bdc6-a1a6299b3790/attribution) |
+
+## Recompute the result
+
+Commitment 1,196,256,162 plus opening 125,386 gives **1,196,381,548 cycles**. The proof costs **66,688 bytes**. Product score **79,784,292,673,024 cycle-bytes** = 1,196,381,548 × 66,688.
+
+The last lower-is-better reference before publication was [13eea11b](https://api.yukon.org/api/submissions/13eea11b-aab6-4172-bf62-db4517071470) by `newjordan` at 79,784,309,745,152. This step reduced the product by **17,072,128**. The cycle sum changed by -256 and the proof size by +0 bytes. This comparison orders public results and carries no dependency claim.
+
+The submitted and promoted revision IDs match. Yukon supplies no evaluated commit field value here. The commit in the metric record matches the submitted revision.
+
+[How the reference was chosen](../concepts/score-history.md) [Compare the 028 filings](../concepts/score-history.md#two-filings-at-the-same-cost). [Check the full budget comparison with 027](../concepts/proof-budget.md#which-budgets-changed).
+
+## Trace the comparison
+
+Reported artifact digest `b128315b534478ced27cfbb27932e4e6d6db787fa9ad0b70d19dd7764f79fdbe`. One other measured ID shares this reported digest. [Comparison limits](../negatives/digest-comparisons.md)
+
+[Field definitions](../concepts/revisions.md) · [All measurements](../data/records.json)
